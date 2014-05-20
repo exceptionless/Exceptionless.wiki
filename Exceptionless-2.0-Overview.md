@@ -22,7 +22,7 @@ Since going open source, we've wanted to simplify the API and make it easier to 
   * The POST data is captured as a raw bytes and added immediately added to a queue for processing.
   * Plugins can easily be created to support new data formats like system logs.
 * This simplified API will make creating libraries for other platforms dead simple.
-* [New documentation and samples site](http://docs.exceptionless.apiary.io/)
+* [New REST API documentation and samples site](http://docs.exceptionless.apiary.io/)
 * The API lives in a separate project and can be hosted on high-performance systems like the new Helios IIS host.
 * Makes it easy for us to migrate the UI to a SPA app.
 * Now uses OAuth 2.0 in addition to supporting API tokens.

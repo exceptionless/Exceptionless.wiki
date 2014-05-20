@@ -33,20 +33,21 @@ Since going open source, we've wanted to simplify the API and make it easier to 
 
 Plugins will allow customization and translation throughout the Exceptionless platform, including integration with third-party services and more.
 
-### Event parsing plugins
+### Event Parsing ([Source](https://github.com/exceptionless/Exceptionless/blob/master/Source/Core/Plugins/EventParser/IEventParserPlugin.cs))
+
 * Has access to the raw POST data as well as the content type and submission client info.
 * Used to translate that raw data into events.
 * Can easily create new plugins to support new data formats like system logs.
 * Can be used to support other JSON formats like adding support for clients made for other systems.
 
-### Event pipeline plugins
+### Event Pipeline ([Source](https://github.com/exceptionless/Exceptionless/blob/master/Source/Core/Plugins/EventPipeline/IEventPlugin.cs))
 
 * Can be used to add new functionality to the system.
 * Gets called on startup, when an event is starting to be processed and when an event is done being processed.
 * Has access to settings from both the org and project level.
 * Can be used to create integrations for 3rd party services like HipChat, Trello, GitHub, Slack, etc.
 
-### Formatting plugins
+### Formatting ([Source](https://github.com/exceptionless/Exceptionless/blob/master/Source/Core/Plugins/Formatting/IFormattingPlugin.cs))
 
 * Used to control how events are displayed in the system.
 * Controls the summary view of an event.

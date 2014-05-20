@@ -55,7 +55,7 @@ Plugins will allow customization and translation throughout the Exceptionless pl
 * Controls what notification emails look like.
 * Controls which view is used to display the details of an event.
 
-## Client Rewrite
+## Client Rewrite ([Source](https://github.com/exceptionless/Exceptionless/tree/master/Source/Clients/Pcl))
 
 * Rewritten to be highly simplified and extensible.
 * Base client is PCL and we will have platform specific clients that add additional functionality for that platform.

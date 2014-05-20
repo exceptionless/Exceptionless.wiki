@@ -34,8 +34,9 @@ Since going open source, we've wanted to simplify the API and make it easier to 
 Plugins will allow customization and translation throughout the Exceptionless platform, including integration with third-party services and more.
 
 ### Event parsing plugins
-
-* Can be used to make the system aware of different log formats and correctly parse the data into event objects.
+* Has access to the raw POST data as well as the content type and submission client info.
+* Used to translate that raw data into events.
+* Can easily create new plugins to support new data formats like system logs.
 * Can be used to support other JSON formats like adding support for clients made for other systems.
 
 ### Event pipeline plugins

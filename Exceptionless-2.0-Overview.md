@@ -44,7 +44,7 @@ Plugins will allow customization and translation throughout the Exceptionless pl
 * Can be used to add new functionality to the system.
 * Gets called on startup, when an event is starting to be processed and when an event is done being processed.
 * Has access to settings from both the org and project level.
-* Can be used to create integrations for 3rd party services like HipChat, Trello, GitHub, etc.
+* Can be used to create integrations for 3rd party services like HipChat, Trello, GitHub, Slack, etc.
 
 ### Formatting plugins
 

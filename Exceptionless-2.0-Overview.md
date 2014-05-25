@@ -19,7 +19,7 @@ Since going open source, we've wanted to simplify the API and make it easier to 
 
 * Event POSTs take the raw data and use a plugin system to interpret that data and translate them into events.
   * This allows us to take literally any data and turn it into events in the system.
-  * The POST data is captured as a raw bytes and added immediately added to a queue for processing.
+  * The POST data is captured as raw bytes and immediately added to a queue for processing.
   * Plugins can easily be created to support new data formats like system logs.
 * This simplified API will make creating libraries for other platforms dead simple.
 * [New REST API documentation and samples site](http://docs.exceptionless.apiary.io/)

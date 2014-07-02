@@ -40,7 +40,7 @@ Plugins will allow customization and translation throughout the Exceptionless pl
 * Can easily create new plugins to support new data formats like system logs.
 * Can be used to support other JSON formats like adding support for clients made for other systems.
 
-### Event Pipeline ([Source](https://github.com/exceptionless/Exceptionless/blob/master/Source/Core/Plugins/EventPipeline/IEventPlugin.cs))
+### Event Pipeline ([Source](https://github.com/exceptionless/Exceptionless/blob/master/Source/Core/Plugins/EventProcessor/IEventProcessorPlugin.cs))
 
 * Can be used to add new functionality to the system.
 * Gets called on startup, when an event is starting to be processed and when an event is done being processed.
@@ -55,7 +55,7 @@ Plugins will allow customization and translation throughout the Exceptionless pl
 * Controls what notification emails look like.
 * Controls which view is used to display the details of an event.
 
-## Client Rewrite ([Source](https://github.com/exceptionless/Exceptionless/tree/master/Source/Clients/Pcl))
+## Client Rewrite ([Source](https://github.com/exceptionless/Exceptionless/tree/master/Source/Clients))
 
 * Rewritten to be highly simplified and extensible.
 * Will work on Mono and Project K.

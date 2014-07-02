@@ -61,7 +61,7 @@ Plugins will allow customization and translation throughout the Exceptionless pl
 * Will work on Mono and Project K.
 * Base client is PCL and we will have platform specific clients that add additional functionality for that platform.
 * Easy to add extra data to events.
-<div>[<img src="https://raw.githubusercontent.com/exceptionless/docs.exceptionless.com/gh-pages/images/ex-client.png">](https://raw.githubusercontent.com/exceptionless/docs.exceptionless.com/gh-pages/images/ex-client.png)</div>
+<div>[<img src="https://raw.githubusercontent.com/exceptionless/docs.exceptionless.com/gh-pages/images/ex-client.png">](https://gist.github.com/ejsmith/53cd2341dcab8cf79eee)</div>
 
 ## New Message Bus and Queueing Systems
 

@@ -4,7 +4,7 @@ Many users have asked for ways to use Exceptionless to report additional types o
 
 * Allows us to take literally any data that people want to send us instead of only allowing errors.
 * Event posts can be as simple as this:
-<div>![](https://raw.githubusercontent.com/exceptionless/docs.exceptionless.com/gh-pages/images/ex-curl.png)</div>
+<div>![https://raw.githubusercontent.com/exceptionless/docs.exceptionless.com/gh-pages/images/ex-curl.png](https://raw.githubusercontent.com/exceptionless/docs.exceptionless.com/gh-pages/images/ex-curl.png)</div>
 * You can send log messages or even entire log files.
 * Log messages can contain extended data objects just like errors can now.
 * You can post random JSON objects and the data within them will be treated as extended data.
@@ -60,7 +60,7 @@ Plugins will allow customization and translation throughout the Exceptionless pl
 * Rewritten to be highly simplified and extensible.
 * Base client is PCL and we will have platform specific clients that add additional functionality for that platform.
 * Easy to add extra data to events.
-<div>![](https://raw.githubusercontent.com/exceptionless/docs.exceptionless.com/gh-pages/images/ex-client.png)</div>
+<div>[<img src="https://raw.githubusercontent.com/exceptionless/docs.exceptionless.com/gh-pages/images/ex-client.png">](https://raw.githubusercontent.com/exceptionless/docs.exceptionless.com/gh-pages/images/ex-client.png)</div>
 
 ## New Message Bus and Queueing Systems
 

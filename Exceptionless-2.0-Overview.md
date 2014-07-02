@@ -59,6 +59,8 @@ Plugins will allow customization and translation throughout the Exceptionless pl
 
 * Rewritten to be highly simplified and extensible.
 * Base client is PCL and we will have platform specific clients that add additional functionality for that platform.
+* Easy to add extra data to events.
+<div>![](https://raw.githubusercontent.com/exceptionless/docs.exceptionless.com/gh-pages/images/ex-client.png)</div>
 
 ## New Message Bus and Queueing Systems
 

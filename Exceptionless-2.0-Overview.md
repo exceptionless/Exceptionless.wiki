@@ -71,3 +71,10 @@ Plugins will allow customization and translation throughout the Exceptionless pl
 
 * Jobs can easily be run standalone now which makes it easier to test the system.
 * Jobs can be run in process, as a service, standalone exes or as Azure WebJobs
+
+## Elastic Search
+
+* Moving to Elastic Search for event and stack storage. Will enable us to simplify many areas of the system like stats.
+* Will enable search by tags, date range, keywords, error types, etc while providing full stats at the same time.
+* Removes the need for us to do stats incrementing for every type of view that we would like to show.
+* Stats will be more accurate, real-time and will also enable us to easily display them in multiple time zones.

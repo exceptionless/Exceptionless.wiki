@@ -6,9 +6,9 @@
 * [Getting Started](Getting-Started)
 * [UI Documentation](https://github.com/exceptionless/Exceptionless.UI/wiki)
 * [Security](Security)
-* [API Usage](Api-Usage)
+* API Usage
 * [FAQs](Frequently-Asked-Questions)
-* [Contributing](Contributing)
+* Contributing
 
 ## Individual Client Documentation
 * [.NET](https://github.com/exceptionless/Exceptionless.Net/wiki) (ASP.NET, MVC, Web API, WPF, WinForms, and Console / Services.)

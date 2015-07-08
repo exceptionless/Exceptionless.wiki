@@ -23,14 +23,29 @@ Our API utilizes Swagger and Swashbuckle to automatically generate, update, and 
 ## Setup
 ### 1. Accessing the API
 
+To access the Exceptionless API, visit <https://api.exceptionless.io> and click on the “API Documentation” link to be taken to the API documentation.
+
 ### 2. Get Your User Scoped Token
 
+Go to [Auth controller action](https://api.exceptionless.io/docs/index#!/Auth/Auth_Login) and enter your login credentials.
+
+Enter JSON into the model field, or click the yellow box on the right to pre-populate the field with acceptable JSON fields. Just replace the values you want to specify and remove the fields you don’t need, like invite token.
+
 ![Get User Scope Token](Images/API/01get-user-scope-token1.png)
+
+Click “Try it out!” and generate your token. Take note of the response messages section above the button, as it details the possible codes that would be returned in the event of an error (e.g. 401 if the user name or email address was incorrect).
+
 ![Get User Scope Token 2](Images/API/01get-user-scope-token2.png)
+
+Take your generated token and put it in the “api_key” field at the top of the page and click “Explore.” This authorizes you via bearer authentication, authenticates you to the rest api, and allows you to call controller actions.
+
 ![Add Token](Images/API/02add-token-refresh-page.png)
 
 ### 3. Get a New Token
 
+Now you have to get a new token for the project you want to work on and assign it a user role (scope) of “user.” We want to get a new user scoped token because we want to do more than just post events (client scoped tokens only allow you to post events), we want to retrieve them. Creating a new token also allows us to revoke the token later.
+
+First, get your project ID from the Exceptionless Dashboard. It can be found in the URL of that project’s dashboard.
 ![Get Project](Images/API/03get-project-ID.png)
 ![Get New Token](Images/API/04get-new-token1.png)
 ![Get New Token 2](Images/API/04get-new-token2.png)

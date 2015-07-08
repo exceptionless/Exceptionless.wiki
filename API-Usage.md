@@ -4,18 +4,18 @@ Our API utilizes Swagger and Swashbuckle to automatically generate, update, and 
 
 ## Index
 * Setup
- * Accessing the API
- * Get Your User Scoped Token
- * Get a New Token
+ * [Accessing the API](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#1-accessing-the-api)
+ * [Get Your User Scoped Token](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#2-get-your-user-scoped-token)
+ * [Get a New Token](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#3-get-a-new-token)
 
 * Usage
- * Posting an Event
- * Get Event by Reference ID
- * Get Event via Search Filter
- * Get Organizations and Projects
- * How to Authenticate to the API
-   * Bearer Authentication
-    * Authenticate via Query String
+ * [Posting an Event](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#posting-an-event)
+ * [Get Event by Reference ID](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#get-event-by-reference-id)
+ * [Get Event via Search Filter](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#get-event-via-search-filter)
+ * [Get Organizations and Projects](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#get-organizations-and-projects)
+ * [How to Authenticate to the API](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#how-to-authenticate-to-the-api)
+   * [Bearer Authentication](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#bearer-authentication)
+    * [Authenticate via Query String](https://github.com/exceptionless/Exceptionless/wiki/API-Usage#authenticate-via-query-string)
 
 ***
 ***

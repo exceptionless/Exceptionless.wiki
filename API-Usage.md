@@ -43,12 +43,21 @@ Take your generated token and put it in the “api_key” field at the top of th
 
 ### 3. Get a New Token
 
-Now you have to get a new token for the project you want to work on and assign it a user role (scope) of “user.” We want to get a new user scoped token because we want to do more than just post events (client scoped tokens only allow you to post events), we want to retrieve them. Creating a new token also allows us to revoke the token later.
+Now you have to get a new token for the project you want to work on and assign it a user role (scope) of “user.” We do this because we want to do more than just post events (client scoped tokens only allow you to post events), we want to retrieve them. Creating a new token also allows us to revoke the token later.
 
-First, get your project ID from the Exceptionless Dashboard. It can be found in the URL of that project’s dashboard.
+1 - Get your project ID from the Exceptionless Dashboard. It can be found in the URL of that project’s dashboard.
+
 ![Get Project](Images/API/03get-project-ID.png)
+
+2 - Navigate to [Tokens > POST /api/v2/projects/{projectId}/tokens](https://api.exceptionless.io/docs/index#!/Token/Token_PostByProject), enter our Project ID, and set up our token to include the user scope and a quick note.
+
 ![Get New Token](Images/API/04get-new-token1.png)
+
+3 - Click “Try it out!” and generate our new token id.
+
 ![Get New Token 2](Images/API/04get-new-token2.png)
+
+4 - Copy this new token and place it in the “api_key” field at the top of the page and click “Explore.” Now everything you do will be authenticated to this new user token you’ve just created.
 
 ***
 ***

@@ -1,4 +1,4 @@
-Here are some answers to frequently asked questions about the Exceptionless service.
+## Exceptionless FAQs
 
 **Q: Will Exceptionless slow my application down?**
 

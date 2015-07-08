@@ -133,6 +133,6 @@ The api documentation uses bearer authentication to authenticate to the API. You
 
 Everything we’ve shown you today can be easily and cleanly accessed via a URL query string and your access token.
 
-For example, if we want to view our organizations, we simply navigate to <https://api.exceptionless.io/api/v2/organizations>, add the query string “?access_token={token}” and press enter to get the data.
+For example, if we want to view our organizations, we simply navigate to <https://api.exceptionless.io/api/v2/organizations>, add the query string `?access_token={token}` and press enter to get the data.
 
 ![Auth by Query String](Images/API/11-url-query-string-version.png)

@@ -8,6 +8,7 @@
 * [Security](Security)
 * [API Usage](API-Usage)
 * [Filtering & Searching Usage](Filtering-Searching-Usage)
+* [Real Time Email Notifications](Real-Time-Email-Notifications)
 * [FAQs](Frequently-Asked-Questions)
 * Contributing
 * [Requirements](Requirements)

@@ -6,6 +6,7 @@
  * API Usage
  * [FAQs](Frequently-Asked-Questions)
  * Contributing
+ * [Requirements](Requirements)
 
 * Individual Client Docs
  * [.NET](https://github.com/exceptionless/Exceptionless.Net/wiki)

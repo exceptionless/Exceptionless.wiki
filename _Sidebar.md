@@ -8,5 +8,5 @@
  * Contributing
 
 * Individual Client Documentation
- * [.NET](https://github.com/exceptionless/Exceptionless.Net/wiki) (ASP.NET, MVC, Web API, WPF, WinForms, and Console / Services.)
+ * [.NET](https://github.com/exceptionless/Exceptionless.Net/wiki)
  * [JavaScript / Node.js](https://github.com/exceptionless/Exceptionless.JavaScript/wiki)

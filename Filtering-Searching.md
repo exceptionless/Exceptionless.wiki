@@ -1,0 +1,1 @@
+## Filtering and Searching within the Exceptionless Dashboard

@@ -6,6 +6,7 @@
  * [UI Documentation](https://github.com/exceptionless/Exceptionless.UI/wiki)
  * [Security](Security)
  * [API Usage](API-Usage)
+ * [Email Notifications](Real-Time-Email-Notifications)
  * [FAQs](Frequently-Asked-Questions)
  * Contributing
  * [Requirements](Requirements)

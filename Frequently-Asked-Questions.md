@@ -1,5 +1,16 @@
 ## Exceptionless FAQs
 
+## Index
+* Will Exceptionless slow my application down?
+* What will happen if my application throws a bunch of exceptions in a very short amount of time?
+* Can I reset my event data?
+* What happens if my internet connection goes down?
+* How can I disable event reporting during testing?
+* Is there a minimum version of .NET you need to be targeting to use the Exceptionless client.
+* Can I use Exceptionless under medium trust?
+
+***
+***
 ### Q: Will Exceptionless slow my application down?
 
 A: Exceptionless queues all events submissions to disk and then processes them in a background thread. We do everything we can to make sure that we do not slow your app down or crash your app. NOTE: If you are sending a very large amount of events, we recommend using in memory storage as this will prevent events from being stored on disk.

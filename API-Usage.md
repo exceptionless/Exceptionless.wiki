@@ -1,3 +1,25 @@
+## Exceptionless API Usage
+
+Our API utilizes Swagger and Swashbuckle to automatically generate, update, and display documentation (which means it works automatically on self-hosted environments), is a great resource for our users that want to get their hands dirty and use Exceptionless data to roll their own tools, dashboards, etc.
+
+## Index
+* Setup
+ * Accessing the API
+ * Get Your User Scoped Token
+ * Get a New Token
+
+* Usage
+ * Posting an Event
+ * Get Event by Reference ID
+ * Get Event via Search Filter
+ * Get Organizations and Projects
+ * How to Authenticate to the API
+  * Bearer Authentication
+  * Authenticate via Query String
+
+***
+***
+
 ![Get User Scope Token](Images/API/01get-user-scope-token1.png)
 ![Get User Scope Token](Images/API/01get-user-scope-token2.png)
 ![Get User Scope Token](Images/API/02add-token-refresh-page.png)

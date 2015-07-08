@@ -20,6 +20,40 @@ Our API utilizes Swagger and Swashbuckle to automatically generate, update, and 
 ***
 ***
 
+## Setup
+### 1. Accessing the API
+
+### 2. Get Your User Scoped Token
+
+### 3. Get a New Token
+
+***
+***
+
+## Usage
+### Posting an Event
+
+***
+
+### Get Event by Reference ID
+
+***
+
+### Get Event via Search Filter
+
+***
+
+### Get Organizations and Projects
+
+***
+
+### How to Authenticate to the API
+
+#### Bearer Authentication
+
+#### Authenticate via Query String
+
+
 ![Get User Scope Token](Images/API/01get-user-scope-token1.png)
 ![Get User Scope Token 2](Images/API/01get-user-scope-token2.png)
 ![Add Token](Images/API/02add-token-refresh-page.png)

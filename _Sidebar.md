@@ -6,6 +6,7 @@
  * [Project Settings](Project-Settings)
  * [Security](Security)
  * [API Usage](API-Usage)
+ * [Filters & Search](Filtering-Searching)
  * [Email Notifications](Real-Time-Email-Notifications)
  * [FAQs](Frequently-Asked-Questions)
  * Contributing

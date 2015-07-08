@@ -14,8 +14,8 @@ Our API utilizes Swagger and Swashbuckle to automatically generate, update, and 
  * Get Event via Search Filter
  * Get Organizations and Projects
  * How to Authenticate to the API
-  * Bearer Authentication
-  * Authenticate via Query String
+   * Bearer Authentication
+    * Authenticate via Query String
 
 ***
 ***

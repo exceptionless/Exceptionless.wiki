@@ -16,7 +16,7 @@ Custom client configuration values allow you to control what you send without re
 1. Navigate to your project settings in the Exceptionless dashboard.
 1. Add a new key and value
 
-![Exceptionless Client Configuration Project Settings](Images/Project-Settings/project-settings-page.png)
+![Exceptionless Client Configuration Project Settings](Images/Project-Settings/project-settings.png)
 
 ### Using Client Configuration Settings
 

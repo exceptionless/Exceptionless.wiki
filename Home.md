@@ -1,6 +1,6 @@
 ##Exceptionless Documentation!
 
-## General Documentation
+## General Docs
 
 * [Exceptionless 2.0 Overview](https://github.com/exceptionless/Exceptionless/wiki/Exceptionless-2.0-Overview)
 * [Getting Started](Getting-Started)
@@ -10,7 +10,7 @@
 * [FAQs](Frequently-Asked-Questions)
 * Contributing
 
-## Individual Client Documentation
+## Individual Client Docs
 * [.NET](https://github.com/exceptionless/Exceptionless.Net/wiki) (ASP.NET, MVC, Web API, WPF, WinForms, and Console / Services.)
 * [JavaScript / Node.js](https://github.com/exceptionless/Exceptionless.JavaScript/wiki)
 * More soon!

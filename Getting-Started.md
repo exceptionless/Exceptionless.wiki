@@ -1,3 +1,5 @@
+## Getting Started with Exceptionless
+
 In order to get started with Exceptionless, follow these steps:
 
 1. [Create an account](https://be.exceptionless.io/signup)

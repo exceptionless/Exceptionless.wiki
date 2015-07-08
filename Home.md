@@ -7,6 +7,7 @@
 * [UI Documentation](https://github.com/exceptionless/Exceptionless.UI/wiki)
 * [Security](Security)
 * [API Usage](API-Usage)
+* [Filtering & Searching Usage]()
 * [FAQs](Frequently-Asked-Questions)
 * Contributing
 * [Requirements](Requirements)

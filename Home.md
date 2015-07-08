@@ -6,7 +6,7 @@
 * [Getting Started](Getting-Started)
 * [UI Documentation](https://github.com/exceptionless/Exceptionless.UI/wiki)
 * [Security](Security)
-* API Usage
+* [API Usage](API-Usage)
 * [FAQs](Frequently-Asked-Questions)
 * Contributing
 * [Requirements](Requirements)

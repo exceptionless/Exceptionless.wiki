@@ -1,13 +1,13 @@
 ## Exceptionless FAQs
 
 ## Index
-* Will Exceptionless slow my application down?
-* What will happen if my application throws a bunch of exceptions in a very short amount of time?
-* Can I reset my event data?
-* What happens if my internet connection goes down?
-* How can I disable event reporting during testing?
-* Is there a minimum version of .NET you need to be targeting to use the Exceptionless client.
-* Can I use Exceptionless under medium trust?
+* [Will Exceptionless slow my application down?](#q-will-exceptionless-slow-my-application-down)
+* [What will happen if my application throws a bunch of exceptions in a very short amount of time?](#q-what-will-happen-if-my-application-throws-a-bunch-of-exceptions-in-a-very-short-amount-of-time)
+* [Can I reset my event data?](#q-can-i-reset-my-event-data)
+* [What happens if my internet connection goes down?](#q-what-happens-if-my-internet-connection-goes-down)
+* [How can I disable event reporting during testing?](#q-how-can-i-disable-event-reporting-during-testing)
+* [Is there a minimum version of .NET you need to be targeting to use the Exceptionless client.](#q-is-there-a-minimum-version-of-net-you-need-to-be-targeting-to-use-the-exceptionless-client)
+* [Can I use Exceptionless under medium trust?](#q-can-i-use-exceptionless-under-medium-trust)
 
 ***
 ***

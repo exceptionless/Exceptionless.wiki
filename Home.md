@@ -9,7 +9,7 @@
 * API Usage
 * [FAQs](Frequently-Asked-Questions)
 * Contributing
-* [Requirements](Requirements]
+* [Requirements](Requirements)
 
 ## Individual Client Docs
 * [.NET](https://github.com/exceptionless/Exceptionless.Net/wiki) (ASP.NET, MVC, Web API, WPF, WinForms, and Console / Services.)

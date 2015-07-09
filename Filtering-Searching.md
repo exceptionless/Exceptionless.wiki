@@ -27,6 +27,8 @@ Click on the “All Projects” drop down in the top left of the dashboard and s
 
 ## Filter by Time Frame
 
+Click on the calendar icon in the header to select from multiple preset timeframe filters, or click "Custom" and select your own.
+
 ![Exceptionless Filter Timeframe](Images/Filtering-Searching/filter-by-timeframe.png)
 
 ## Filter / Search by Specific Criteria

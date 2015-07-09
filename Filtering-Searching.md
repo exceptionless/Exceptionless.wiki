@@ -19,6 +19,10 @@
 
 ## Filter by Organization & Project
 
+The dashboard loads up with all projects selected by default.
+
+Click on the “All Projects” drop down in the top left of the dashboard and select your organization or project to filter the data to your liking.
+
 ![Exceptionless Searching](Images/Filtering-Searching/filter-by-project-organization.png)
 
 ## Filter by Time Frame

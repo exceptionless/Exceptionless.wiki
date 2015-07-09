@@ -2,17 +2,17 @@
 
 ## Index
 
-* Filter by Organization & Project
-* Filter by Time Frame
-* Filter / Search by Specific Criteria
-  * **Searchable Fields & Requirements**
-   * Multiple Queries
-   * Wild Cards
-   * Exclusions
-   * Set and Unset Fields
-   * Ranges
-   * Custom Extended Data
-* Demo Video 
+* [Filter by Organization & Project](https://github.com/exceptionless/Exceptionless/wiki/Filtering-Searching#filter-by-organization--project)
+* [Filter by Time Frame](https://github.com/exceptionless/Exceptionless/wiki/Filtering-Searching#filter-by-time-frame)
+* [Filter / Search by Specific Criteria](https://github.com/exceptionless/Exceptionless/wiki/Filtering-Searching#filter--search-by-specific-criteria)
+  * [**Searchable Fields & Requirements**](https://github.com/exceptionless/Exceptionless/wiki/Filtering-Searching#searchable-fields--requirements)
+   * [Multiple Queries](https://github.com/exceptionless/Exceptionless/wiki/Filtering-Searching#multiple-queries)
+   * [Wild Cards](https://github.com/exceptionless/Exceptionless/wiki/Filtering-Searching#wild-cards)
+   * [Exclusions](https://github.com/exceptionless/Exceptionless/wiki/Filtering-Searching#exclusions)
+   * [Set and Unset Fields](https://github.com/exceptionless/Exceptionless/wiki/Filtering-Searching#set-and-unset-fields)
+   * [Ranges](https://github.com/exceptionless/Exceptionless/wiki/Filtering-Searching#ranges)
+   * [Custom Extended Data](https://github.com/exceptionless/Exceptionless/wiki/Filtering-Searching#custom-extended-data)
+* [Demo Video](https://github.com/exceptionless/Exceptionless/wiki/Filtering-Searching#demo-video)
 
 ***
 ***

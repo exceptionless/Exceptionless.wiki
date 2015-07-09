@@ -33,6 +33,14 @@ Click on the calendar icon in the header to select from multiple preset timefram
 
 ## Filter / Search by Specific Criteria
 
+Click the magnifying glass to search by specific criteria. 
+
+You can filter by tag, ID, organization, project, stack, type, value, IP, architecture, user, and much more.
+
+Some searches, such as ID, require a prefix (“id:”) on the search, but others, such as error.message, can be entered as strings (“A NullReferenceException occurred”).
+
+View a complete list of searchable terms, examples, and FAQs below.
+
 ![Exceptionless Filter Search Criteria Field](Images/Filtering-Searching/filter-by-search-filter-criteria.png)
 ### Searchable Fields & Requirements
 

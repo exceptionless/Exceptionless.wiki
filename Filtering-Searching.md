@@ -19,7 +19,7 @@
 
 ## Filter by Organization & Project
 
-![Exceptionless Searching](Images/Filtering-Searching/filter-by-project-organization.pnj)
+![Exceptionless Searching](Images/Filtering-Searching/filter-by-project-organization.png)
 
 ## Filter by Time Frame
 

@@ -19,6 +19,8 @@
 
 ## Filter by Organization & Project
 
+![Exceptionless Searching](Images/Filtering-Searching/filter-by-project-organization.pnj)
+
 ## Filter by Time Frame
 
 ## Filter / Search by Specific Criteria

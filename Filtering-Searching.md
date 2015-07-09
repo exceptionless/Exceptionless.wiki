@@ -46,45 +46,46 @@ View a complete list of searchable terms, examples, and FAQs below.
 
 TERM  | EXAMPLE | FIELD REQUIRED? (field:term)  | DESCRIPTION
 ------------- | ------------- | ------------- | -------------
-id  | `id:54d8315ce6bb2d0500bcc7b4` | Content Cell  | Content Cell
-organization  | `organization:54d8315ce6bb2d0500bcc7b4` | Content Cell  | Content Cell
-project  | `project:54d8315ce6bb2d0500bcc7b4` | Content Cell  | Content Cell
-stack  | `stack:54d8315ce6bb2d0500bcc7b4` | Content Cell  | Content Cell
-reference  | `reference:12345678` | Content Cell  | Content Cell
-session  | `session:12345678` | Content Cell  | Content Cell
-type  | `type:error` | Content Cell  | Content Cell
-source  | `source:"my log source"` or `"my log source"` | Content Cell  | Content Cell
-level  | `level:Error` | Content Cell  | Content Cell
-date  | `date:"2020-10-16T12:00:00.000"` | Content Cell  | Content Cell
-first  | `first:true` | Content Cell  | Content Cell
-message  | `message:"My error message"` or `"My error message"` | Content Cell  | Content Cell
-tag  | `tag:"Blake Niemyjski"` or `tag:Blake` or `blake` | Content Cell  | Content Cell
-value  | `value:1` | Content Cell  | Content Cell
-fixed  | `fixed:true` | Content Cell  | Content Cell
-hidden  | `hidden:true` | Content Cell  | Content Cell
-version  | `version:1` or `version:1.0` or `version:1.0.0` | Content Cell  | Content Cell
-machine  | `machine:Server` or `Server` | Content Cell  | Content Cell
-ip  | `ip:127.0.0.1` or `127.0.0.1` | Content Cell  | Content Cell
-architecture  | `architecture:x64` | Content Cell  | Content Cell
-useragent  | `useragent:IE` or `useragent:"Mozilla/5.0"` | Content Cell  | Content Cell
-path  | `path:"/cart"` or `"/cart"`  | Content Cell  | Content Cell
-browser  | `browser:Chrome`  | Content Cell  | Content Cell
-browser.version  | `browser.version:50.0`  | Content Cell  | Content Cell
-browser.major  | `browser.major:50`  | Content Cell  | Content Cell
-device  | `device:iPhone`  | Content Cell  | Content Cell
-os  | `os:iOS`  | Content Cell  | Content Cell
-os.version  | `os.version:8.0`  | Content Cell  | Content Cell
-os.major  | `os.major:8`  | Content Cell  | Content Cell
-bot  | `bot:true`  | Content Cell  | Content Cell
-error.code  | `error.code:500` or `500`  | Content Cell  | Content Cell
-error.message  | `error.message:"A NullReferenceException occurred"` or `"A NullReferenceException occurred"`  | Content Cell  | Content Cell
-error.type  | `error.type:"System.NullReferenceException"` or `"System.NullReferenceException"`  | Content Cell  | Content Cell
-error.targettype  | `error.targettype:"System.NullReferenceException"` or `"System.NullReferenceException"`  | Content Cell  | Content Cell
-error.targetmethod  | `error.targetmethod:AssociateWithCurrentThread` or `AssociateWithCurrentThread`  | Content Cell  | Content Cell
-user  | `user:"random user identifier"` or `"random user identifier"`  | Content Cell  | Content Cell
-user.name  | `user:"Exceptionless User"` or `"Exceptionless User"`  | Content Cell  | Content Cell
-user.description  | `user.description:"I clicked the button"` or `"I clicked the button"`  | Content Cell  | Content Cell
-user.email  | `user.email:"support@exceptionless.io"` or `"support@exceptionless.io"`  | Content Cell  | Content Cell
+id  | `id:54d8315ce6bb2d0500bcc7b4` | true  | Documents id
+organization  | `organization:54d8315ce6bb2d0500bcc7b4` | true  | Organization id
+project  | `project:54d8315ce6bb2d0500bcc7b4` | true  | Project id
+stack  | `stack:54d8315ce6bb2d0500bcc7b4` | true  | Stack id
+reference  | `reference:12345678` | true  | Reference id
+session  | `session:12345678` | true  | Session id
+type  | `type:error` | true  | Event type
+source  | `source:"my log source"` or `"my log source"` | false  | Event source
+level  | `level:Error` | true  | Log level
+date  | `date:"2020-10-16T12:00:00.000"` | true  | Occurrence date
+first  | `first:true` | true  | True if first occurrence of event
+message  | `message:"My error message"` or `"My error message"` | false  | Event message
+tag  | `tag:"Blake Niemyjski"` or `tag:Blake` or `blake` | false  | Tags
+value  | `value:1` | true  | Value of event (used in charts)
+fixed  | `fixed:true` | true  | True if marked as fixed
+hidden  | `hidden:true` | true  | True if marked as hidden
+version  | `version:1` or `version:1.0` or `version:1.0.0` | true  | Application version
+machine  | `machine:Server` or `Server` | false  | Machine name
+ip  | `ip:127.0.0.1` or `127.0.0.1` | false  | IP address
+architecture  | `architecture:x64` | true  | Machine architecture
+useragent  | `useragent:IE` or `useragent:"Mozilla/5.0"` | true  | User Agent
+path  | `path:"/cart"` or `"/cart"`  | false  | URL path
+browser  | `browser:Chrome`  | true  | Browser
+browser.version  | `browser.version:50.0`  | true  | Browser version
+browser.major  | `browser.major:50`  | true  | Browser major version
+device  | `device:iPhone`  | true  | Device
+os  | `os:iOS`  | true  | Operating System
+os.version  | `os.version:8.0`  | true  | Operating System version
+os.major  | `os.major:8`  | true  | Operating System major version
+bot  | `bot:true`  | true  | bot
+error.code  | `error.code:500` or `500`  | false  | Error code
+error.message  | `error.message:"A NullReferenceException occurred"` or `"A NullReferenceException occurred"`  | false  | Error message
+error.type  | `error.type:"System.NullReferenceException"` or `"System.NullReferenceException"`  | false  | Error type
+error.targettype  | `error.targettype:"System.NullReferenceException"` or `"System.NullReferenceException"`  | false  | Error target type
+error.targetmethod  | `error.targetmethod:AssociateWithCurrentThread` or `AssociateWithCurrentThread`  | false  | Error target method
+user  | `user:"random user identifier"` or `"random user identifier"`  | false  | Uniquely identifies user
+user.name  | `user:"Exceptionless User"` or `"Exceptionless User"`  | false  | Friendly name of user
+user.description  | `user.description:"I clicked the button"` or `"I clicked the button"`  | false  | User Description
+user.email  | `user.email:"support@exceptionless.io"` or `"support@exceptionless.io"`  | false  | User Email Address
+
 ### Multiple Queries
 
 ### Wild Cards

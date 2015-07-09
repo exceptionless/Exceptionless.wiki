@@ -8,6 +8,7 @@
  * [API Usage](API-Usage)
  * [Filters & Search](Filtering-Searching)
  * [Email Notifications](Real-Time-Email-Notifications)
+ * [Bulk Actions](Bulk-Actions)
  * [FAQs](Frequently-Asked-Questions)
  * Contributing
  * [Requirements](Requirements)

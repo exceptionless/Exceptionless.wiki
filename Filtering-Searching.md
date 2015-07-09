@@ -2,41 +2,47 @@
 
 ## Index
 
-* Usage - Filter / Search
- * Filter by Organization & Project
- * Filter by Time Frame
- * Filter / Search by Specific Criteria
-   * **Searchable Fields & Requirements**
-    * Multiple Queries
-    * Wild Cards
-    * Exclusions
-    * Set and Unset Fields
-    * Ranges
-    * Custom Extended Data
+* Filter by Organization & Project
+* Filter by Time Frame
+* Filter / Search by Specific Criteria
+  * **Searchable Fields & Requirements**
+   * Multiple Queries
+   * Wild Cards
+   * Exclusions
+   * Set and Unset Fields
+   * Ranges
+   * Custom Extended Data
+* Demo Video 
 
-* Demo Video
- * 
+***
+***
 
-## Searchable Fields & Requirements
+## Filter by Organization & Project
 
-## Usage
+## Filter by Time Frame
 
-### Filter by Organization & Project
+## Filter / Search by Specific Criteria
 
-### Filter by Time Frame
+### Searchable Fields & Requirements
 
-### Filter / Search by Specific Criteria
+First Header  | Second Header
+------------- | -------------
+Content Cell  | Content Cell
+Content Cell  | Content Cell
 
-#### Multiple Queries
+### Multiple Queries
 
-#### Wild Cards
+### Wild Cards
 
-#### Exclusions
+### Exclusions
 
-#### Set and Unset Fields
+### Set and Unset Fields
 
-#### Ranges
+### Ranges
 
-#### Custom Extended Data
+### Custom Extended Data
+
+***
+***
 
 ## Demo Video

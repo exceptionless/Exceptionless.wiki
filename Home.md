@@ -2,7 +2,6 @@
 
 ## General Docs
 
-* [Exceptionless 2.0 Overview](https://github.com/exceptionless/Exceptionless/wiki/Exceptionless-2.0-Overview)
 * [Getting Started](Getting-Started)
 * [Project Settings](Project-Settings)
 * [Security](Security)

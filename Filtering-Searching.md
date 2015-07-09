@@ -23,12 +23,15 @@ The dashboard loads up with all projects selected by default.
 
 Click on the “All Projects” drop down in the top left of the dashboard and select your organization or project to filter the data to your liking.
 
-![Exceptionless Searching](Images/Filtering-Searching/filter-by-project-organization.png)
+![Exceptionless Filter Project Organization](Images/Filtering-Searching/filter-by-project-organization.png)
 
 ## Filter by Time Frame
 
+![Exceptionless Filter Timeframe](Images/Filtering-Searching/filter-by-timeframe.png)
+
 ## Filter / Search by Specific Criteria
 
+![Exceptionless Filter Search Criteria Field](Images/Filtering-Searching/filter-by-search-filter-criteria.png)
 ### Searchable Fields & Requirements
 
 First Header  | Second Header

@@ -10,7 +10,6 @@
 * [Filtering & Searching](Filtering-Searching)
 * [Real Time Email Notifications](Real-Time-Email-Notifications)
 * [Bulk Actions](Bulk-Actions)
-* [Requirements](Requirements)
 * [FAQs](Frequently-Asked-Questions)
 * Contributing
 * [Requirements](Requirements)

@@ -4,7 +4,7 @@ If you would rather host Exceptionless yourself, you will need to follow the sec
 
 ## Setup
 
-This section assumes that you meet the [minimum requirements](#Requirements) listed below and have the [latest exceptionless release artifact zip](https://github.com/exceptionless/Exceptionless/releases) downloaded and extracted to `c:\exceptionless`. 
+This section assumes that you meet the `minimum requirements` listed below and have the [latest exceptionless release artifact zip](https://github.com/exceptionless/Exceptionless/releases) downloaded and extracted to `c:\exceptionless`. 
 
 ### Evaluation
 Please follow this section if you wish to evaluate Exceptionless locally. This setup should **NOT** be used in production environments.

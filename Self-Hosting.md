@@ -18,7 +18,7 @@ Please follow this section to set up Exceptionless in a production environment.
   3. Update the connection strings in the `Web.config` file to point to your `Elasticsearch` and `Redis` servers.
   4. Update the app settings (`BaseURL`, `EnableSSL`, `WebsiteMode`, etc..) in the `Web.config` file.
   5. Update the mail settings in the `Web.config` file.
-  6. [Configure your clients](http://docs.exceptionless.io/contents/configuration/#self-hosted-options) to send errors to your install
+  6. [Configure your clients](https://github.com/exceptionless/Exceptionless.Net/wiki/Configuration#self-hosted-options) to send errors to your install
 
 ## Requirements
 * <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.5.1</a>

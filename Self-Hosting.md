@@ -13,15 +13,37 @@ Please follow this section if you wish to evaluate Exceptionless locally. This s
 
 ### Production 
 Please follow this section to set up Exceptionless in a production environment.
-  1. Setup `Elasticsearch` ([Linux](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service.html), [Windows](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service-win.html)) with our [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/Libraries/elasticsearch.yml) config and `Redis `servers  ([Linux](http://redis.io/download), [Windows](https://github.com/MSOpenTech/redis)). We highly recommend that you run these on Linux systems because the Windows versions aren't as performant and reliable as the Linux versions.
-  2. Setup IIS and add the Exceptionless API website ([Download](https://github.com/exceptionless/Exceptionless/releases)).
-  3. Update the connection strings in the `Web.config` file to point to your `Elasticsearch` and `Redis` servers.
-  4. Update the app settings (`BaseURL`, `EnableSSL`, `WebsiteMode`, etc..) in the `Web.config` file.
-  5. Update the mail settings in the `Web.config` file.
-  6. [Configure your clients](https://github.com/exceptionless/Exceptionless.Net/wiki/Configuration#self-hosted-options) to send errors to your install
+  1. Setup `Elasticsearch` ([Linux](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service.html), [Windows](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service-win.html)) with our [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/Libraries/elasticsearch.yml) config. We **highly recommend** that you run it with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant or reliable as the Linux versions.
+  2. Setup IIS and add the Exceptionless website (`c:\exceptionless\wwwroot`).
+  3. Update the `Web.config` file
+    1. `ElasticSearchConnectionString` should to point to your `Elasticsearch` servers.
+    2. `BaseURL` should be set to the external url of the website.
+    3. `EnableSSL` should be set to true if you have SSL certificate installed (recommended).
+    4. `WebsiteMode` should be set to `Production`.
+    5. Please take a quick look at the config and set any other settings to your liking (e.g., mail settings).
+  4. Update the `app.config.*.js` file
+    1. `BASE_URL` should be set to the external url of the website.
+    2. `USE_SSL` should be set to true if you have SSL certificate installed (recommended).
+  5. [Configure your clients](https://github.com/exceptionless/Exceptionless.Net/wiki/Configuration#self-hosted-options) to send errors to your website.
+
+#### Optional
+
+##### Redis
+We recommend that you install and configure redis as it allows your app to work across multiple instances and state won't be lost when your app restarts.
+
+  1. Setup `Redis` servers  ([Linux](http://redis.io/download), [Windows](https://github.com/MSOpenTech/redis)). We **highly recommend** that you run it on Linux. We've found the Windows versions aren't as performant or reliable as the Linux versions.
+  2. Update the RedisConnectionString in the `Web.config` file to point to your `Redis` servers.
+
+##### Clean URLS
+You can enable clean urls (e.g., remove the hashbang **#!**) by following the steps below.
+  1. Uncomment the `rewrite` node in the `web.config` file. You can find it at the bottom of the `system.webServer` section.
+  2. Set `USE_HTML5_MODE` to `true` in the `app.config.*.js` file.
 
 ## Requirements
 * <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.5.1</a>
 * IIS 8+ (Production) / IIS Express (Evaluation)
 * <a href="https://www.elastic.co/guide/en/elasticsearch/reference/1.6/setup.html" target="_blank">ElasticSearch 1.7.0+</a>
-* Redis 2.8+ (Only required when load balancing, but recommended)
+
+### Optional
+* Redis 2.8+
+* IIS Rewrite

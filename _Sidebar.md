@@ -9,8 +9,7 @@
  * [Email Notifications](Real-Time-Email-Notifications)
  * [Bulk Actions](Bulk-Actions)
  * [FAQs](Frequently-Asked-Questions)
- * Contributing
- * [Requirements](Requirements)
+ * [Self Hosting](Self-Hosting)
 
 * Individual Client Docs
  * [.NET](https://github.com/exceptionless/Exceptionless.Net/wiki)

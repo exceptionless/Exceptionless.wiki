@@ -9,7 +9,7 @@ This section assumes that you meet the `minimum requirements` listed below and h
 ### Evaluation
 Please follow this section if you wish to evaluate Exceptionless locally. This setup should **NOT** be used in production environments.
 
-1. Double click on `c:\exceptionless\1.LaunchExceptionless.bat`. This will automatically launch ElasticSearch, IIS Express, and your default browser to the exceptionless website.
+* Double click on `c:\exceptionless\1.LaunchExceptionless.bat`. This will automatically launch ElasticSearch, IIS Express, and your default browser to the exceptionless website.
 
 ### Production 
 Please follow this section to set up Exceptionless in a production environment.

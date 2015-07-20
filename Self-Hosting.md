@@ -34,7 +34,7 @@ We recommend that you install and configure redis as it allows your app to work 
   1. Setup `Redis` servers  ([Linux](http://redis.io/download), [Windows](https://github.com/MSOpenTech/redis)). We **highly recommend** that you run it on Linux. We've found the Windows versions aren't as performant or reliable as the Linux versions.
   2. Update the RedisConnectionString in the `Web.config` file to point to your `Redis` servers.
 
-##### Clean URLS
+##### Clean urls
 You can enable clean urls (e.g., remove the hashbang **#!**) by following the steps below.
   1. Uncomment the `rewrite` node in the `web.config` file. You can find it at the bottom of the `system.webServer` section.
   2. Set `USE_HTML5_MODE` to `true` in the `app.config.*.js` file.

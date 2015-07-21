@@ -39,9 +39,10 @@ We recommend that you install and configure redis as it allows your app to work 
 
 ##### Clean urls
 You can enable clean urls (e.g., remove the hashbang `#!`) by following the steps below.
-  1. Uncomment the `rewrite` node in the `web.config` file. You can find it at the bottom of the `system.webServer` section.
+  1. Update the `Web.config` file 
+    1. Uncomment the `rewrite` node at the bottom of the `system.webServer` section.
+    2. Remove the `/#` from the end of the `BaseURL` setting.
   2. Set `USE_HTML5_MODE` to `true` in the `app.config.*.js` file.
-  3. Remove the `/#` from the end of the `BaseURL` setting in the `web.config` file.
 
 ## Requirements
 We **highly recommend** that you run ElasticSearch with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant or reliable as the Linux versions.

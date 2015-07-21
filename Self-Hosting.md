@@ -12,7 +12,7 @@ Please follow this section if you wish to test Exceptionless locally. This setup
 1. Please ensure that an PowerShell execution policy has been set.
   1. Open command prompt as an administrator.
   2. Enter [`powershell Set-ExecutionPolicy Unrestricted`](https://technet.microsoft.com/en-us/library/Ee176961.aspx)) and press enter.
-2. Double click on `c:\exceptionless\1.LaunchExceptionless.bat`. This will automatically launch ElasticSearch, IIS Express, and your default browser to the exceptionless website.
+2. Double click on `c:\exceptionless\Start.bat`. This will automatically launch ElasticSearch, IIS Express, and your default browser to the exceptionless website.
 
 ### Production 
 Please follow this section to set up Exceptionless in a production environment.

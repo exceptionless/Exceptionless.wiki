@@ -9,7 +9,8 @@ This section assumes that you meet the `minimum requirements` listed below and h
 ### Testing
 Please follow this section if you wish to test Exceptionless locally. This setup should **NOT** be used in production environments.
 
-* Double click on `c:\exceptionless\1.LaunchExceptionless.bat`. This will automatically launch ElasticSearch, IIS Express, and your default browser to the exceptionless website.
+1. Please ensure that an PowerShell execution policy has been defined. To do this open command prompt as an administrator and run [`powershell Set-ExecutionPolicy Unrestricted`](https://technet.microsoft.com/en-us/library/Ee176961.aspx)).
+2. Double click on `c:\exceptionless\1.LaunchExceptionless.bat`. This will automatically launch ElasticSearch, IIS Express, and your default browser to the exceptionless website.
 
 ### Production 
 Please follow this section to set up Exceptionless in a production environment.
@@ -52,6 +53,7 @@ We **highly recommend** that you run Redis on Linux. The Windows version is an u
 
 * Redis 2.8+
 * IIS Rewrite
+* Powershell
 
 ## Upgrading
 **Please ensure that you have backed up your installation of Exceptionless before upgrading!** 

@@ -9,7 +9,9 @@ This section assumes that you meet the `minimum requirements` listed below and h
 ### Testing
 Please follow this section if you wish to test Exceptionless locally. This setup should **NOT** be used in production environments.
 
-1. Please ensure that an PowerShell execution policy has been defined. To do this open command prompt as an administrator and run [`powershell Set-ExecutionPolicy Unrestricted`](https://technet.microsoft.com/en-us/library/Ee176961.aspx)).
+1. Please ensure that an PowerShell execution policy has been set.
+  1. Open command prompt as an administrator.
+  2. Enter [`powershell Set-ExecutionPolicy Unrestricted`](https://technet.microsoft.com/en-us/library/Ee176961.aspx)) and press enter.
 2. Double click on `c:\exceptionless\1.LaunchExceptionless.bat`. This will automatically launch ElasticSearch, IIS Express, and your default browser to the exceptionless website.
 
 ### Production 
@@ -45,7 +47,7 @@ You can enable clean urls (e.g., remove the hashbang `#!`) by following the step
 We **highly recommend** that you run ElasticSearch with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant or reliable as the Linux versions.
 
 * <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.5.1</a>
-* IIS 8+ (Production) / IIS Express (Evaluation)
+* IIS 8+ (Production) / [IIS Express 8+](https://www.microsoft.com/en-us/download/details.aspx?id=34679) (Evaluation)
 * <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html" target="_blank">ElasticSearch 1.7.0+</a>
 
 ### Optional

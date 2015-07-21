@@ -52,3 +52,30 @@ We **highly recommend** that you run Redis on Linux. The Windows version is an u
 
 * Redis 2.8+
 * IIS Rewrite
+
+## Upgrading
+**Please ensure that you have backed up your installation of Exceptionless before upgrading!** 
+
+After you've followed the Setup section above to upgrade to the latest version of Exceptionless. You'll need to to run the following jobs to migrate data from previous major versions of Exceptionless. Todo this run the following jobs from the `c:\exceptionless\wwwroot\App_Data\JobRunner` folder.
+
+### Upgrading from v1 to v2
+_Please note that upgrading from v1 to v2 requires that `Redis` is installed and configured. You should also ensure the `Job.exe.config` has been updated accordingly._
+```
+Job.exe -t "Exceptionless.EventMigration.StackMigrationJob, Exceptionless.EventMigration"
+Job.exe -t "Exceptionless.EventMigration.QueueEventMigrationsJob, Exceptionless.EventMigration"
+Job.exe -t "Exceptionless.EventMigration.EventMigrationJob, Exceptionless.EventMigration" -c
+```
+
+# Upgrading from v1 to v3
+_Please note that upgrading from v1 to v2 requires that `Redis` is installed and configured. You should also ensure the `Job.exe.config` has been updated accordingly._
+```
+Job.exe -t "Exceptionless.EventMigration.StackMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
+Job.exe -t "Exceptionless.EventMigration.QueueEventMigrationsJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
+Job.exe -t "Exceptionless.EventMigration.EventMigrationJob, Exceptionless.EventMigration" -c -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
+Job.exe -t "Exceptionless.EventMigration.OrganizationMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
+```
+
+### Upgrading from v2 to v3
+```
+Job.exe -t "Exceptionless.EventMigration.OrganizationMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
+```

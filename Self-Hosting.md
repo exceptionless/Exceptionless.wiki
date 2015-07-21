@@ -66,7 +66,7 @@ Job.exe -t "Exceptionless.EventMigration.QueueEventMigrationsJob, Exceptionless.
 Job.exe -t "Exceptionless.EventMigration.EventMigrationJob, Exceptionless.EventMigration" -c
 ```
 
-# Upgrading from v1 to v3
+### Upgrading from v1 to v3
 _Please note that upgrading from v1 to v2 requires that `Redis` is installed and configured. You should also ensure the `Job.exe.config` has been updated accordingly._
 ```
 Job.exe -t "Exceptionless.EventMigration.StackMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"

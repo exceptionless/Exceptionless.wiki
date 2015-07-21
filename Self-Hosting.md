@@ -17,7 +17,7 @@ Please follow this section if you wish to test Exceptionless locally. This setup
 ### Production 
 Please follow this section to set up Exceptionless in a production environment.
   1. Setup `Elasticsearch` ([Linux](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service.html), [Windows](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service-win.html)) with our [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/Libraries/elasticsearch.yml) config.
-  2. Setup IIS and add the Exceptionless website (`c:\exceptionless\wwwroot`).
+  2. Setup IIS (Enable `ASP.NET 4.5` and `Static Content` features) and add a new website (`c:\exceptionless\wwwroot`).
   3. Update the `Web.config` file
     1. `ElasticSearchConnectionString` should to point to your `Elasticsearch` servers.
     2. `BaseURL` should be set to the external url of the website. If you are not following the clean urls optional section below, please make sure you also add the hashbang (`/#`) to the base url.

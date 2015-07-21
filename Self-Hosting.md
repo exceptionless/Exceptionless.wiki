@@ -6,8 +6,8 @@ If you would rather host Exceptionless yourself, you will need to follow the sec
 
 This section assumes that you meet the `minimum requirements` listed below and have the [latest exceptionless release artifact zip](https://github.com/exceptionless/Exceptionless/releases) downloaded and extracted to `c:\exceptionless`. 
 
-### Evaluation
-Please follow this section if you wish to evaluate Exceptionless locally. This setup should **NOT** be used in production environments.
+### Testing
+Please follow this section if you wish to test Exceptionless locally. This setup should **NOT** be used in production environments.
 
 * Double click on `c:\exceptionless\1.LaunchExceptionless.bat`. This will automatically launch ElasticSearch, IIS Express, and your default browser to the exceptionless website.
 
@@ -17,7 +17,7 @@ Please follow this section to set up Exceptionless in a production environment.
   2. Setup IIS and add the Exceptionless website (`c:\exceptionless\wwwroot`).
   3. Update the `Web.config` file
     1. `ElasticSearchConnectionString` should to point to your `Elasticsearch` servers.
-    2. `BaseURL` should be set to the external url of the website.
+    2. `BaseURL` should be set to the external url of the website. If you are not following the clean urls optional section below, please make sure you also add the hashbang (`/#`) to the base url.
     3. `EnableSSL` should be set to true if you have SSL certificate installed (recommended).
     4. `WebsiteMode` should be set to `Production`.
     5. Please take a quick look at the config and set any other settings to your liking (e.g., mail settings).
@@ -42,7 +42,7 @@ You can enable clean urls (e.g., remove the hashbang **#!**) by following the st
 ## Requirements
 * <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.5.1</a>
 * IIS 8+ (Production) / IIS Express (Evaluation)
-* <a href="https://www.elastic.co/guide/en/elasticsearch/reference/1.6/setup.html" target="_blank">ElasticSearch 1.7.0+</a>
+* <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html" target="_blank">ElasticSearch 1.7.0+</a>
 
 ### Optional
 * Redis 2.8+

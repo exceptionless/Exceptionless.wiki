@@ -13,7 +13,7 @@ Please follow this section if you wish to test Exceptionless locally. This setup
 
 ### Production 
 Please follow this section to set up Exceptionless in a production environment.
-  1. Setup `Elasticsearch` ([Linux](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service.html), [Windows](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service-win.html)) with our [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/Libraries/elasticsearch.yml) config. We **highly recommend** that you run it with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant or reliable as the Linux versions.
+  1. Setup `Elasticsearch` ([Linux](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service.html), [Windows](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service-win.html)) with our [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/Libraries/elasticsearch.yml) config.
   2. Setup IIS and add the Exceptionless website (`c:\exceptionless\wwwroot`).
   3. Update the `Web.config` file
     1. `ElasticSearchConnectionString` should to point to your `Elasticsearch` servers.
@@ -31,7 +31,7 @@ Please follow this section to set up Exceptionless in a production environment.
 ##### Redis
 We recommend that you install and configure redis as it allows your app to work across multiple instances and state won't be lost when your app restarts.
 
-  1. Setup `Redis` servers  ([Linux](http://redis.io/download), [Windows](https://github.com/MSOpenTech/redis)). We **highly recommend** that you run it on Linux. We've found the Windows versions aren't as performant or reliable as the Linux versions.
+  1. Setup `Redis` servers  ([Linux](http://redis.io/download), [Windows](https://github.com/MSOpenTech/redis)). 
   2. Update the RedisConnectionString in the `Web.config` file to point to your `Redis` servers.
 
 ##### Clean urls
@@ -41,10 +41,14 @@ You can enable clean urls (e.g., remove the hashbang `#!`) by following the step
   3. Remove the `/#` from the end of the `BaseURL` setting in the `web.config` file.
 
 ## Requirements
+We **highly recommend** that you run ElasticSearch with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant or reliable as the Linux versions.
+
 * <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.5.1</a>
 * IIS 8+ (Production) / IIS Express (Evaluation)
 * <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html" target="_blank">ElasticSearch 1.7.0+</a>
 
 ### Optional
+We **highly recommend** that you run Redis on Linux. The Windows version is an unofficial port and as such isn't as reliable or performant as the Linux versions.
+
 * Redis 2.8+
 * IIS Rewrite

@@ -48,7 +48,7 @@ We **highly recommend** that you run ElasticSearch with at least a three node se
 * <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html" target="_blank">ElasticSearch 1.7.0+</a>
 
 ### Optional
-We **highly recommend** that you run Redis on Linux. The Windows version is an unofficial port and as such isn't as reliable or performant as the Linux versions.
+We **highly recommend** that you run Redis on Linux. The Windows version is an unofficial port. We've also found the Windows version to be not as reliable or performant.
 
 * Redis 2.8+
 * IIS Rewrite

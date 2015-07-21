@@ -59,7 +59,7 @@ We **highly recommend** that you run Redis on Linux. The Windows version is an u
 * Powershell
 
 ## Upgrading
-**Please ensure that you have backed up your installation of Exceptionless before upgrading!** 
+**Please ensure that you have created backups before upgrading!** 
 
 After you've followed the Setup section above to upgrade to the latest version of Exceptionless. You'll need to to run the following jobs to migrate data from previous major versions of Exceptionless. Todo this run the following jobs from the `c:\exceptionless\wwwroot\App_Data\JobRunner` folder.
 

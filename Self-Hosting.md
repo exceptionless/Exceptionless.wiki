@@ -45,7 +45,7 @@ You can enable clean urls (e.g., remove the hashbang `#!`) by following the step
   2. Set `USE_HTML5_MODE` to `true` in the `app.config.*.js` file.
 
 ## Requirements
-We **highly recommend** that you run ElasticSearch with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant or reliable as the Linux versions.
+We **highly recommend** that you run ElasticSearch with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant as the Linux versions.
 
 * <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.5.1</a>
 * IIS 8+ (Production) / [IIS Express 8+](https://www.microsoft.com/en-us/download/details.aspx?id=34679) (Testing)

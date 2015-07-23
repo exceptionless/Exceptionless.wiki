@@ -1,4 +1,4 @@
-We provide very reasonably priced hosting at Exceptionless. By using our hosted service, you are supporting the project and helping it get better! We also provide setup and support services.
+We provide very reasonably priced hosting at [Exceptionless](https://exceptionless.com). By using our hosted service, you are supporting the project and helping it get better! We also provide setup and support services.
 
 If you would rather host Exceptionless yourself, you will need to follow the sections below.
 

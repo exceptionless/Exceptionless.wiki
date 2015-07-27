@@ -9,6 +9,12 @@ This section assumes that you meet the **minimum requirements** listed below and
 ### Testing
 Please follow this section if you wish to test Exceptionless locally. This setup should **NOT** be used in production environments.
 
+#### Requirements
+* <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.5.1</a>
+* <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a> _The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows._
+* [IIS Express 8+](https://www.microsoft.com/en-us/download/details.aspx?id=34679)
+
+#### Steps
 1. Please ensure that an PowerShell execution policy has been set.
   1. Open command prompt as an administrator.
   2. Enter [`powershell Set-ExecutionPolicy Unrestricted`](https://technet.microsoft.com/en-us/library/Ee176961.aspx) and press enter.
@@ -16,6 +22,16 @@ Please follow this section if you wish to test Exceptionless locally. This setup
 
 ### Production 
 Please follow this section to set up Exceptionless in a production environment.
+
+#### Requirements
+We **highly recommend** that you run ElasticSearch with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant as the Linux versions.
+
+* <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.5.1</a>
+* <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a> _The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows._
+* IIS 8+
+* <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html" target="_blank">ElasticSearch 1.7.0+</a>
+
+#### Steps
   1. Setup Elasticsearch ([Linux](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service.html), [Windows](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service-win.html)) with our [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/Libraries/elasticsearch.yml) config.
   2. Setup IIS (Enable `ASP.NET 4.5` and `Static Content` features) and add a new website (`c:\exceptionless\wwwroot`).
   3. Update the `Web.config` file
@@ -32,32 +48,17 @@ Please follow this section to set up Exceptionless in a production environment.
 #### Optional
 
 ##### Redis
-We recommend that you install and configure redis as it allows your app to work across multiple instances and state won't be lost when your app restarts.
+We recommend that you install and configure redis as it allows your app to work across multiple instances and state won't be lost when your app restarts. We **highly recommend** that you run Redis 2.8+ on Linux. The Windows version is an unofficial port. We've also found the Windows version to be not as reliable or performant.
 
-  1. Setup Redis servers  ([Linux](http://redis.io/download), [Windows](https://github.com/MSOpenTech/redis)). 
+  1. Setup Redis 2.8+ ([Linux](http://redis.io/download), [Windows](https://github.com/MSOpenTech/redis)). 
   2. Update the RedisConnectionString in the `Web.config` file to point to your Redis servers.
 
 ##### Clean urls
-You can enable clean urls (e.g., remove the hashbang `#!`) by following the steps below.
+You can enable clean urls (e.g., remove the hashbang `#!`) by following the steps below. Before continuing, please ensure that you have [IIS Rewrite](http://www.iis.net/downloads/microsoft/url-rewrite) installed. 
   1. Update the `Web.config` file 
     1. Uncomment the `rewrite` node at the bottom of the `system.webServer` section.
     2. Remove the `/#` from the end of the `BaseURL` setting.
   2. Set `USE_HTML5_MODE` to `true` in the `app.config.*.js` file.
-
-## Requirements
-We **highly recommend** that you run ElasticSearch with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant as the Linux versions.
-
-* <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.5.1</a>
-* <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a> _The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows._
-* IIS 8+ (Production) / [IIS Express 8+](https://www.microsoft.com/en-us/download/details.aspx?id=34679) (Testing)
-* <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html" target="_blank">ElasticSearch 1.7.0+</a>
-
-### Optional
-We **highly recommend** that you run Redis on Linux. The Windows version is an unofficial port. We've also found the Windows version to be not as reliable or performant.
-
-* Redis 2.8+
-* IIS Rewrite
-* Powershell
 
 ## Upgrading
 **Please ensure that you have created backups before upgrading!** 

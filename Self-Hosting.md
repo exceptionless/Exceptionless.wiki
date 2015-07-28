@@ -1,25 +1,20 @@
-The sections below assume that you have the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) downloaded and extracted to `c:\exceptionless`. 
+The sections below assume that you have the [latest exceptionless release artifact zip](https://github.com/exceptionless/Exceptionless/releases) downloaded and extracted to `c:\exceptionless`. 
 
 # Testing
-If you would like to test Exceptionless locally, please follow this section. Note that this setup should **NOT** be used in production environments and is only for testing.
+Please follow this section or [watch this short YouTube video](http://www.youtube.com/watch?v=P01v289dR10) if you wish to test Exceptionless locally. This setup should **NOT** be used in production environments.
 
 ### Requirements
 * <a href="https://www.microsoft.com/en-us/download/details.aspx?id=40779" target="_blank">.NET 4.5.1</a>
-* <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a>
- * The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows.
+* <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a> _The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows._
 * [IIS Express 8+](https://www.microsoft.com/en-us/download/details.aspx?id=34679)
 * [PowerShell 3+](https://www.microsoft.com/en-us/download/details.aspx?id=34595)
- * Ensure a PowerShell execution policy has been set by opening a command prompt as administrator, entering [`powershell Set-ExecutionPolicy Unrestricted`](https://technet.microsoft.com/en-us/library/Ee176961.aspx), and pressing enter.
 
 ### Instructions
-Perform the below steps or [watch this short YouTube video](http://www.youtube.com/watch?v=P01v289dR10).
-
-1. Ensure **all** the above requirements are met.
-2. Extract the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
-3. "Unblock" the ZIP file by right clicking, going to properties, and clicking "Unblock."
-4. Double click on `Start.bat` in the extracted folder. This will automatically launch ElasticSearch (will install if necessary), IIS Express, and your default browser to the Exceptionless login/signup page.
-
-Now, you can create a local account, organization, and project (highlighted in the above video) and send errors to it to test things locally.
+1. Ensure **all **the above requirements are met.
+1. Ensure a PowerShell execution policy has been set.
+  1. Open command prompt as an administrator.
+  2. Enter [`powershell Set-ExecutionPolicy Unrestricted`](https://technet.microsoft.com/en-us/library/Ee176961.aspx) and press enter.
+2. Double click on `c:\exceptionless\Start.bat`. This will automatically launch ElasticSearch, IIS Express, and your default browser to the exceptionless website.
 
 # Production 
 Please follow this section to set up Exceptionless in a production environment.

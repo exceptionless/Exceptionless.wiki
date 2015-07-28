@@ -5,7 +5,8 @@ If you would like to test Exceptionless locally, please follow this section. Not
 
 ### Requirements
 * <a href="https://www.microsoft.com/en-us/download/details.aspx?id=40779" target="_blank">.NET 4.5.1</a>
-* <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a> _The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows._
+* <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a>
+ * The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows.
 * [IIS Express 8+](https://www.microsoft.com/en-us/download/details.aspx?id=34679)
 * [PowerShell 3+](https://www.microsoft.com/en-us/download/details.aspx?id=34595)
  * Ensure a PowerShell execution policy has been set by opening a command prompt as administrator, entering [`powershell Set-ExecutionPolicy Unrestricted`](https://technet.microsoft.com/en-us/library/Ee176961.aspx), and pressing enter.

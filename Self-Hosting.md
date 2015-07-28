@@ -1,20 +1,23 @@
-The sections below assume that you have the [latest exceptionless release artifact zip](https://github.com/exceptionless/Exceptionless/releases) downloaded and extracted to `c:\exceptionless`. 
-
 # Testing
-Please follow this section or [watch this short YouTube video](http://www.youtube.com/watch?v=P01v289dR10) if you wish to test Exceptionless locally. This setup should **NOT** be used in production environments.
-
+If you would like to test Exceptionless locally, please follow this section. Note that this setup should **NOT** be used in production environments and is only for testing.
+ 
 ### Requirements
 * <a href="https://www.microsoft.com/en-us/download/details.aspx?id=40779" target="_blank">.NET 4.5.1</a>
-* <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a> _The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows._
+* <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a>
+ * The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows.
 * [IIS Express 8+](https://www.microsoft.com/en-us/download/details.aspx?id=34679)
 * [PowerShell 3+](https://www.microsoft.com/en-us/download/details.aspx?id=34595)
-
+ * Ensure a PowerShell execution policy has been set by opening a command prompt as administrator, entering [`powershell Set-ExecutionPolicy Unrestricted`](https://technet.microsoft.com/en-us/library/Ee176961.aspx), and pressing enter.
+ 
 ### Instructions
-1. Ensure **all **the above requirements are met.
-1. Ensure a PowerShell execution policy has been set.
-  1. Open command prompt as an administrator.
-  2. Enter [`powershell Set-ExecutionPolicy Unrestricted`](https://technet.microsoft.com/en-us/library/Ee176961.aspx) and press enter.
-2. Double click on `c:\exceptionless\Start.bat`. This will automatically launch ElasticSearch, IIS Express, and your default browser to the exceptionless website.
+Perform the below steps or [watch this short YouTube video](http://www.youtube.com/watch?v=P01v289dR10).
+ 
+1. Ensure **all** the above requirements are met.
+2. Extract the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
+3. Unblock the ZIP file by right clicking, going to properties, clicking `Unblock` and then the `Apply` buttons.
+4. Double click on `Start.bat` in the extracted folder. This will automatically launch ElasticSearch , IIS Express, and your default browser to the Exceptionless login page.
+ 
+Now, you can create a local account, organization, and project (highlighted in the above video) and send errors to it to test things locally.
 
 # Production 
 Please follow this section to set up Exceptionless in a production environment.
@@ -22,24 +25,30 @@ Please follow this section to set up Exceptionless in a production environment.
 ### Requirements
 We **highly recommend** that you run ElasticSearch with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant as the Linux versions.
 
-* <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.5.1</a>
-* <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a> _The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows._
+* <a href="https://www.microsoft.com/en-us/download/details.aspx?id=40779" target="_blank">.NET 4.5.1</a>
+* <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a>
+ * The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" 
 * IIS 8+
 * <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html" target="_blank">ElasticSearch 1.7.0+</a>
 
 ### Instructions
-  1. Setup Elasticsearch ([Linux](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service.html), [Windows](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service-win.html)) with our [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/Libraries/elasticsearch.yml) config.
-  2. Setup IIS (Enable `ASP.NET 4.5` and `Static Content` features) and add a new website (`c:\exceptionless\wwwroot`).
-  3. Update the `Web.config` file
+  1. Ensure **all** the above requirements are met.
+  2. Extract the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
+  3. Unblock the ZIP file by right clicking, going to properties, clicking `Unblock` and then the `Apply` buttons.
+  4. Setup Elasticsearch ([Linux](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service.html), [Windows](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service-win.html)) with our [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/Libraries/elasticsearch.yml) config.
+  5. Setup IIS (Enable `ASP.NET 4.5` and `Static Content` features) and add a new website pointing to the `wwwroot` folder that can be found inside of the extracted folder from step 2.
+  6. Update the `Web.config` file
     1. `ElasticSearchConnectionString` should to point to your Elasticsearch servers.
     2. `BaseURL` should be set to the external url of the website. If you are not following the clean urls optional section below, please make sure you also add the hashbang (`/#`) to the base url.
     3. `EnableSSL` should be set to true if you have SSL certificate installed (recommended).
     4. `WebsiteMode` should be set to `Production`.
     5. Please take a quick look at the config and set any other settings to your liking (e.g., mail settings).
-  4. Update the `app.config.*.js` file
+  7. Update the `app.config.*.js` file
     1. `BASE_URL` should be set to the external url of the website.
     2. `USE_SSL` should be set to true if you have SSL certificate installed (recommended).
-  5. [Configure your clients](https://github.com/exceptionless/Exceptionless.Net/wiki/Configuration#self-hosted-options) to send errors to your website.
+  8. [Configure your clients](https://github.com/exceptionless/Exceptionless.Net/wiki/Configuration#self-hosted-options) to send errors to your website.
+
+Now, you can create a local account, organization, and project and send errors to it.
 
 ### Optional
 
@@ -59,7 +68,7 @@ You can enable clean urls (e.g., remove the hashbang `#!`) by following the step
 # Upgrading
 **Please ensure that you have created backups before upgrading!** 
 
-After you've followed the Setup section above to upgrade to the latest version of Exceptionless. You'll need to to run the following jobs to migrate data from previous major versions of Exceptionless. Todo this run the following jobs from the `c:\exceptionless\wwwroot\App_Data\JobRunner` folder.
+After you've followed the Setup section above to upgrade to the latest version of Exceptionless. You'll need to to run the following jobs to migrate data from previous major versions of Exceptionless. Todo this run the following jobs from the `\wwwroot\App_Data\JobRunner` folder.
 
 ## Upgrading from v1 to v3
 _Please note that upgrading from v1 to v3 requires that `Redis` is installed and configured. You should also ensure the `Job.exe.config` has been updated accordingly._

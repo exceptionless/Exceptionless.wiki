@@ -18,7 +18,7 @@ Perform the below steps or [watch this short YouTube video](http://www.youtube.c
   2. Enter [`powershell Set-ExecutionPolicy Unrestricted`](https://technet.microsoft.com/en-us/library/Ee176961.aspx) and press enter.
 3. Extract the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
 4. "Unblock" the ZIP file by right clicking, going to properties, and clicking "Unblock."
-5. Double click on `c:\exceptionless\Start.bat`. This will automatically launch ElasticSearch, IIS Express, and your default browser to the exceptionless website.
+5. Double click on `Start.bat` in the extracted folder. This will automatically launch ElasticSearch (will install if necessary), IIS Express, and your default browser to the Exceptionless login/signup page.
 
 Now, you can create a local account, organization, and project (highlighted in the above video) and send errors to it to test things locally.
 

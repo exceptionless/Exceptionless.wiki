@@ -1,4 +1,4 @@
-The sections below assume that you have the [latest Exceptionless release artifact zip](https://github.com/exceptionless/Exceptionless/releases) downloaded and extracted to `c:\exceptionless`. 
+The sections below assume that you have the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) downloaded and extracted to `c:\exceptionless`. 
 
 # Testing
 If you would like to test Exceptionless locally, please follow this section. Note that this setup should **NOT** be used in production environments and is only for testing.
@@ -13,11 +13,12 @@ If you would like to test Exceptionless locally, please follow this section. Not
 Perform the below steps or [watch this short YouTube video](http://www.youtube.com/watch?v=P01v289dR10).
 
 1. Ensure **all** the above requirements are met.
-1. Ensure a PowerShell execution policy has been set.
+2. Ensure a PowerShell execution policy has been set.
   1. Open command prompt as an administrator.
   2. Enter [`powershell Set-ExecutionPolicy Unrestricted`](https://technet.microsoft.com/en-us/library/Ee176961.aspx) and press enter.
-
-2. Double click on `c:\exceptionless\Start.bat`. This will automatically launch ElasticSearch, IIS Express, and your default browser to the exceptionless website.
+3. Extract the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
+4. "Unblock" the ZIP file by right clicking, going to properties, and clicking "Unblock."
+5. Double click on `c:\exceptionless\Start.bat`. This will automatically launch ElasticSearch, IIS Express, and your default browser to the exceptionless website.
 
 # Production 
 Please follow this section to set up Exceptionless in a production environment.

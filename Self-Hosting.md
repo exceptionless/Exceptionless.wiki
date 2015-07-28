@@ -4,7 +4,7 @@ The sections below assume that you have the [latest exceptionless release artifa
 Please follow this section or [watch this short YouTube video](http://www.youtube.com/watch?v=P01v289dR10) if you wish to test Exceptionless locally. This setup should **NOT** be used in production environments.
 
 ### Requirements
-* <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.5.1</a>
+* <a href="https://www.microsoft.com/en-us/download/details.aspx?id=40779" target="_blank">.NET 4.5.1</a>
 * <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a> _The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows._
 * [IIS Express 8+](https://www.microsoft.com/en-us/download/details.aspx?id=34679)
 * [PowerShell 3+](https://www.microsoft.com/en-us/download/details.aspx?id=34595)

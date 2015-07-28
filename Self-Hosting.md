@@ -7,6 +7,7 @@ Please follow this section or [watch this short YouTube video](http://www.youtub
 * <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.5.1</a>
 * <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a> _The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows._
 * [IIS Express 8+](https://www.microsoft.com/en-us/download/details.aspx?id=34679)
+* [PowerShell 3+](https://www.microsoft.com/en-us/download/details.aspx?id=34595)
 
 ### Instructions
 1. Please ensure that an PowerShell execution policy has been set.

@@ -1,7 +1,9 @@
-This section assumes that you have the [latest exceptionless release artifact zip](https://github.com/exceptionless/Exceptionless/releases) downloaded and extracted to `c:\exceptionless`. 
+The sections below assume that you have the [latest exceptionless release artifact zip](https://github.com/exceptionless/Exceptionless/releases) downloaded and extracted to `c:\exceptionless`. 
 
 # Testing
-Please follow this section if you wish to test Exceptionless locally. This setup should **NOT** be used in production environments.
+Please follow this section or watch the video below if you wish to test Exceptionless locally. This setup should **NOT** be used in production environments.
+
+[![Self Hosting Exceptionless](http://img.youtube.com/vi/P01v289dR10/hqdefault.jpg)](http://www.youtube.com/watch?v=P01v289dR10 "Self Hosting Exceptionless")
 
 ### Requirements
 * <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.5.1</a>

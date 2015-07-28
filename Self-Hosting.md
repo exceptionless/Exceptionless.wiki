@@ -1,7 +1,7 @@
-The sections below assume that you have the [latest exceptionless release artifact zip](https://github.com/exceptionless/Exceptionless/releases) downloaded and extracted to `c:\exceptionless`. 
+The sections below assume that you have the [latest Exceptionless release artifact zip](https://github.com/exceptionless/Exceptionless/releases) downloaded and extracted to `c:\exceptionless`. 
 
 # Testing
-Please follow this section or [watch this short YouTube video](http://www.youtube.com/watch?v=P01v289dR10) if you wish to test Exceptionless locally. This setup should **NOT** be used in production environments.
+If you would like to test Exceptionless locally, please follow this section. Note that this setup should **NOT** be used in production environments and is only for testing.
 
 ### Requirements
 * <a href="https://www.microsoft.com/en-us/download/details.aspx?id=40779" target="_blank">.NET 4.5.1</a>
@@ -10,9 +10,13 @@ Please follow this section or [watch this short YouTube video](http://www.youtub
 * [PowerShell 3+](https://www.microsoft.com/en-us/download/details.aspx?id=34595)
 
 ### Instructions
-1. Please ensure that an PowerShell execution policy has been set.
+Perform the below steps or [watch this short YouTube video](http://www.youtube.com/watch?v=P01v289dR10).
+
+1. Ensure **all** the above requirements are met.
+1. Ensure a PowerShell execution policy has been set.
   1. Open command prompt as an administrator.
   2. Enter [`powershell Set-ExecutionPolicy Unrestricted`](https://technet.microsoft.com/en-us/library/Ee176961.aspx) and press enter.
+
 2. Double click on `c:\exceptionless\Start.bat`. This will automatically launch ElasticSearch, IIS Express, and your default browser to the exceptionless website.
 
 # Production 

@@ -27,7 +27,7 @@ We **highly recommend** that you run ElasticSearch with at least a three node se
 
 * <a href="https://www.microsoft.com/en-us/download/details.aspx?id=40779" target="_blank">.NET 4.5.1</a>
 * <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a>
- * The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" 
+ * The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows.
 * IIS 8+
 * <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html" target="_blank">ElasticSearch 1.7.0+</a>
 

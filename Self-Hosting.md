@@ -20,6 +20,8 @@ Perform the below steps or [watch this short YouTube video](http://www.youtube.c
 4. "Unblock" the ZIP file by right clicking, going to properties, and clicking "Unblock."
 5. Double click on `c:\exceptionless\Start.bat`. This will automatically launch ElasticSearch, IIS Express, and your default browser to the exceptionless website.
 
+Now, you can create a local account, organization, and project (highlighted in the above video) and send errors to it to test things locally.
+
 # Production 
 Please follow this section to set up Exceptionless in a production environment.
 

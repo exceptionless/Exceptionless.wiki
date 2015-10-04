@@ -5,7 +5,7 @@
 
 [Here's a sample of the data](https://github.com/exceptionless/Exceptionless/tree/master/Source/Tests/Plugins/WebHookData) that will be posted.
 
-Below is a sample MVC Controller implementation of how you could consuming this data. Your implementation will obviously vary based on your development stack.
+Below is a sample MVC Controller implementation of how you could consume this data. Your implementation will obviously vary based on your development stack.
 
     [HttpPost]
     public void Integration()

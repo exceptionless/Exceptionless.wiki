@@ -8,6 +8,7 @@
  * [Filters & Search](Filtering-Searching)
  * [Email Notifications](Real-Time-Email-Notifications)
  * [Bulk Actions](Bulk-Actions)
+ * [Integrations](Integrations)
  * [FAQs](Frequently-Asked-Questions)
  * [Self Hosting](Self-Hosting)
 

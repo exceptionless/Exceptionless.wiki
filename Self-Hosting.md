@@ -2,7 +2,7 @@
 If you would like to test Exceptionless locally, please follow this section. Note that this setup should **NOT** be used in production environments and is only for testing.
  
 ### Requirements
-* <a href="https://www.microsoft.com/en-us/download/details.aspx?id=40779" target="_blank">.NET 4.5.1</a>
+* <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.6</a>
 * <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a>
  * The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows.
 * [IIS Express 8+](https://www.microsoft.com/en-us/download/details.aspx?id=34679)
@@ -25,18 +25,18 @@ Please follow this section to set up Exceptionless in a production environment.
 ### Requirements
 We **highly recommend** that you run ElasticSearch with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant as the Linux versions.
 
-* <a href="https://www.microsoft.com/en-us/download/details.aspx?id=40779" target="_blank">.NET 4.5.1</a>
+* <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.6</a>
 * <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a>
  * The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows.
 * IIS 8+
-* <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html" target="_blank">ElasticSearch 1.7.0+</a>
+* <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html" target="_blank">ElasticSearch 1.7.3+</a>
 
 ### Instructions
   1. Ensure **all** the above requirements are met.
   2. Extract the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
   3. Unblock the ZIP file by right clicking, going to properties, clicking `Unblock` and then the `Apply` buttons.
   4. Setup Elasticsearch ([Linux](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service.html), [Windows](http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/setup-service-win.html)) with our [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/Libraries/elasticsearch.yml) config.
-  5. Setup IIS (Enable `ASP.NET 4.5` and `Static Content` features) and add a new website pointing to the `wwwroot` folder that can be found inside of the extracted folder from step 2.
+  5. Setup IIS (Enable `ASP.NET 4.6` and `Static Content` features) and add a new website pointing to the `wwwroot` folder that can be found inside of the extracted folder from step 2.
   6. Update the `Web.config` file
     1. `ElasticSearchConnectionString` should to point to your Elasticsearch servers.
     2. `BaseURL` should be set to the external url of the website. If you are not following the clean urls optional section below, please make sure you also add the hashbang (`/#`) to the base url.
@@ -68,9 +68,11 @@ You can enable clean urls (e.g., remove the hashbang `#!`) by following the step
 # Upgrading
 **Please ensure that you have created backups before upgrading!** 
 
+**If you are upgrading from v1 or v2 you will need to upgrade to v3 before upgrading to the latest release.**
+
 After you've followed the Setup section above to upgrade to the latest version of Exceptionless. You'll need to to run the following jobs to migrate data from previous major versions of Exceptionless. Todo this run the following jobs from the `\wwwroot\App_Data\JobRunner` folder.
 
-## Upgrading from v1 to v3
+## Upgrading from v1 to v3.0
 _Please note that upgrading from v1 to v3 requires that `Redis` is installed and configured. You should also ensure the `Job.exe.config` has been updated accordingly._
 ```
 Job.exe -t "Exceptionless.EventMigration.StackMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
@@ -79,7 +81,7 @@ Job.exe -t "Exceptionless.EventMigration.EventMigrationJob, Exceptionless.EventM
 Job.exe -t "Exceptionless.EventMigration.OrganizationMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
 ```
 
-## Upgrading from v2 to v3
+## Upgrading from v2 to v3.0
 ```
 Job.exe -t "Exceptionless.EventMigration.OrganizationMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
 ```

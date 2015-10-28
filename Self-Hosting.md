@@ -15,7 +15,7 @@ Perform the below steps or [watch this short YouTube video](http://www.youtube.c
 1. Ensure **all** the above requirements are met.
 2. Extract the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
 3. Unblock the ZIP file by right clicking, going to properties, clicking `Unblock` and then the `Apply` buttons.
-4. Double click on `Start.bat` in the extracted folder. This will automatically launch ElasticSearch , IIS Express, and your default browser to the Exceptionless login page.
+4. Double click on `Start.bat` in the extracted folder. This will automatically launch Elasticsearch , IIS Express, and your default browser to the Exceptionless login page.
  
 Now, you can create a local account, organization, and project (highlighted in the above video) and send errors to it to test things locally.
 
@@ -23,13 +23,13 @@ Now, you can create a local account, organization, and project (highlighted in t
 Please follow this section to set up Exceptionless in a production environment.
 
 ### Requirements
-We **highly recommend** that you run ElasticSearch with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant as the Linux versions.
+We **highly recommend** that you run Elasticsearch with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant as the Linux versions.
 
 * <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.6</a>
 * <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a>
  * The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows.
 * IIS 8+
-* <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html" target="_blank">ElasticSearch 1.7.3+</a>
+* <a href="https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html" target="_blank">ElasticSearch 1.7.3 (We have not tested Elasticsearch 2.0)</a>
 
 ### Instructions
   1. Ensure **all** the above requirements are met.

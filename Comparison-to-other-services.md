@@ -13,9 +13,11 @@ Feature Title | Exceptionless | Application Insights | Elmah | Raygun
 API documentation (1) | X |  |  | P
 Bot filtering (2) | X | ? |  | 
 Comment on events |  | ? |  | X
+Detailed error reports | X | ? |  | X
 Email notifications | X | ? | X | X
 Filter by date range | X | ? |  | X
 Fine grained notifications | X | ? |  | X
+First class custom data (3) | X | ? |  | 
 Intelligent stacking | X | ? |  | X
 Mark events as fixed | X | ? |  | X
 Mark events as hidden | X | ? |  | X
@@ -30,7 +32,7 @@ Support | X | X |  | X
 Support multiple platforms | X | X |  | X
 Third party integrations | X | ? |  | X
 Track broken links | X | ? | X | X
-Track exceptions | X | X | X | X
+Track errors | X | X | X | X
 Track releases |  | ? |  | X
 Track feature usage | X | ? |  | 
 Track log messages | X | ? |  | 
@@ -39,3 +41,4 @@ Webhooks | X | ? |  | X
 
 (1) A 100% documented api allows you to easily create new clients or create custom dashboards.
 (2) Automatically filters out errors caused by bots. This ensures you see less noise.
+(3) Send us custom data on any event and promote it to a first class tab.

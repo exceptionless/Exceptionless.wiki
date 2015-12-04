@@ -3,7 +3,7 @@
 This is a comparison of features between Exceptionless and other similar software.
 
 - Only features present in at least one of the listed softwares can be added here.
-- Use **X** for present, **P** for partial, **?** for unknown, **empty box** for absent.
+- Use **X** for present, **?** for unknown, **empty box** for absent.
 - Keep the table ordered by Feature Title.
 - Keep Feature Titles under 50 chars.
 - If it is not obvious what the feature is from the title, link to a new explanation as (Y), where Y is unused.

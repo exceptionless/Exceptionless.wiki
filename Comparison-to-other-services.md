@@ -19,6 +19,7 @@ Mark events as fixed | X | ? | ? | ?
 Mark events as hidden | X | ? | ? | ?
 Multiple users per project | X | ? | ? | ? 
 Open source | X |  | X |
+Realtime client configuration | X | ? | ? | ? 
 Realtime dashboards with charts | X | ? | ? | X
 Search | X | ? | ? | ? 
 Search by user data | X | ? | ? | ? 

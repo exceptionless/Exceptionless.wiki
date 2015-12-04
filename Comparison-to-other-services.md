@@ -39,6 +39,6 @@ Track log messages | X | ? |  |
 Track any event type | X |  |  | 
 Webhooks | X | ? |  | X
 
-(1) A 100% documented api allows you to easily create new clients or create custom dashboards.
-(2) Automatically filters out errors caused by bots. This ensures you see less noise.
-(3) Send us custom data on any event and promote it to a first class tab.
+1. A 100% documented api allows you to easily create new clients or create custom dashboards.
+2. Automatically filters out errors caused by bots. This ensures you see less noise.
+3. Send us custom data on any event and promote it to a first class tab.

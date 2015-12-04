@@ -11,27 +11,27 @@ This is a comparison of features between Exceptionless and other similar softwar
 Feature Title | Exceptionless | Application Insights | Elmah | Raygun
 ---|---|---|---|---
 API documentation (1) | X |  |  | P
-Email notifications | X | ? | ? | X
-Filter by date range | X | ? | ? | X
-Fine grained notifications | X | ? | ? | X
-Intelligent stacking | X | ? | ? | X
-Mark events as fixed | X | ? | ? | ?
-Mark events as hidden | X | ? | ? | ?
-Multiple users per project | X | ? | ? | ? 
+Email notifications | X | ? | X | X
+Filter by date range | X | ? |  | X
+Fine grained notifications | X | ? |  | X
+Intelligent stacking | X | ? |  | X
+Mark events as fixed | X | ? |  | ?
+Mark events as hidden | X | ? |  | ?
+Multiple users per project | X | ? |  | ? 
 Open source | X |  | X |
-Realtime client configuration | X | ? | ? | ? 
-Realtime dashboards with charts | X | ? | ? | X
-Search | X | ? | ? | ? 
-Search by user data | X | ? | ? | ? 
+Realtime client configuration | X | ? |  | ? 
+Realtime dashboards with charts | X | ? |  | X
+Search | X | ? |  | ? 
+Search by user data | X | ? |  | ? 
 Self host | X |  | X | 
-Support | X | X | ? | X
+Support | X | X |  | X
 Support multiple platforms | X | X |  | X
-Third party integrations | X | ? | ? | X
-Track broken links | X | ? | ? | ?
+Third party integrations | X | ? |  | X
+Track broken links | X | ? | X | ?
 Track exceptions | X | X | X | X
-Track feature usage | X | ? | ? | ?
-Track log messages | X | ? | ? | ?
+Track feature usage | X | ? |  | ?
+Track log messages | X | ? |  | ?
 Track any event type | X |  |  | 
-Webhooks | X | ? | ? | ?
+Webhooks | X | ? |  | ?
 
 (1) A 100% documented api allows you to easily create new clients or create custom dashboards.

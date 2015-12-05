@@ -10,35 +10,36 @@ This is a comparison of features between Exceptionless and other similar softwar
 
 Feature Title | Exceptionless | Application Insights | Elmah | Raygun
 ---|---|---|---|---
-Bot filtering (1) | X | ? |  | 
-Comment on events |  | ? |  | X
-Detailed error reports | X | ? |  | X
-Email notifications | X | ? | X | X
+Bot filtering (1) | X |  |  | 
+Comment on events |  |  |  | X
+Detailed error reports | X | X |  | X
+Email notifications | X | X | X | X
 Error Collection API | X |  |  | X
-Filter by date range | X | ? |  | X
-Fine grained notifications | X | ? |  | X
-First class custom data (2) | X | ? |  | 
-Intelligent stacking | X | ? |  | X
-Mark events as fixed | X | ? |  | X
-Mark events as hidden | X | ? |  | X
-Multiple users per project | X | ? |  | X
+Export events |  | X | X |
+Filter by date range | X | X |  | X
+Fine grained notifications | X | X |  | X
+First class custom data (2) | X |  |  | 
+Intelligent stacking | X | X |  | X
+Mark events as fixed | X |  |  | X
+Mark events as hidden | X |  |  | X
+Multiple users per project | X | X |  | X
 Open source | X |  | X |
-Realtime client configuration | X | ? |  |  
-Realtime dashboards with charts | X | ? |  |
+Realtime client configuration | X |  |  |  
+Realtime dashboards with charts | X |  |  |
 Rest API | X |  |  | 
-Search | X | ? |  | X 
-Search by user data | X | ? |  |  
+Search | X | X |  | X 
+Search by user data | X |  |  |  
 Self host | X |  | X | 
 Support | X | X |  | X
 Support multiple platforms | X | X |  | X
-Third party integrations | X | ? |  | X
-Track broken links | X | ? | X | X
+Third party integrations | X |  |  | X
+Track broken links | X | X | X | X
 Track errors | X | X | X | X
-Track releases |  | ? |  | X
-Track feature usage | X | ? |  | 
-Track log messages | X | ? |  | 
-Track any event type | X |  |  | 
-Webhooks | X | ? |  | X
+Track releases |  |  |  | X
+Track feature usage | X |  |  | 
+Track log messages | X |  |  | 
+Track any event type | X | X |  | 
+Webhooks | X |  |  | X
 
 1. Automatically filters out errors caused by bots. This ensures you see less noise.
 2. Send us custom data on any event and promote it to a first class tab.

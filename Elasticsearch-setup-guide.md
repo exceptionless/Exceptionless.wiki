@@ -250,7 +250,7 @@ curl -XPUT "localhost:9200/_snapshot/ex_stacks/$DATE?wait_for_completion=true" -
 }'
 ```
 
-Create the stacks organizations script
+Create the organizations snapshot script
 ```sh
 touch organizations_snapshot
 chmod +x organizations_snapshot

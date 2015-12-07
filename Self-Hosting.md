@@ -29,7 +29,7 @@ We **highly recommend** that you run Elasticsearch with at least a three node se
 * <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a>
  * The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows.
 * IIS 8+
-* <a href="https://www.elastic.co/guide/en/elasticsearch/reference/1.7/setup.html" target="_blank">ElasticSearch 1.7.3 (We have not tested Elasticsearch 2.0)</a>  We also have a guide located [here](https://github.com/exceptionless/Exceptionless/wiki/Elasticsearch-setup-guide).
+* <a href="https://www.elastic.co/guide/en/elasticsearch/reference/1.7/setup.html" target="_blank">ElasticSearch 1.7.3 (We have not tested Elasticsearch 2.0)</a>.  We also have a guide located [here](https://github.com/exceptionless/Exceptionless/wiki/Elasticsearch-setup-guide).
 
 ### Instructions
   1. Ensure **all** the above requirements are met.

@@ -152,7 +152,7 @@ sudo /bin/systemctl enable elasticsearch.service
 ```
 
 ## Backups
-This section assumes that you've configured the Cloud-Azure plugin in the previous configuration step with your Azure blob storage access keys.
+This section assumes that you've configured the Cloud-Azure plugin in the previous configuration step with your Azure blob storage access keys. The cleanup scripts require you to install [curator](https://www.elastic.co/guide/en/elasticsearch/client/curator/current/installation.html).
 
 #### Create new snapshot repositories
 We'll create a new [snapshot repository](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/modules-snapshots.html). You'll need to follow this step as well if you wish to restore production data to a secondary cluster.

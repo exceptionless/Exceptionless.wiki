@@ -53,9 +53,9 @@ Now, you can create a local account, organization, and project and send errors t
 ### Optional
 
 #### Redis
-We recommend that you install and configure redis as it allows your app to work across multiple instances and state won't be lost when your app restarts. We **highly recommend** that you run Redis 2.8+ on Linux. The Windows version is an unofficial port. We've also found the Windows version to be not as reliable or performant.
+We recommend that you install and configure redis as it allows your app to work across multiple instances and state won't be lost when your app restarts. We **highly recommend** that you run Redis 3.0+ on Linux. The Windows version is an unofficial port. We've also found the Windows version to be not as reliable or performant.
 
-  1. Setup Redis 2.8+ ([Linux](http://redis.io/download), [Windows](https://github.com/MSOpenTech/redis)). 
+  1. Setup Redis 3.0+ ([Linux](http://redis.io/download), [Windows](https://github.com/MSOpenTech/redis)). 
   2. Update the RedisConnectionString in the `Web.config` file to point to your Redis servers.
 
 #### Clean urls

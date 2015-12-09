@@ -12,7 +12,7 @@ sudo apt-get upgrade
 ```
 
 ## Installing Elasticsearch
-**Please not that this guide will [install Elasticsearch 1.7.x](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/setup-repositories.html) and not the recent 2.x release.**
+**Please note that this guide will [install Elasticsearch 1.7.x](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/setup-repositories.html) and not the recent 2.x release.**
 
 #### Install the latest version of Java:
 ```sh

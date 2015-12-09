@@ -56,7 +56,7 @@ Now, you can create a local account, organization, and project and send errors t
 We recommend that you install and configure redis as it allows your app to work across multiple instances and state won't be lost when your app restarts. We **highly recommend** that you run Redis 3.0+ on Linux. The Windows version is an unofficial port. We've also found the Windows version to be not as reliable or performant.
 
   1. Setup Redis 3.0+ ([Linux](http://redis.io/download), [Windows](https://github.com/MSOpenTech/redis)). 
-  2. Update the RedisConnectionString in the `Web.config` file to point to your Redis servers.
+  2. Update the RedisConnectionString in the `Web.config` file to point to your Redis servers. Here is an example connection string that connects to a local Redis instance: `localhost:6379,abortConnect=false`. 
 
 #### Clean urls
 You can enable clean urls (e.g., remove the hashbang `#!`) by following the steps below. Before continuing, please ensure that you have [IIS Rewrite](http://www.iis.net/downloads/microsoft/url-rewrite) installed. 

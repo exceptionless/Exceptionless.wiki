@@ -9,7 +9,7 @@
  * [Email Notifications](Real-Time-Email-Notifications)
  * [Bulk Actions](Bulk-Actions)
  * [Integrations](Integrations)
- * [Elastic Search Logging Configuration](Elastic-Search-Logging)
+ * [Elastic Search Logging](Elastic-Search-Logging)
  * [FAQs](Frequently-Asked-Questions)
  * [Self Hosting](Self-Hosting)
 

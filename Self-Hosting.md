@@ -68,7 +68,7 @@ You can enable clean urls (e.g., remove the hashbang `#!`) by following the step
 # Upgrading
 **Please ensure that you have created backups before upgrading!** 
 
-**If you are upgrading from v1 or v2 you will need to upgrade to v3 before upgrading to the latest release.**
+**If you are upgrading from v1 or v2 you will need to upgrade to v3.0 before upgrading to the latest release.**
 
 After you've followed the Setup section above to upgrade to the latest version of Exceptionless. You'll need to to run the following jobs to migrate data from previous major versions of Exceptionless. Todo this run the following jobs from the `\wwwroot\App_Data\JobRunner` folder.
 

@@ -44,4 +44,4 @@ Webhooks | X |  |  | X
 
 1. Automatically filters out errors caused by bots. This ensures you see less noise.
 2. Send us custom data on any event and promote it to a first class tab.
-3. Automatically tracks users sessions. Please note that this is a paid add on for Raygun Pulse (**149/mo**).
+3. Automatically tracks users sessions. Please note that this is a paid add on for Raygun Pulse (**$149/mo**).

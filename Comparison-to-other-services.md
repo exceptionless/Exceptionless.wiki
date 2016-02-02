@@ -33,6 +33,7 @@ Self host | X |  | X |
 Support | X | X |  | X
 Support multiple platforms | X | X |  | X
 Third party integrations | X |  |  | X
+Track user sessions (3) | X |  |  | X
 Track broken links | X | X | X | X
 Track errors | X | X | X | X
 Track releases |  |  |  | X
@@ -43,3 +44,4 @@ Webhooks | X |  |  | X
 
 1. Automatically filters out errors caused by bots. This ensures you see less noise.
 2. Send us custom data on any event and promote it to a first class tab.
+3. Automatically tracks users sessions. Please note that this is a paid add on for Raygun Pulse ($144/mo).

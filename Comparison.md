@@ -5,7 +5,6 @@ Feature Title | Exceptionless | Application Insights | Elmah | Raygun
 Open Source | X |  | X |
 Free Self Hosting | X |  | X | 
 Detailed error reports | X | X |  | X
-Comment on Events |  |  |  | X
 Email Notifications | X | X | X | X
 Error Collection API | X |  |  | X
 Export Events |  | X | X |
@@ -15,10 +14,11 @@ Real-time Client Configuration | X |  |  |
 Real-time Dashboards | X |  |  |
 Rest API | X |  |  | 
 Search | X | X |  | X 
+Search Custom Fields | X |  |  |  
 Intelligent Stacking | X | X |  | X
 Mark Fixed | X |  |  | X
 Mark Hidden | X |  |  | X
-Search Custom Fields | X |  |  |  
+Comment on Events |  |  |  | X
 Support Multiple Platforms | X | X |  | X
 User Sessions (3) | X |  |  | X
 Broken Links | X | X | X | X

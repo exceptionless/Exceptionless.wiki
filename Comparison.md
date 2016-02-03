@@ -3,35 +3,29 @@
 Feature Title | Exceptionless | Application Insights | Elmah | Raygun
 ---|---|---|---|---
 Open Source | X |  | X |
-Self host | X |  | X | 
+Free Self Hosting | X |  | X | 
 Detailed error reports | X | X |  | X
-Bot filtering (1) | X |  |  | 
-Comment on events |  |  |  | X
-Email notifications | X | X | X | X
+Comment on Events |  |  |  | X
+Email Notifications | X | X | X | X
 Error Collection API | X |  |  | X
-Export events |  | X | X |
-Filter by date range | X | X |  | X
-Fine grained notifications | X | X |  | X
-First class custom data (2) | X |  |  | 
-Intelligent stacking | X | X |  | X
-Mark events as fixed | X |  |  | X
-Mark events as hidden | X |  |  | X
-Multiple users per project | X | X |  | X
-Realtime client configuration | X |  |  |  
-Realtime dashboards with charts | X |  |  |
+Export Events |  | X | X |
+Filtering | X | X |  | X
+Send Custom Data (2) | X |  |  | 
+Real-time Client Configuration | X |  |  |  
+Real-time Dashboards | X |  |  |
 Rest API | X |  |  | 
 Search | X | X |  | X 
-Search by user data | X |  |  |  
-Support | X | X |  | X
-Support multiple platforms | X | X |  | X
-Third party integrations | X |  |  | X
-Track user sessions (3) | X |  |  | X
-Track broken links | X | X | X | X
-Track errors | X | X | X | X
-Track releases |  |  |  | X
-Track feature usage | X |  |  | 
-Track log messages | X |  |  | 
-Track any event type | X | X |  | 
+Intelligent Stacking | X | X |  | X
+Mark Fixed | X |  |  | X
+Mark Hidden | X |  |  | X
+Search Custom Fields | X |  |  |  
+Support Multiple Platforms | X | X |  | X
+User Sessions (3) | X |  |  | X
+Broken Links | X | X | X | X
+Releases |  |  |  | X
+Feature Usages | X |  |  | 
+Log Messages | X |  |  | 
+Custom Event Types | X | X |  | 
 Webhooks | X |  |  | X
 
 - **X** = has feature, **empty box** does not have feature, **?** = unknown

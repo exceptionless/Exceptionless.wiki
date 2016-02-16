@@ -2,7 +2,7 @@
 If you would like to test Exceptionless locally, please follow this section. Note that this setup should **NOT** be used in production environments and is only for testing.
  
 ### Requirements
-* <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.6</a>
+* <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.6.1</a>
 * <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a>
  * The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows.
 * [IIS Express 8+](https://www.microsoft.com/en-us/download/details.aspx?id=34679)
@@ -25,7 +25,7 @@ Please follow this section to set up Exceptionless in a production environment.
 ### Requirements
 We **highly recommend** that you run Elasticsearch with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant as the Linux versions.
 
-* <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.6</a>
+* <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.6.1</a>
 * <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a>
  * The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows.
 * IIS 8+

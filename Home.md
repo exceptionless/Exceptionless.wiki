@@ -1,6 +1,4 @@
-#Exceptionless Documentation!
-
-## General Docs
+## Exceptionless Documentation
 
 * [Getting Started](Getting-Started)
 * [Project Settings](Project-Settings)

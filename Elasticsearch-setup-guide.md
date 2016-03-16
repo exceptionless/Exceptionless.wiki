@@ -277,9 +277,9 @@ With the content:
 ```
 #!/bin/bash
 
-/usr/local/bin/curator delete snapshots --older-than 7 --time-unit days --timestring %Y-%m-%d --repository ex_events
-/usr/local/bin/curator delete snapshots --older-than 7 --time-unit days --timestring %Y-%m-%d --repository ex_stacks
-/usr/local/bin/curator delete snapshots --older-than 7 --time-unit days --timestring %Y-%m-%d --repository ex_organizations
+/usr/local/bin/curator --timeout 120 delete snapshots --older-than 7 --time-unit days --timestring %Y-%m-%d --repository ex_events
+/usr/local/bin/curator --timeout 120 delete snapshots --older-than 7 --time-unit days --timestring %Y-%m-%d --repository ex_stacks
+/usr/local/bin/curator --timeout 120 delete snapshots --older-than 7 --time-unit days --timestring %Y-%m-%d --repository ex_organizations
 ```
 
 Create the index cleanup script

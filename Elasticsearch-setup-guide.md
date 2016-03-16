@@ -187,21 +187,21 @@ PUT _snapshot/ex_events
 To create a backup and view the status of a snapshot:
 ```
 GET _snapshot/ex_stacks/_status
-PUT /_snapshot/ex_stacks/2015-12-01-12-00
+PUT /_snapshot/ex_stacks/2020-01-01-12-00
 {
  "indices": "stacks*",
  "ignore_unavailable": "true"
 }
 
 GET _snapshot/ex_events/_status
-PUT /_snapshot/ex_events/2015-12-01-12-00
+PUT /_snapshot/ex_events/2020-01-01-12-00
 {
  "indices": "events*",
  "ignore_unavailable": "true"
 }
 
 GET _snapshot/ex_organizations/_status
-PUT /_snapshot/ex_organizations/2015-12-01-12-00
+PUT /_snapshot/ex_organizations/2020-01-01-12-00
 {
  "indices": "organizations*",
  "ignore_unavailable": "true"
@@ -302,11 +302,11 @@ crontab -e # choose option 2
 ```
 Add the following Cron jobs
 ```sh
-* */12 * * * /mnt/data/events_snapshot >/dev/null 2>&1
+0 */12 * * * /mnt/data/events_snapshot >/dev/null 2>&1
 40 * * * * /mnt/data/stacks_snapshot >/dev/null 2>&1
 40 * * * * /mnt/data/organizations_snapshot >/dev/null 2>&1
-10 23 * * * /mnt/data/cleanup_snapshots >/dev/null 2>&1
-0 23 * * * /mnt/data/cleanup_indexes >/dev/null 2>&1
+5 */2 * * * /mnt/data/cleanup_snapshots >/dev/null 2>&1
+10 */2 * * * /mnt/data/cleanup_indexes >/dev/null 2>&1
 ```
 
 You can verify that your cronjob has ran by running: `tail -n 20 /var/log/syslog`

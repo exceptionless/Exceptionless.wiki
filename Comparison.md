@@ -15,6 +15,7 @@ Complete Rest API | X |  |  |
 Search | X | X |  | X 
 Search Custom Fields | X |  |  |  
 Intelligent Stacking | X | X |  | X
+Custom Stacking | X |  |  | X
 Mark Fixed | X |  |  | X
 Mark Hidden | X |  |  | X
 Comment on Events |  |  |  | X

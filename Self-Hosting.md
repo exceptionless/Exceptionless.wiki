@@ -85,3 +85,9 @@ Job.exe -t "Exceptionless.EventMigration.OrganizationMigrationJob, Exceptionless
 ```
 Job.exe -t "Exceptionless.EventMigration.OrganizationMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
 ```
+
+## Troubleshooting
+If you are having issues please try the following to resolve the issues. If this doesn't work please open an issue or contact us on [gitter](https://gitter.im/exceptionless/Discuss).
+* Make sure you meet all the [requirements](https://github.com/exceptionless/Exceptionless/wiki/Self-Hosting/_edit#requirements) and that all system updates and patches are installed. A note to Windows users: It also doesn't hurt to reboot after installing Windows updates to resolve any weird IIS issues.
+* Make sure you are using our [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/Libraries/elasticsearch.yml) config file. Failing to enable dynamic scripting will cause runtime issues like events not being able to be processed.
+* If you enabled [`Clean urls`](https://github.com/exceptionless/Exceptionless/wiki/Self-Hosting/_edit#clean-urls) functionality and you are getting `404`'s when refreshing the web page. It never hurts to reinstall `IIS Rewrite`

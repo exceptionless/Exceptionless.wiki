@@ -26,7 +26,7 @@ Releases |  |  |  | X
 Feature Usages | X |  |  | 
 Log Messages | X |  |  | 
 Custom Event Types | X | X |  | 
-Webhooks | X |  |  | X
+Webhooks | X | X |  | X
 
 - **X** = has feature, **empty box** does not have feature, **?** = unknown
 

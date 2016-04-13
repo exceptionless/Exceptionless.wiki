@@ -11,8 +11,9 @@ One example of using Reference Ids is to help support your users. For instance, 
 To attach Reference Ids to our errors in Exceptionless, we register a default Reference Id plugin that sets a Reference Id when the event is submitted and stores the Id in an implementation of ILastReferenceIdManager. With the default plugin, we enable this behavior by calling `UseReferenceIds()` on the configuration object.
 
 ### C# Example
-`using Exceptionless;`
-`ExceptionlessClient.Default.Configuration.UseReferenceIds();`
+```chsarp
+using Exceptionless;
+ExceptionlessClient.Default.Configuration.UseReferenceIds();```
 ### JavaScript Example
 `exceptionless.ExceptionlessClient.default.config.useReferenceIds();`
 

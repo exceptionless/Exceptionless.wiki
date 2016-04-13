@@ -96,5 +96,6 @@ Now you'll get a user friendly error response that contains a Reference Id, like
 **Hotlinking**
 Link directly to an event by outputting a link in your UI or log files, like
 `https://be.exceptionless.io/event/by-ref/YOUR_REFERENCE_ID)`
+
 **Search**
 Or you can search via the api/ui with `reference:YOUR_REFERENCE_ID`

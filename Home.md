@@ -7,6 +7,7 @@
 * [Filtering & Searching](Filtering-Searching)
 * [Real Time Email Notifications](Real-Time-Email-Notifications)
 * [Bulk Actions](Bulk-Actions)
+* [Reference Ids](Reference-Ids)
 * [Integrations](Integrations)
 * [FAQs](Frequently-Asked-Questions)
 * [Self Hosting](Self-Hosting)

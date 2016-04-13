@@ -13,7 +13,8 @@ To attach Reference Ids to our errors in Exceptionless, we register a default Re
 ### C# Example
 ```chsarp
 using Exceptionless;
-ExceptionlessClient.Default.Configuration.UseReferenceIds();```
+ExceptionlessClient.Default.Configuration.UseReferenceIds();
+```
 ### JavaScript Example
 `exceptionless.ExceptionlessClient.default.config.useReferenceIds();`
 

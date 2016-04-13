@@ -11,13 +11,14 @@ One example of using Reference Ids is to help support your users. For instance, 
 To attach Reference Ids to our errors in Exceptionless, we register a default Reference Id plugin that sets a Reference Id when the event is submitted and stores the Id in an implementation of ILastReferenceIdManager. With the default plugin, we enable this behavior by calling `UseReferenceIds()` on the configuration object.
 
 ### C# Example
-```chsarp
+```csharp
 using Exceptionless;
 ExceptionlessClient.Default.Configuration.UseReferenceIds();
 ```
 ### JavaScript Example
-`exceptionless.ExceptionlessClient.default.config.useReferenceIds();`
-
+```javascript
+exceptionless.ExceptionlessClient.default.config.useReferenceIds();
+```
 You can also create your own plugin to create your own Reference Ids.
 
 ## Get Last Used Reference Id
@@ -25,20 +26,25 @@ You can also create your own plugin to create your own Reference Ids.
 Call `GetLastReferenceId()` on the `ExceptionlessClient` instance.
 
 ### C# Example
-`using Exceptionless;
+```csharp
+using Exceptionless;
 // Get the last created Reference Id
-ExceptionlessClient.Default.GetLastReferenceId();`
+ExceptionlessClient.Default.GetLastReferenceId();
+```
 
 ### JavaScript Example
-`// Get the last created Reference Id
-exceptionless.ExceptionlessClient.default.getLastReferenceId();`
+```javascript
+// Get the last created Reference Id
+exceptionless.ExceptionlessClient.default.getLastReferenceId();
+```
 
 ## Displaying Reference Ids to End Users
 We do this for our end users because it allows them to better support their app users.
 
 To do so, we add a custom `IExceptionHandler` and return a new [error response to include the Reference Id](https://github.com/exceptionless/Exceptionless/blob/master/Source/Api/Utility/Handlers/ExceptionlessReferenceIdExceptionHandler.cs#L35-L51) as shown below:
 
-`public class ExceptionlessReferenceIdExceptionHandler : IExceptionHandler {
+```csharp
+public class ExceptionlessReferenceIdExceptionHandler : IExceptionHandler {
     public Task HandleAsync(ExceptionHandlerContext context, CancellationToken cancellationToken) {
         if (context == null)
             throw new ArgumentNullException(nameof(context));
@@ -70,11 +76,14 @@ To do so, we add a custom `IExceptionHandler` and return a new [error response t
  
         return request.CreateResponse(statusCode, error, configuration);
     }
-}`
+}
+```
 
 Then we [replace the existing `IExceptionFilter`](https://github.com/exceptionless/Exceptionless/blob/master/Source/Api/AppBuilder.cs#L63)
 
-`Config.Services.Replace(typeof(IExceptionHandler), new ExceptionlessReferenceIdExceptionHandler());`
+```csharp
+Config.Services.Replace(typeof(IExceptionHandler), new ExceptionlessReferenceIdExceptionHandler());
+```
 
 Now you'll get a user friendly error response that contains a Reference Id, like:
 

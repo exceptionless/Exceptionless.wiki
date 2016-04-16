@@ -8,6 +8,7 @@
 * [Real Time Email Notifications](Real-Time-Email-Notifications)
 * [Bulk Actions](Bulk-Actions)
 * [Reference Ids](Reference-Ids)
+* [User Sessions](User-Sessions)
 * [Integrations](Integrations)
 * [FAQs](Frequently-Asked-Questions)
 * [Self Hosting](Self-Hosting)

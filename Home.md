@@ -9,6 +9,7 @@
 * [Bulk Actions](Bulk-Actions)
 * [Reference Ids](Reference-Ids)
 * [User Sessions](User-Sessions)
+* [User Sessions](Custom-Event-Stacks)
 * [Integrations](Integrations)
 * [FAQs](Frequently-Asked-Questions)
 * [Self Hosting](Self-Hosting)

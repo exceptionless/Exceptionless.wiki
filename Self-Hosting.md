@@ -3,7 +3,7 @@ If you would like to test Exceptionless locally, please follow this section. Not
  
 ### Requirements
 * <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.6.1</a>
-* <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a>
+* <a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html" target="_blank">Java JDK 1.8+</a>
  * The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows.
 * [IIS Express 8+](https://www.microsoft.com/en-us/download/details.aspx?id=34679)
 * [PowerShell 3+](https://www.microsoft.com/en-us/download/details.aspx?id=34595)
@@ -26,7 +26,7 @@ Please follow this section to set up Exceptionless in a production environment.
 We **highly recommend** that you run Elasticsearch with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant as the Linux versions.
 
 * <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.6.1</a>
-* <a href="http://www.java.com/en/download/manual.jsp" target="_blank">Java 1.8+</a>
+* <a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html" target="_blank">Java JDK 1.8+</a>
  * The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows.
 * IIS 8+
 * <a href="https://www.elastic.co/guide/en/elasticsearch/reference/1.7/setup.html" target="_blank">ElasticSearch 1.7.5 ([Elasticsearch 2.x is not yet supported](https://github.com/exceptionless/Exceptionless/issues/145))</a>.  We also have a guide located [here](https://github.com/exceptionless/Exceptionless/wiki/Elasticsearch-setup-guide).

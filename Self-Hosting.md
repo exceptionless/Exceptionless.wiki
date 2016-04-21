@@ -66,6 +66,16 @@ You can enable clean urls (e.g., remove the hashbang `#!`) by following the step
     3. Comment out the `<remove name="RewriteModule" />` element under `system.webServer\modules` section.
   2. Set `USE_HTML5_MODE` to `true` in the `app.config.*.js` file.
 
+#### Running jobs out of process
+By default, all jobs run in process. If you find that your event processing is falling behind continually you can fire up and scale out multiple job instances. By running the jobs out of process you are responsible for ensuring all jobs are running or some functionality will not work.
+
+  1. Setup `Redis` by following the steps above. This allows exceptionless to communicate to the jobs that are running out of process.
+  2. Update the `Web.config` file and set the `RunJobsInProcess` AppSetting to `false`.
+  3. You'll need to update the job configuration settings. You can do this one of two ways:
+    1. Use environment variables to configure exceptionless. You can do this by adding a new environment variable with `Exceptionless_{SETTING NAME}` (Example: `Exceptionless_BaseURL`, `Exceptionless_ElasticSearchConnectionString`). We recommend this approach as it's easier and works great when deploying to azure.
+    2. Open the `App_Data\jobs` folder and configure each job's xxxx.exe.config with the configuration settings you have defined in your root web.config
+  4. Launch the jobs located in the `App_Data\jobs` folder and click the `run.bat` file to run the selected job. You can set these to run as a service or run manually.
+
 # Upgrading
 **Please ensure that you have created backups before upgrading!** 
 

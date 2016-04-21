@@ -14,6 +14,7 @@
  * [Integrations](Integrations)
  * [FAQs](Frequently-Asked-Questions)
  * [Self Hosting](Self-Hosting)
+ * [Comparison](Comparison)
 
 * Individual Client Docs
  * [.NET](https://github.com/exceptionless/Exceptionless.Net/wiki)

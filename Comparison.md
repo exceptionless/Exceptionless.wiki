@@ -21,6 +21,7 @@ Mark Hidden | X |  |  | X
 Comment on Events |  |  |  | X
 Support Multiple Platforms | X | X |  | X
 User Sessions (3) | X |  |  | X
+User % (4) | X |  |  | ?
 Broken Links | X | X | X | X
 Releases |  |  |  | X
 Feature Usages | X |  |  | 
@@ -33,3 +34,4 @@ Webhooks | X | X |  | X
 1. Automatically filters out errors caused by bots. This ensures you see less noise.
 2. Send custom data on any event and promote it to a first class tab.
 3. Automatically tracks users sessions. Please note that this is a paid add on for Raygun Pulse (**$149/mo**).
+4. Ability to see how many users are affected by an error or are using a specific feature.

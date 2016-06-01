@@ -39,11 +39,10 @@ We **highly recommend** that you run Elasticsearch with at least a three node se
   5. Setup IIS (Enable `ASP.NET 4.6` and `Static Content` features) and add a new website pointing to the `wwwroot` folder that can be found inside of the extracted folder from step 2.
   6. Update the `Web.config` file
     1. `ElasticSearchConnectionString` should to point to your Elasticsearch servers.
-    2. If you would like to use ActiveDirectory authentication, please read the Active Directory optional section below.
-    3. `BaseURL` should be set to the external url of the website. If you are not following the clean urls optional section below, please make sure you also add the hashbang (`/#`) to the base url.
-    4. `EnableSSL` should be set to true if you have SSL certificate installed (recommended).
-    5. `WebsiteMode` should be set to `Production`.
-    6. Please take a quick look at the config and set any other settings to your liking (e.g., mail settings).
+    2. `BaseURL` should be set to the external url of the website. If you are not following the clean urls optional section below, please make sure you also add the hashbang (`/#`) to the base url.
+    3. `EnableSSL` should be set to true if you have SSL certificate installed (recommended).
+    4. `WebsiteMode` should be set to `Production`.
+    5. Please take a quick look at the config and set any other settings to your liking (e.g., mail settings).
   7. Update the `app.config.*.js` file
     1. `BASE_URL` should be set to the external url of the website.
     2. `USE_SSL` should be set to true if you have SSL certificate installed (recommended).

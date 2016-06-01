@@ -39,10 +39,11 @@ We **highly recommend** that you run Elasticsearch with at least a three node se
   5. Setup IIS (Enable `ASP.NET 4.6` and `Static Content` features) and add a new website pointing to the `wwwroot` folder that can be found inside of the extracted folder from step 2.
   6. Update the `Web.config` file
     1. `ElasticSearchConnectionString` should to point to your Elasticsearch servers.
-    2. `BaseURL` should be set to the external url of the website. If you are not following the clean urls optional section below, please make sure you also add the hashbang (`/#`) to the base url.
-    3. `EnableSSL` should be set to true if you have SSL certificate installed (recommended).
-    4. `WebsiteMode` should be set to `Production`.
-    5. Please take a quick look at the config and set any other settings to your liking (e.g., mail settings).
+    2. If you would like to use ActiveDirectory authentication, please read the Active Directory optional section below.
+    3. `BaseURL` should be set to the external url of the website. If you are not following the clean urls optional section below, please make sure you also add the hashbang (`/#`) to the base url.
+    4. `EnableSSL` should be set to true if you have SSL certificate installed (recommended).
+    5. `WebsiteMode` should be set to `Production`.
+    6. Please take a quick look at the config and set any other settings to your liking (e.g., mail settings).
   7. Update the `app.config.*.js` file
     1. `BASE_URL` should be set to the external url of the website.
     2. `USE_SSL` should be set to true if you have SSL certificate installed (recommended).
@@ -65,6 +66,16 @@ You can enable clean urls (e.g., remove the hashbang `#!`) by following the step
     2. Remove the `/#` from the end of the `BaseURL` setting.
     3. Comment out the `<remove name="RewriteModule" />` element under `system.webServer\modules` section.
   2. Set `USE_HTML5_MODE` to `true` in the `app.config.*.js` file.
+
+#### Active Directory Authentication
+To enable Active Directory authentication, set `LdapConnectionString` in the `Web.config` to your domain's LDAP URI (e.g. `LDAP://ad.domain.com/`).
+Please note the following:
+  1. Users must still go through the registration process using their AD credentials. This allows account setup to proceed as normal. AD credentials are **not** stored.
+  2. Exceptionless relies on the following properties being available in AD:
+    * `mail`: user's email address
+    * `givenName`: user's first name
+    * `sn`: user's last name
+    * `sAMAccountName`: user's username
 
 #### Running jobs out of process
 By default, all jobs run in process. If you find that your event processing is falling behind continually you can fire up and scale out multiple job instances. By running the jobs out of process you are responsible for ensuring all jobs are running or some functionality will not work.

@@ -292,7 +292,7 @@ With the content:
 ```
 #!/bin/bash
 
-curator delete indices --older-than 7 --time-unit days --timestring %Y.%m.%d
+curator --host localhost delete indices --older-than 3 --time-unit months --timestring %Y%m
 ```
 
 #### Run the scripts on a Cron job

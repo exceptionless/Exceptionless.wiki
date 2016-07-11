@@ -67,7 +67,7 @@ You can enable clean urls (e.g., remove the hashbang `#!`) by following the step
   2. Set `USE_HTML5_MODE` to `true` in the `app.config.*.js` file.
 
 #### Active Directory Authentication
-To enable Active Directory authentication, set `LdapConnectionString` in the `Web.config` to your domain's LDAP URI (e.g. `LDAP://ad.domain.com/`).
+To enable Active Directory authentication, set `LdapConnectionString` in the `Web.config` to your domain's LDAP URI (e.g. `LDAP://ad.domain.com/` or `LDAP://ad.domain.com/DC=domain,DC=com` ).
 Please note the following:
   1. Users must still go through the registration process using their AD credentials. This allows account setup to proceed as normal. AD credentials are **not** stored.
   2. Exceptionless relies on the following properties being available in AD:

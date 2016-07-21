@@ -7,8 +7,8 @@ When an event comes into Exceptionless, we figure out what makes it unique and p
 An application version will try and be resolved if possible, but it's a good idea to specify a version if you can. Please view the client specific documentation below to learn more about setting an app version.
 
 **Choose your Client**
-* [.NET](https://github.com/exceptionless/Exceptionless.Net/wiki/Configuration)
-* [JavaScript / Node.js](https://github.com/exceptionless/Exceptionless.JavaScript/wiki/Configuration)
+* [.NET](https://github.com/exceptionless/Exceptionless.Net/wiki/Configuration#versioning)
+* [JavaScript / Node.js](https://github.com/exceptionless/Exceptionless.JavaScript/wiki/Configuration#versioning)
 
 ## What does mark fixed do?
 When you mark a stack as fixed, the following meta data is recorded on the stack:

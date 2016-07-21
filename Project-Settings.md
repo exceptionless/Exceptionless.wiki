@@ -5,8 +5,6 @@
 * [Spam Detection](#spam-detection)
 * [Client Configuration](#client-configuration)
 
-***
-***
 # Project Settings
 
 All project settings are synced to the client in almost real time. When an event is submitted to Exceptionless we send down a response header with the current configuration version. If a newer version is available we will immediately retrieve and apply the latest configuration. We will also periodically check for newer configuration when the client is idle.

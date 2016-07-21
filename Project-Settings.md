@@ -11,6 +11,16 @@
 
 All project settings are synced to the client in almost real time. When an event is submitted to Exceptionless we send down a response header with the current configuration version. If a newer version is available we will immediately retrieve and apply the latest configuration. We will also periodically check for newer configuration when the client is idle.
 
+By default the client will check after `5 seconds` on client startup (*if no events are submitted on startup*) and then every `2 minutes` after the last event submission for updated configuration settings. 
+  * Checking for updated settings doesn't count towards plan limits. 
+  * Only the current configuration version is sent when checking for updated settings (no user information will ever be sent). 
+  * If the settings haven't changed, then no settings will be retrieved.
+
+You can also **turn off the automatic updating of configuration settings when idle** in each client respectively. Please see the client specific documentation:
+
+**Choose your Client**
+* [.NET](https://github.com/exceptionless/Exceptionless.Net/wiki/Client-Configuration-Values#updating-client-configuration-settings)
+* [JavaScript / Node.js](https://github.com/exceptionless/Exceptionless.JavaScript/wiki/Client-Configuration-Values#updating-client-configuration-settings)
 
 ## Data Exclusions
 

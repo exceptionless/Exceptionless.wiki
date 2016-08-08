@@ -12,7 +12,6 @@ An application version will try and be resolved if possible, but it's a good ide
 
 ## What does mark fixed do?
 When you mark a stack as fixed, the following meta data is recorded on the stack:
-* about who fixed the stack, 
 * when the stack was fixed 
 * and **optionally** the semantic version that you fixed this behavior in.
 

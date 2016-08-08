@@ -15,8 +15,12 @@ When you mark a stack as fixed, the following meta data is recorded on the stack
 * when the stack was fixed 
 * and **optionally** the semantic version that you fixed this behavior in.
 
+![Exceptionless Versioning Fixed](https://exceptionless.com/assets/fixed.jpg)
+
 Next, all stack event occurrences are marked as fixed and will be hidden from all dashboards. You can show fixed events in dashboards by updating the search box with `*` or `fixed:true`.
 
 This meta data is then inspected when an matching event is processed to determine if the stack and all occurrences should be regressed (_marked not fixed_). There are two scenarios where a stack will be marked as regressed:
 1. If no fixed in version is specified, any occurrence with a date newer than the date the stack was marked as fixed.
 2. If a fixed in version is specified, any occurrence that has a newer version specified (Example: `1.0.0` > `1.0.0-beta`). 
+
+![Exceptionless Regressed](https://exceptionless.com/assets/regressed.jpg)

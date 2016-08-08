@@ -11,6 +11,7 @@ An application version will try and be resolved if possible, but it's a good ide
 * [JavaScript / Node.js](https://github.com/exceptionless/Exceptionless.JavaScript/wiki/Configuration#versioning)
 
 ## What does mark fixed do?
+![Exceptionless Mark Fixed](https://exceptionless.com/assets/versioning.png)
 When you mark a stack as fixed, the following meta data is recorded on the stack:
 * when the stack was fixed 
 * and **optionally** the semantic version that you fixed this behavior in.

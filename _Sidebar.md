@@ -8,6 +8,7 @@
  * [Filters & Search](Filtering-Searching)
  * [Email Notifications](Real-Time-Email-Notifications)
  * [Bulk Actions](Bulk-Actions)
+ * [Versioning](Versioning)
  * [Reference Ids](Reference-Ids)
  * [User Sessions](User-Sessions)
  * [Custom Event Stacks](Custom-Event-Stacks)

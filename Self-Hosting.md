@@ -63,7 +63,7 @@ You can enable clean urls (e.g., remove the hashbang `#!`) by following the step
   1. Update the `Web.config` file 
     1. Uncomment the `rewrite` node at the bottom of the `system.webServer` section.
     2. Remove the `/#` from the end of the `BaseURL` setting.
-    3. Comment out the `<remove name="RewriteModule" />` element under `system.webServer\modules` section.
+    3. Uncomment the `<remove name="RewriteModule" />` element under `system.webServer\modules` section.
   2. Set `USE_HTML5_MODE` to `true` in the `app.config.*.js` file.
 
 #### Active Directory Authentication

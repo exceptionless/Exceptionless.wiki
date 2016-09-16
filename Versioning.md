@@ -18,6 +18,8 @@ When you mark a stack as fixed, the following meta data is recorded on the stack
 * when the stack was fixed 
 * and **optionally** the semantic version that you fixed this behavior in.
 
+> **NOTE:** If you are using a **four-part version number** (E.G., `1.2.3.4`), you'll need to enter it as `1.2.3-4`. We will automatically handle this conversion when processing events.
+
 ![Exceptionless Versioning Fixed](https://exceptionless.com/assets/fixed.jpg)
 
 Next, all stack event occurrences are marked as fixed and will be hidden from all dashboards. You can show fixed events in dashboards by updating the search box with `*` or `fixed:true`.

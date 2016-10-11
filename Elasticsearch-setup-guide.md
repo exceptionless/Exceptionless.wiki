@@ -100,7 +100,7 @@ sudo bin/plugin -i elasticsearch/marvel/latest
 ## Configuration
 It's important that you decide early on roughly how many nodes and how much ram the nodes will have so you can configure it properly. It's recommend that you at least three nodes with two master nodes. Having lots of ram and faster storage will help greatly.
 
-Update the Elasticsearch configuration. We have our configuration file located [here](https://github.com/exceptionless/Exceptionless/blob/master/Libraries/elasticsearch.yml):
+Update the Elasticsearch configuration. We have our configuration file located [here](https://github.com/exceptionless/Exceptionless/blob/master/build/elasticsearch.prod.yml):
 ```sh
 sudo nano /etc/elasticsearch/elasticsearch.yml
 ```

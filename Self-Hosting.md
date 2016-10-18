@@ -113,11 +113,12 @@ Job.exe -t "Exceptionless.EventMigration.OrganizationMigrationJob, Exceptionless
 ```
 
 # Troubleshooting
-If you are having issues please try the following to resolve the issues. If this doesn't work please open an issue or contact us on [gitter](https://gitter.im/exceptionless/Discuss).
+If you are having issues please try the following to resolve the issues. If this doesn't work please open an issue or contact us on [slack](https://slack.exceptionless.com).
 * Make sure you meet all the [requirements](https://github.com/exceptionless/Exceptionless/wiki/Self-Hosting/_edit#requirements) and that all system updates and patches are installed. A note to Windows users: It also doesn't hurt to reboot after installing Windows updates to resolve any weird IIS issues.
 * Make sure you are using our [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/build/elasticsearch.yml) config file. Failing to enable dynamic scripting will cause runtime issues like events not being able to be processed.
 * Make sure you are running the latest release by visiting our [releases page](https://github.com/exceptionless/Exceptionless/releases). You can verify the version you are currently running by accessing the status page [`http://localhost/api/v2/status`](http://localhost/api/v2/status).
 * If you enabled [`Clean urls`](https://github.com/exceptionless/Exceptionless/wiki/Self-Hosting/_edit#clean-urls) functionality and you are getting `404`'s when refreshing the web page. It never hurts to reinstall `IIS Rewrite`
+* If you are not receiving emails, please ensure you have the proper email settings defined in the `web.config`.
 * You can also enable detailed logging by updating the [`nlog.config`](https://github.com/exceptionless/Exceptionless/blob/master/Source/Api/NLog.config#L32) minimum log level (`minlevel`) to `Trace`. This will help you diagnose the issues you are seeing. There are two ways to view the log information:
   1. Open the log file that will be created in the `Logs` folder.
   2. Create a new exceptionless project and then add the following [`appSettings` to the `web.config`](https://github.com/exceptionless/Exceptionless/blob/master/Source/Api/Web.config#L8). After this has been done, you can view the logs in real time via the Exceptionless dashboard. _Please note that if queue processing is not working, the only way to view the logs is step 1._

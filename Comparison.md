@@ -8,7 +8,7 @@ Detailed error reports | X | X |  | X
 Email Notifications | X | X | X | X
 Export Events |  | X | X |
 Filtering | X | X |  | X
-Send Custom Data (2) | X |  |  | 
+Send Custom Data (2) | X |  |  | X 
 Real-time Client Configuration | X |  |  |  
 Real-time Dashboards | X |  |  |
 Complete Rest API | X |  |  | 

@@ -67,6 +67,10 @@ With that said, you can exclude any event type and source by adding a new client
   * **KEY:** `@@error:*`
   * **VALUE:** `false`
 
+* To discard all 404s in general you would use a wildcard `*`: 
+  * **KEY:** `@@404:*`
+  * **VALUE:** `false`
+
 We have also added some additional known values to support **minimum log levels**! The known values are: `Trace`, `Debug`, `Info`, `Warn`, `Error`, `Fatal`, `Off`.
 
 * Sets a minimum log level of `Info` for my application:

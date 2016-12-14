@@ -33,6 +33,32 @@ sudo apt-get install elasticsearch
 
 For more information on running Elasticsearch as a service (using SystemD) please read [this](http://www.elasticsearch.org/guide/en/elasticsearch/reference/1.7/setup-service.html).
 
+## Installing Elasticsearch as a docker container
+Elasticsearch can run in a docker container. The official elasticsearch repository is located at [docker hub](https://hub.docker.com/_/elasticsearch/). Note that max version supported is 1.7.x (per Exceptionless requirement), so make sure you don't go with the :latest. Follow the given instructions on docker hub (**elasticsearch.yml has to be copied to /usr/share/elasticsearch/config directory in container**) or use this docker-compose.yml sample:
+
+```sh
+version: '2'
+
+services:
+    elastic:
+        image: elasticsearch:1.7.5
+        restart: always
+        volumes:
+            - [DIRECTORY]/elasticsearch.yml:/usr/share/elasticsearch/config/elasticsearch.yml
+            - [DIRECTORY]/data:/usr/share/elasticsearch/data
+        ports:
+            - 9200:9200
+            - 9300:9300
+```
+
+where [DIRECTORY] is directory on the host and should contain the elasticsearch.yml configuration file.
+Start the container using 
+```sh
+sudo docker-compose up -d
+```
+
+When running Elasticsearch in a docker container the steps below have to be modified appropriately.
+
 ## Add secondary storage
 You will want to attach a secondary hard disk/storage to your virtual machine before continuing. We use this disk to store the elastic search indexes. We create the largest one possible in azure as we only pay for space that is actually used. A plus side of doing this is you only have to pay for what is actually allocated on disk.
 

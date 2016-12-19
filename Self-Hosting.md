@@ -92,12 +92,12 @@ By default, all jobs run in process. If you find that your event processing is f
 # Upgrading
 **Please ensure that you have created backups before upgrading!** 
 
-**If you are upgrading from v1 or v2 you will need to upgrade to v3.0 before upgrading to the latest release.**
+**If you are upgrading from v1 or v2 you will need to upgrade to [v3.0](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) before upgrading to the latest release.**
 
 After you've followed the Setup section above to upgrade to the latest version of Exceptionless. You'll need to to run the following jobs to migrate data from previous major versions of Exceptionless. Todo this run the following jobs from the `\wwwroot\App_Data\JobRunner` folder.
 
 ## Upgrading from v1 to v3
-_Please note that upgrading from v1 to v3 requires that `Redis` is installed and configured. You'll also need to upgrade from v1 to v2, and then v2 to v3 before upgrading to the latest version. You should also ensure the `Job.exe.config` has been updated accordingly before running the following jobs_
+_Please note that upgrading from v1 to v3 requires that `Redis` is installed and configured. You'll also need to upgrade from v1 to [v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0), and then [v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0) to [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) before upgrading to the latest version. You should also ensure the `Job.exe.config` has been updated accordingly before running the following jobs_
 ```
 Job.exe -t "Exceptionless.EventMigration.StackMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
 Job.exe -t "Exceptionless.EventMigration.QueueEventMigrationsJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"

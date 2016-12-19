@@ -107,7 +107,7 @@ Job.exe -t "Exceptionless.EventMigration.OrganizationMigrationJob, Exceptionless
 ```
 
 ## Upgrading from v1 to v3
-_Please note that upgrading from v1 to(https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) requires that `Redis` is installed and configured.
+_Please note that upgrading from v1 to(https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) requires that `Redis` is installed and configured._
 
 1. Download and extract the [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) release.
 2. Update the connection strings in the `App_Data\JobRunner\Job.exe.config` config file.

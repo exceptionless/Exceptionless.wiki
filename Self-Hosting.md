@@ -98,6 +98,7 @@ After you've followed the Setup section above to upgrade to the latest version o
 
 ## Upgrading from v2 to v3
 _Please note that upgrading from [v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0) to [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) requires that `Redis` is installed and configured._
+
 1. Download and extract the [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) release.
 2. Update the connection strings in the `App_Data\JobRunner\Job.exe.config` config file.
 3. Open the terminal and run the following jobs. `Jobs.exe` can be found in the `App_Data\JobRunner\` folder.

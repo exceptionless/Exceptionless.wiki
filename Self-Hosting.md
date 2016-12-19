@@ -96,17 +96,6 @@ By default, all jobs run in process. If you find that your event processing is f
 
 After you've followed the Setup section above to upgrade to the latest version of Exceptionless. You'll need to to run the following jobs to migrate data from previous major versions of Exceptionless. Todo this run the following jobs from the `\wwwroot\App_Data\JobRunner` folder.
 
-## Upgrading from v1 to v3
-_Please note that upgrading from v1 to v3 requires that `Redis` is installed and configured. You'll also need to upgrade from v1 to [v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0), and then [v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0) to [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) before upgrading to the latest version. You should also ensure the `Job.exe.config` has been updated accordingly before running the following jobs_
-```
-Job.exe -t "Exceptionless.EventMigration.StackMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
-Job.exe -t "Exceptionless.EventMigration.QueueEventMigrationsJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
-Job.exe -t "Exceptionless.EventMigration.EventMigrationJob, Exceptionless.EventMigration" -c -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
-Job.exe -t "Exceptionless.EventMigration.OrganizationMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
-```
-
-Next, follow the steps below for upgrading from [v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0) to [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0).
-
 ## Upgrading from v2 to v3
 _Please note that upgrading from [v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0) to [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) requires that `Redis` is installed and configured._
 1. Download and extract the [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) release.
@@ -116,15 +105,17 @@ _Please note that upgrading from [v2](https://github.com/exceptionless/Exception
 Job.exe -t "Exceptionless.EventMigration.OrganizationMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
 ```
 
-## Upgrading from v1 to v2
-_Please note that upgrading from v1 to [v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0) requires that `Redis` is installed and configured._
-1. Download and extract the [v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0) release.
+## Upgrading from v1 to v3
+_Please note that upgrading from v1 to(https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) requires that `Redis` is installed and configured.
+
+1. Download and extract the [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) release.
 2. Update the connection strings in the `App_Data\JobRunner\Job.exe.config` config file.
 3. Open the terminal and run the following jobs. `Jobs.exe` can be found in the `App_Data\JobRunner\` folder.
 ```
-Job.exe -t "Exceptionless.EventMigration.StackMigrationJob, Exceptionless.EventMigration"
-Job.exe -t "Exceptionless.EventMigration.QueueEventMigrationsJob, Exceptionless.EventMigration"
-Job.exe -t "Exceptionless.EventMigration.EventMigrationJob, Exceptionless.EventMigration" -c
+Job.exe -t "Exceptionless.EventMigration.StackMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
+Job.exe -t "Exceptionless.EventMigration.QueueEventMigrationsJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
+Job.exe -t "Exceptionless.EventMigration.EventMigrationJob, Exceptionless.EventMigration" -c -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
+Job.exe -t "Exceptionless.EventMigration.OrganizationMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
 ```
 
 # Troubleshooting

@@ -107,9 +107,24 @@ Job.exe -t "Exceptionless.EventMigration.OrganizationMigrationJob, Exceptionless
 
 Next, follow the steps below for upgrading from [v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0) to [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0).
 
-## Upgrading from [v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0) to [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0)
+## Upgrading from v2 to v3
+_Please note that upgrading from [v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0) to [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) requires that `Redis` is installed and configured._
+1. Download and extract the [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) release.
+2. Update the connection strings in the `App_Data\JobRunner\Job.exe.config` config file.
+3. Open the terminal and run the following jobs. `Jobs.exe` can be found in the `App_Data\JobRunner\` folder.
 ```
 Job.exe -t "Exceptionless.EventMigration.OrganizationMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
+```
+
+## Upgrading from v1 to v2
+_Please note that upgrading from v1 to [v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0) requires that `Redis` is installed and configured._
+1. Download and extract the [v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0) release.
+2. Update the connection strings in the `App_Data\JobRunner\Job.exe.config` config file.
+3. Open the terminal and run the following jobs. `Jobs.exe` can be found in the `App_Data\JobRunner\` folder.
+```
+Job.exe -t "Exceptionless.EventMigration.StackMigrationJob, Exceptionless.EventMigration"
+Job.exe -t "Exceptionless.EventMigration.QueueEventMigrationsJob, Exceptionless.EventMigration"
+Job.exe -t "Exceptionless.EventMigration.EventMigrationJob, Exceptionless.EventMigration" -c
 ```
 
 # Troubleshooting

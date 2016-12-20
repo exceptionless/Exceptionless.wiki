@@ -101,7 +101,7 @@ _Please note that upgrading from [v2](https://github.com/exceptionless/Exception
 
 1. Download and extract the [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) release to a temp folder.
 2. Update the connection strings in the `App_Data\JobRunner\Job.exe.config` config file.
-   1. You'll also need to add the following connection string for the migration jobs to run.
+   1. You'll also need to add a `Migration:MongoConnectionString` connection string for the migration jobs to run.
 
        ```xml
        <add name="Migration:MongoConnectionString" connectionString="mongodb://localhost/exceptionless" />
@@ -116,7 +116,7 @@ _Please note that upgrading from v1 to [v3](https://github.com/exceptionless/Exc
 
 1. Download and extract the [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) release to a temp folder.
 2. Update the connection strings in the `App_Data\JobRunner\Job.exe.config` config file.
-   1. You'll also need to add the following connection string for the migration jobs to run.
+   1. You'll also need to add a `Migration:MongoConnectionString` connection string for the migration jobs to run.
 
        ```xml
        <add name="Migration:MongoConnectionString" connectionString="mongodb://localhost/exceptionless" />

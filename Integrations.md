@@ -3,7 +3,7 @@
 1. Enter a URL for your integration and an event for which it should fire.
 1. When selected event types happen, a POST request will be submitted with either an event data or a stack data (depending on selected event types) in json format.
 
-[Here's a sample of the data](https://github.com/exceptionless/Exceptionless/tree/master/Source/Tests/Plugins/WebHookData) that will be posted.
+[Here's a sample of the data](https://github.com/exceptionless/Exceptionless/tree/master/tests/Exceptionless.Api.Tests/Plugins/WebHookData) that will be posted.
 
 Below is a sample MVC Controller implementation of how you could consume this data. Your implementation will obviously vary based on your development stack.
 

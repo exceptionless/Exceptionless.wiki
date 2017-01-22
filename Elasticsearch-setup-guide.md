@@ -329,10 +329,10 @@ crontab -e # choose option 2
 Add the following Cron jobs
 ```sh
 0 */12 * * * /mnt/data/events_snapshot >/dev/null 2>&1
-40 * * * * /mnt/data/stacks_snapshot >/dev/null 2>&1
-40 * * * * /mnt/data/organizations_snapshot >/dev/null 2>&1
-5 */2 * * * /mnt/data/cleanup_snapshots >/dev/null 2>&1
-10 */2 * * * /mnt/data/cleanup_indexes >/dev/null 2>&1
+40 * * * *  /mnt/data/stacks_snapshot >/dev/null 2>&1
+30 * * * * /mnt/data/organizations_snapshot >/dev/null 2>&1
+5 */1 * * * /mnt/data/cleanup_snapshots >/dev/null 2>&1
+10 */2  * * * /mnt/data/cleanup_indexes >/dev/null 2>&1
 ```
 
 You can verify that your cronjob has ran by running: `tail -n 20 /var/log/syslog`

@@ -12,7 +12,6 @@ sudo apt-get upgrade
 ```
 
 ## Installing Elasticsearch
-**Please note that this guide will [install Elasticsearch 1.7.x](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/setup-repositories.html) and not the recent 2.x release.**
 
 #### Install the latest version of Java:
 ```sh
@@ -24,24 +23,24 @@ java -version
 
 #### Install Elasticsearch:
 ```sh
-wget -qO - https://packages.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
 
-echo "deb http://packages.elastic.co/elasticsearch/1.7/debian stable main" | sudo tee -a /etc/apt/sources.list.d/elasticsearch-1.7.list
+echo "deb https://artifacts.elastic.co/packages/5.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-5.x.list
 
-sudo apt-get install elasticsearch
+sudo apt-get update && sudo apt-get install elasticsearch
 ```
 
-For more information on running Elasticsearch as a service (using SystemD) please read [this](http://www.elasticsearch.org/guide/en/elasticsearch/reference/1.7/setup-service.html).
+For more information on running Elasticsearch as a service (using SystemD) please read [this](https://www.elastic.co/guide/en/elasticsearch/reference/5.1/deb.html).
 
 ## Installing Elasticsearch as a docker container
-Elasticsearch can run in a docker container. The official elasticsearch repository is located at [docker hub](https://hub.docker.com/_/elasticsearch/). Note that max version supported is 1.7.x (per Exceptionless requirement), so make sure you don't go with the :latest. Follow the given instructions on docker hub (**elasticsearch.yml has to be copied to /usr/share/elasticsearch/config directory in container**) or use this docker-compose.yml sample:
+Elasticsearch can run in a docker container. The official elasticsearch repository is located at [docker hub](https://hub.docker.com/_/elasticsearch/). Follow the given instructions on docker hub (**elasticsearch.yml has to be copied to /usr/share/elasticsearch/config directory in container**) or use this docker-compose.yml sample:
 
 ```sh
 version: '2'
 
 services:
     elastic:
-        image: elasticsearch:1.7.5
+        image: elasticsearch:latest
         restart: always
         volumes:
             - [DIRECTORY]/elasticsearch.yml:/usr/share/elasticsearch/config/elasticsearch.yml
@@ -102,7 +101,6 @@ Create the storage folders by creating a `db`, `log` and `work` directory in `/m
 cd /mnt/data
 mkdir db
 mkdir log
-mkdir work
 ```
 
 Make elasticsearch user the owner of the folders
@@ -110,17 +108,14 @@ Make elasticsearch user the owner of the folders
 sudo chown -R elasticsearch:elasticsearch /mnt/data/
 
 sudo chown -R elasticsearch:elasticsearch /mnt/data/log
-sudo chown -R elasticsearch:elasticsearch /mnt/data/work
 sudo chown -R elasticsearch:elasticsearch /mnt/data/db
 ```
 
 ## Installing plugins
-Lets install the Cloud Azure, HQ and Marvel plugins
+Lets install the [Cloud Azure plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/current/repository-azure.html)
 ```sh
 cd /usr/share/elasticsearch
-sudo bin/plugin -i elasticsearch/elasticsearch-cloud-azure/2.8.2
-sudo bin/plugin -i royrusso/elasticsearch-HQ
-sudo bin/plugin -i elasticsearch/marvel/latest
+sudo bin/elasticsearch-plugin install repository-azure
 ```
 
 ## Configuration
@@ -178,25 +173,25 @@ sudo /bin/systemctl enable elasticsearch.service
 ```
 
 ## Backups
-This section assumes that you've configured the Cloud-Azure plugin in the previous configuration step with your Azure blob storage access keys. The cleanup scripts require you to install [curator](https://www.elastic.co/guide/en/elasticsearch/client/curator/current/installation.html).
+This section assumes that you've configured the Cloud-Azure plugin in the previous configuration step with your Azure blob storage access keys.
 
 #### Create new snapshot repositories
-We'll create a new [snapshot repository](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/modules-snapshots.html). You'll need to follow this step as well if you wish to restore production data to a secondary cluster.
+We'll create a new [snapshot repository](https://www.elastic.co/guide/en/elasticsearch/reference/5.1/modules-snapshots.html). You'll need to follow this step as well if you wish to restore production data to a secondary cluster.
 
 ```
-PUT _snapshot/ex_stacks
-{
-  "type": "azure",
-    "settings": {
-       "base_path": "stacks"
-    }
-}
-
 PUT _snapshot/ex_organizations
 {
   "type": "azure",
     "settings": {
        "base_path": "organizations"
+    }
+}
+
+PUT _snapshot/ex_stacks
+{
+  "type": "azure",
+    "settings": {
+       "base_path": "stacks"
     }
 }
 
@@ -234,108 +229,7 @@ PUT /_snapshot/ex_organizations/2020-01-01-12-00
 }
 ```
 
-#### Create the backup and cleanup scripts
-We recommend creating these files on one of your elastic nodes:
-
-Let's navigate to the data directory:
-```sh
-cd /mnt/data
-```
-
-Create the events snapshot script
-```sh
-touch events_snapshot
-chmod +x events_snapshot
-nano stacks_snapshot
-```
-With the content:
-```
-#!/bin/bash
-
-DATE=`date +%Y-%m-%d-%H-%M`
-curl -XPUT "localhost:9200/_snapshot/ex_events/$DATE?wait_for_completion=true" -d '{
-    "indices": "events*",
-    "ignore_unavailable": "true"
-}'
-```
-
-Create the stacks snapshot script
-```sh
-touch stacks_snapshot
-chmod +x stacks_snapshot
-nano stacks_snapshot
-```
-With the content:
-```
-#!/bin/bash
-
-DATE=`date +%Y-%m-%d-%H-%M`
-curl -XPUT "localhost:9200/_snapshot/ex_stacks/$DATE?wait_for_completion=true" -d '{
-    "indices": "stacks*",
-    "ignore_unavailable": "true"
-}'
-```
-
-Create the organizations snapshot script
-```sh
-touch organizations_snapshot
-chmod +x organizations_snapshot
-nano organizations_snapshot
-```
-With the content:
-```
-#!/bin/bash
-
-DATE=`date +%Y-%m-%d-%H-%M`
-curl -XPUT "localhost:9200/_snapshot/ex_organizations/$DATE?wait_for_completion=true" -d '{
-    "indices": "organizations*",
-    "ignore_unavailable": "true"
-}'
-```
-
-Create the snapshot cleanup script
-```sh
-touch cleanup_snapshots
-chmod +x cleanup_snapshots
-nano cleanup_snapshots
-```
-With the content:
-```
-#!/bin/bash
-
-/usr/local/bin/curator --timeout 600 delete snapshots --older-than 7 --time-unit days --timestring %Y-%m-%d --repository ex_events
-/usr/local/bin/curator --timeout 600 delete snapshots --older-than 7 --time-unit days --timestring %Y-%m-%d --repository ex_stacks
-/usr/local/bin/curator --timeout 600 delete snapshots --older-than 7 --time-unit days --timestring %Y-%m-%d --repository ex_organizations
-```
-
-Create the index cleanup script
-```sh
-touch cleanup_indexes
-chmod +x cleanup_indexes
-nano cleanup_indexes
-```
-With the content:
-```
-#!/bin/bash
-
-curator --host localhost delete indices --older-than 3 --time-unit months --timestring %Y%m
-```
-
-#### Run the scripts on a Cron job
-Edit the Cron job
-```sh
-crontab -e # choose option 2
-```
-Add the following Cron jobs
-```sh
-0 */12 * * * /mnt/data/events_snapshot >/dev/null 2>&1
-40 * * * *  /mnt/data/stacks_snapshot >/dev/null 2>&1
-30 * * * * /mnt/data/organizations_snapshot >/dev/null 2>&1
-5 */1 * * * /mnt/data/cleanup_snapshots >/dev/null 2>&1
-10 */2  * * * /mnt/data/cleanup_indexes >/dev/null 2>&1
-```
-
-You can verify that your cronjob has ran by running: `tail -n 20 /var/log/syslog`
+Once the snapshot repositories are registered, the management of the snapshots will be handled by the [out of process exceptionless jobs](Self-Hosting#running-jobs-out-of-process).
 
 ## Restoring from a backup
 **You'll first want to setup the snapshot repositories as well as install and configure the Cloud-Azure plugin before restoring to a new cluster.**
@@ -354,39 +248,6 @@ POST _snapshot/ex_organizations/2015-12-01-12-30/_restore
 {
   "include_global_state": false
 }
-```
-
-## Removing a node from a cluster:
-```
-PUT _cluster/settings
-{
-  "transient": {
-    "cluster.routing.allocation.exclude._ip": "<IP ADDRESS OF A NODE>"
-  }
-}
-```
-
-## Updating a node:
-Add the latest repository and update packages:
-```sh
-add-apt-repository "deb http://packages.elasticsearch.org/elasticsearch/1.7/debian stable main"
-
-apt-get update
-apt-get upgrade
-```
-
-Updating plugins.
-```sh
-cd /usr/share/elasticsearch
-
-bin/plugin -r cloud-azure && bin/plugin -i elasticsearch/elasticsearch-cloud-azure/2.8.2
-bin/plugin -r HQ && bin/plugin -i royrusso/elasticsearch-HQ
-bin/plugin -r marvel && bin/plugin -i elasticsearch/marvel/latest
-```
-
-Restart the service
-```
-sudo /bin/systemctl restart elasticsearch
 ```
 
 ## Logging config (Optional)
@@ -465,16 +326,3 @@ appender:
       type: pattern
       conversionPattern: "[%d{ISO8601}][%-5p][%-25c] %m%n"
 ```
-
-## Tips
-Some good tips for making sure you setup Azure correctly:
-
-* http://www.elastic.co/guide/en/elasticsearch/reference/1.7/setup-repositories.html
-* http://www.elasticsearch.org/guide/en/elasticsearch/reference/1.7/setup-configuration.html
-* http://www.elasticsearch.org/blog/performance-considerations-elasticsearch-indexing/
-* http://www.elasticsearch.org/guide/en/elasticsearch/guide/1.7/hardware.html
-* http://svops.com/blog/elasticsearch-best-practices/
-* http://blogs.endjin.com/2014/08/gotchas-when-installing-an-elasticsearch-cluster-on-azure/
-* https://blog.codecentric.de/en/2014/05/elasticsearch-indexing-performance-cheatsheet/
-* http://asquera.de/opensource/2012/11/25/elasticsearch-pre-flight-checklist/
-* https://www.loggly.com/blog/nine-tips-configuring-elasticsearch-for-high-performance/

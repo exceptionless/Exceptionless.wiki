@@ -27,13 +27,13 @@ We **highly recommend** that you run Elasticsearch with at least a three node se
 
 * <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.6.1</a>
 * IIS 7.5+
-* <a href="https://www.elastic.co/guide/en/elasticsearch/reference/1.7/setup.html" target="_blank">ElasticSearch 1.7.5 ([Elasticsearch 2.x and later versions (Up to version 5.x) is not yet supported](https://github.com/exceptionless/Exceptionless/issues/145))</a>.  We also have a guide located [here](https://github.com/exceptionless/Exceptionless/wiki/Elasticsearch-setup-guide).
+* <a href="https://www.elastic.co/guide/en/elasticsearch/reference/5.1/setup.html" target="_blank">ElasticSearch 5.1</a>.  We also have a guide located [here](https://github.com/exceptionless/Exceptionless/wiki/Elasticsearch-setup-guide).
 
 ### Instructions
   1. Ensure **all** the above requirements are met.
   2. Extract the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
   3. Unblock the ZIP file by right clicking, going to properties, clicking `Unblock` and then the `Apply` buttons.
-  4. Setup Elasticsearch ([Linux](http://www.elasticsearch.org/guide/en/elasticsearch/reference/1.7/setup-service.html), [Windows](http://www.elasticsearch.org/guide/en/elasticsearch/reference/1.7/setup-service-win.html)) with our [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/build/elasticsearch.prod.yml) config. _If you are using a single node Elasticsearch setup you'll need to use the single node [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/build/elasticsearch.yml) config._ We also have a guide located [here](https://github.com/exceptionless/Exceptionless/wiki/Elasticsearch-setup-guide).
+  4. Setup [Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/5.1/setup.html) with our [`elasticsearch.prod.yml`](https://github.com/exceptionless/Exceptionless/blob/master/build/elasticsearch.prod.yml) config. _If you are using a single node Elasticsearch setup you'll need to use the single node [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/build/elasticsearch.yml) config._ We also have a guide located [here](https://github.com/exceptionless/Exceptionless/wiki/Elasticsearch-setup-guide).
   5. Setup IIS (Enable `ASP.NET 4.6` and `Static Content` features) and add a new website pointing to the `wwwroot` folder that can be found inside of the extracted folder from step 2.
   6. Update the `Web.config` file
     1. `ElasticSearchConnectionString` should to point to your Elasticsearch servers.

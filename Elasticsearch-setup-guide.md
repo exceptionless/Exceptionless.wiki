@@ -1,4 +1,4 @@
-This guide will walk you through setting up an Elasticsearch production instance on Linux (please note that we assume that you have some Linux experience). We use this guide to setup and configure our own nodes on Azure. 
+This guide will walk you through setting up an Elasticsearch production instance on Linux (please note that we assume that you have some Linux experience). You can use this guide to setup and configure your own nodes on Azure. **We HIGHLY recommend that you use the [Elasticsearch Azure ARM templates](https://github.com/elastic/azure-marketplace) to setup a cluster in azure. This ensures that you are following best practices from the start**
 
 ## Feedback
 We'd love your feedback on how we can improve our setup and configuration. **It would be greatly appreciated if a docker guru could create some docker images based on the following tutorial :).**

@@ -110,6 +110,8 @@ _Please note that upgrading from [v2](https://github.com/exceptionless/Exception
 ```
 Job.exe -t "Exceptionless.EventMigration.OrganizationMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
 ```
+## Upgrading from v3 to v4
+In Progress
 
 ## Upgrading from v1 to v3
 _Please note that upgrading from v1 to [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) requires that `Redis` is installed and configured._

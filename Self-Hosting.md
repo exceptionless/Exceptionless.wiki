@@ -96,6 +96,9 @@ By default, all jobs run in process. If you find that your event processing is f
 
 After you've followed the steps below to upgrade to the v3.0.0 release. You can the follow setup section above to finish upgrading to the latest version of Exceptionless.
 
+## Upgrading from v3 to v4
+In Progress
+
 ## Upgrading from v2 to v3
 _Please note that upgrading from [v2](https://github.com/exceptionless/Exceptionless/releases/tag/v2.0.0) to [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) requires that `Redis` is installed and configured._
 
@@ -110,8 +113,6 @@ _Please note that upgrading from [v2](https://github.com/exceptionless/Exception
 ```
 Job.exe -t "Exceptionless.EventMigration.OrganizationMigrationJob, Exceptionless.EventMigration" -s "Exceptionless.Core.Jobs.JobBootstrapper, Exceptionless.Core"
 ```
-## Upgrading from v3 to v4
-In Progress
 
 ## Upgrading from v1 to v3
 _Please note that upgrading from v1 to [v3](https://github.com/exceptionless/Exceptionless/releases/tag/v3.0.0) requires that `Redis` is installed and configured._

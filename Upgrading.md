@@ -8,7 +8,7 @@ After you've followed the steps below to upgrade to the v4.0.0 release. You can 
 This process requires you to setup and configure a new Elasticsearch 5 instance and reindex your existing Elasticsearch 1.x data into the Elasticsearch 5 instance using [external reindexing](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-reindex.html). This tutorial assumes you have Elasticsearch 5 Kibana instance installed and configured.
 
 1. Edit the Elasticsearch 5's `elasticsearch.yml` configuration file with the value that contains the IP address or hostname of the 1.x server (`reindex.remote.whitelist: 10.0.0.9:9200`) and restart the elasticsearch service. This allows you to reindex the 1.x data into your new 5.x instance. 
-2. Open Kibana (E.G., (http://localhost:5601[http://localhost:5601]) and execute the following scripts to reindex your data.
+2. Open Kibana (E.G., [http://localhost:5601](http://localhost:5601)) and execute the following scripts to reindex your data.
 
    1. Create Organization Index with the correct mappings:
    ```

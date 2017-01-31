@@ -15,6 +15,7 @@
  * [Integrations](Integrations)
  * [FAQs](Frequently-Asked-Questions)
  * [Self Hosting](Self-Hosting)
+   * [Upgrading](Upgrading)
  * [Comparison](Comparison)
 
 * Individual Client Docs

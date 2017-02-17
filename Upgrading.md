@@ -16,7 +16,7 @@ PUT organizations-v1
 {
   "settings": {
     "index.number_of_replicas": 1,
-    "index.number_of_shards": 3
+    "index.number_of_shards": 3,
     "analysis": {
       "analyzer": {
         "keyword_lowercase": {

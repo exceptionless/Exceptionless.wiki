@@ -112,7 +112,12 @@ sudo chown -R elasticsearch:elasticsearch /mnt/data/db
 ```
 
 ## Installing plugins
-Lets install the [Cloud Azure plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/current/repository-azure.html)
+  - Install the [`mapper-size`](https://www.elastic.co/guide/en/elasticsearch/plugins/current/mapper-size.html) plugin. 
+```sh
+cd /usr/share/elasticsearch
+sudo bin/elasticsearch-plugin install mapper-size
+```
+  - If on azure, we should also install the [Cloud Azure plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/current/repository-azure.html)
 ```sh
 cd /usr/share/elasticsearch
 sudo bin/elasticsearch-plugin install repository-azure

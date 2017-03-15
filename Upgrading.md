@@ -14,8 +14,8 @@ This process requires you to setup and configure a new Elasticsearch 5 instance 
 2. Open Kibana (E.G., [http://localhost:5601](http://localhost:5601)) and execute the following scripts to reindex your data.
 
    1. Create Organization Index with the correct mappings:
-   ```
-PUT organizations-v1
+   
+```PUT organizations-v1
 {
   "settings": {
     "index.number_of_replicas": 1,

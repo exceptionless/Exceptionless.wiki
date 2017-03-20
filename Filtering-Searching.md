@@ -46,7 +46,7 @@ View a complete list of searchable terms, examples, and FAQs below.
 
 TERM  | EXAMPLE | FIELD REQUIRED? (field:term)  | DESCRIPTION
 ------------- | ------------- | ------------- | -------------
-*  | `*` | false | Shows all events (including hidden and fixed)
+`*`  | `*` | false | Shows all events (including hidden and fixed)
 id  | `id:54d8315ce6bb2d0500bcc7b4` | true  | Documents id
 organization  | `organization:54d8315ce6bb2d0500bcc7b4` | true  | Organization id
 project  | `project:54d8315ce6bb2d0500bcc7b4` | true  | Project id

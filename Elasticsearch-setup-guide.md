@@ -247,7 +247,7 @@ GET _snapshot/ex_events/_all
 GET _snapshot/ex_organizations/_all
 ```
 
-To do a restore of all indices run the following command (please take a look at the [Elasticsearch documentation](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/modules-snapshots.html) on how to restore a single index):
+To do a restore of all indices run the following command (please take a look at the [Elasticsearch documentation](https://www.elastic.co/guide/en/elasticsearch/reference/5.2/modules-snapshots.html) on how to restore a single index):
 ```
 POST _snapshot/ex_organizations/2015-12-01-12-30/_restore
 {

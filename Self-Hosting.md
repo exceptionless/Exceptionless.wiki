@@ -34,7 +34,7 @@ We **highly recommend** that you run Elasticsearch with at least a three node se
   0. Download the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
   0. Unblock the ZIP file by right clicking, going to properties, clicking `Unblock` and then the `Apply` buttons, then extract the files.
   0. In the extracted directory, create the `Logs` sub-directory if it does not exist. Make sure that `App_Data` and the `Logs` directory is writable by the IIS user. To do this: Right click `>` Properties `>` Tab: Security `>` Edit `>` Select `IIS_IUSRS` and check the box for `Full Control`.
-  0. Setup [Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/5.1/setup.html) with our [`elasticsearch.prod.yml`](https://github.com/exceptionless/Exceptionless/blob/master/build/elasticsearch.prod.yml) config. _If you are using a single node Elasticsearch setup you'll need to use the single node [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/build/elasticsearch.yml) config._ We also have a guide located [here](https://github.com/exceptionless/Exceptionless/wiki/Elasticsearch-setup-guide). 
+  0. Setup [Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/5.3/setup.html). We also have a guide located [here](https://github.com/exceptionless/Exceptionless/wiki/Elasticsearch-setup-guide). 
   0. Setup IIS (Enable `ASP.NET 4.6` and `Static Content` features) and add a new website pointing to the `wwwroot` folder that can be found inside of the extracted folder from step 3.
   0. Update the `Web.config` file
     1. `ElasticSearchConnectionString` should to point to your Elasticsearch servers.
@@ -96,7 +96,6 @@ Please see the [Upgrading](Upgrading) for details on how to upgrade to the curre
 # Troubleshooting
 If you are having issues please try the following to resolve the issues. If this doesn't work please open an issue or contact us on [slack](https://slack.exceptionless.com).
 * Make sure you meet all the [requirements](https://github.com/exceptionless/Exceptionless/wiki/Self-Hosting/_edit#requirements) and that all system updates and patches are installed. A note to Windows users: It also doesn't hurt to reboot after installing Windows updates to resolve any weird IIS issues.
-* Make sure you are using our [`elasticsearch.yml`](https://github.com/exceptionless/Exceptionless/blob/master/build/elasticsearch.yml) config file. Failing to enable dynamic scripting will cause runtime issues like events not being able to be processed.
 * Make sure you are running the latest release by visiting our [releases page](https://github.com/exceptionless/Exceptionless/releases). You can verify the version you are currently running by accessing the status page [`http://localhost/api/v2/status`](http://localhost/api/v2/status).
 * If you enabled [`Clean urls`](https://github.com/exceptionless/Exceptionless/wiki/Self-Hosting/_edit#clean-urls) functionality and you are getting `404`'s when refreshing the web page. It never hurts to reinstall `IIS Rewrite`
 * If you are not receiving emails, please ensure you have the proper email settings defined in the `web.config`.

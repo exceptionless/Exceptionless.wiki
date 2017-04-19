@@ -2,6 +2,8 @@
 
 ## Index
 * [Will Exceptionless slow my application down?](#q-will-exceptionless-slow-my-application-down)
+* [Why is my organization is throttled?](#q-why-is-my-organization-is-throttled)
+* [What will happen if my organization is throttled or the plan limit is reached?](#q-what-will-happen-if-my-organization-is-throttled-or-the-plan-limit-is-reached)
 * [What will happen if my application throws a bunch of exceptions in a very short amount of time?](#q-what-will-happen-if-my-application-throws-a-bunch-of-exceptions-in-a-very-short-amount-of-time)
 * [Can I reset my event data?](#q-can-i-reset-my-event-data)
 * [What happens if my internet connection goes down?](#q-what-happens-if-my-internet-connection-goes-down)

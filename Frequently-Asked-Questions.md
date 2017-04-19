@@ -14,29 +14,29 @@
 
 ### Q: Will Exceptionless slow my application down?
 
-A: Exceptionless queues all events submissions to disk and then processes them in a background thread. We do everything we can to make sure that we do not slow your app down or crash your app. NOTE: If you are sending a very large amount of events, we recommend using in memory storage as this will prevent events from being stored on disk.
+A: Exceptionless queues all events submissions to an in memory queue and then processes them in a background thread. We do everything we can to make sure that we do not slow your app down or crash your app.
 
 ***
 
 ### Q: What will happen if my application throws a bunch of exceptions in a very short amount of time?
 
-A: Exceptionless will intelligently try to ensure that the right amount of data is sent in. First, the client will ensure that the same error occurrence isn’t submitted repeatedly by multiple error handlers within a very small window of time (E.G., Two seconds). Finally, in some cases the server logic will step in to remove error occurrences that it feels are spam. For example: Your site might be scanned by a bot and throw a bunch of unique 404 errors. Our system will see all of these within a small window of time submitted by a specific IP address. Once it hits a configurable threshold of error occurrences within a specific amount of time, these error occurrences will be removed from the system.
+A: Exceptionless will intelligently try to ensure that the right amount of data is sent in. First, the client will intelligently ensure that the same event occurrence isn’t submitted repeatedly. Lets assume you have ten of the exact events submitted over a period of a minute. The first one comes through as expected, the next 9 events will be rolled up into a single event with a counter and last occurred date and submitted at the end of the 60 seconds. This allows us to show you a total of how many times the event occurred. Finally, in some cases the server logic will step in to remove error occurrences that it feels are spam. For example: Your site might be scanned by a bot and throw a bunch of unique 404 errors. Our system will see all of these within a small window of time submitted by a specific IP address. Once it hits a configurable threshold of error occurrences within a specific amount of time, these error occurrences will be removed from the system.
 
 ***
 
 ### Q: Can I reset my event data?
 
-A: You can reset your event data at the project level by going into the manage project page and clicking the Reset Project Data button. You can also delete all event data for a specific stack by going to the stack page, clicking the Options button and clicking Delete.
+A: You can reset your event data at the project level by going into the manage project page and clicking the Reset Project Data button. You can also delete all event data for a specific stack by going to the stack page, clicking the Options button and clicking Delete. _Please note that this will not reset any plan limits._
 
 ***
 
 ### Q: What happens if my internet connection goes down?
 
-A: Exceptionless queues all events submissions to disk and will retry them later.
+A: If persistent storage is configured, the Exceptionless client will queue all events submissions to disk and will retry them later.
 
 ***
 
-###Q: How can I disable event reporting during testing?
+### Q: How can I disable event reporting during testing?
 
 A: Set the enabled attribute to false in the exceptionless config section.
 
@@ -44,7 +44,7 @@ A: Set the enabled attribute to false in the exceptionless config section.
 
 ### Q: Is there a minimum version of .NET you need to be targeting to use the Exceptionless client.
 
-A: Yes, your application needs to be targeting .NET 4.0 or newer.
+A: Yes, your application needs to be targeting .NET 4.5 or newer.
 
 ***
 

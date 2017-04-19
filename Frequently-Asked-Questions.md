@@ -2,7 +2,7 @@
 
 ## Index
 * [Will Exceptionless slow my application down?](#q-will-exceptionless-slow-my-application-down)
-* [Why is my organization is throttled?](#q-why-is-my-organization-is-throttled)
+* [Why is my organization throttled?](#q-why-is-my-organization-throttled)
 * [What will happen if my organization is throttled or the plan limit is reached?](#q-what-will-happen-if-my-organization-is-throttled-or-the-plan-limit-is-reached)
 * [What will happen if my application throws a bunch of exceptions in a very short amount of time?](#q-what-will-happen-if-my-application-throws-a-bunch-of-exceptions-in-a-very-short-amount-of-time)
 * [Can I reset my event data?](#q-can-i-reset-my-event-data)
@@ -20,7 +20,7 @@ A: Exceptionless queues all events submissions to an in memory queue and then pr
 
 ***
 
-### Q: Why is my organization is throttled?
+### Q: Why is my organization throttled?
 
 A: Every plan has both a monthly limit as well as an hourly limit. The hourly limit resets every hour and is [calculated](https://github.com/exceptionless/Exceptionless/blob/master/src/Exceptionless.Core/Extensions/OrganizationExtensions.cs#L51-L65) based on the remaining event limit divided by the number of hours left in the month times 10. We do this to prevent your event limit from being reached in seconds or minutes, thus giving you a greater sample size. _The limit can be increased at any time by upgrading the plan which boosts the monthly limit as well as hourly limit._
 

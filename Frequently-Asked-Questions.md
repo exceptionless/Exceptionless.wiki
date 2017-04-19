@@ -3,7 +3,7 @@
 ## Index
 * [Will Exceptionless slow my application down?](#q-will-exceptionless-slow-my-application-down)
 * [Why is my organization throttled?](#q-why-is-my-organization-throttled)
-* [What will happen if my organization is throttled or the plan limit is reached?](#q-what-will-happen-if-my-organization-is-throttled-or-the-plan-limit-is-reached)
+* [What happens if the organization plan limit is reached?](#q-what-happens-if-the-organization-plan-limit-is-reached)
 * [What will happen if my application throws a bunch of exceptions in a very short amount of time?](#q-what-will-happen-if-my-application-throws-a-bunch-of-exceptions-in-a-very-short-amount-of-time)
 * [Can I reset my event data?](#q-can-i-reset-my-event-data)
 * [What happens if my internet connection goes down?](#q-what-happens-if-my-internet-connection-goes-down)
@@ -26,9 +26,9 @@ A: Every plan has both a monthly limit as well as an hourly limit. The hourly li
 
 ***
 
-### Q: What will happen if my organization is throttled or the plan limit is reached?
+### Q: What happens if the organization plan limit is reached?
 
-A: When the organization is throttled or the plan limit is reached, the clients will automatically discard any submitted events for a short period of time (usually five minutes) and resume automatically. Your app will continue to work as expected this entire time. _The limit can be increased at any time by upgrading the plan which boosts the monthly limit as well as hourly limit._
+A: When the organization is throttled (hourly limit) or the plan limit (monthly limit) is reached, the clients will automatically discard any submitted events for a short period of time (usually five minutes) and resume automatically. Your app will continue to work as expected this entire time. _The limit can be increased at any time by upgrading the plan which boosts the monthly limit as well as hourly limit._
 
 ***
 

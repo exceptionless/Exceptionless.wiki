@@ -133,7 +133,7 @@ sudo nano /etc/elasticsearch/elasticsearch.yml
 
 Edit the environment config and set `ES_HEAP_SIZE` to half of the ram size:
 ```sh
-sudo nano /etc/default/elasticseach
+sudo nano /etc/default/elasticsearch
 ```
 
 Set `MAX_LOCKED_MEMORY=unlimited`

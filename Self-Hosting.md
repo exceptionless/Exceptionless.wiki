@@ -25,16 +25,16 @@ Please follow this section to set up Exceptionless in a production environment.
 ### Requirements
 We **highly recommend** that you run Elasticsearch with at least a three node setup with two master nodes on Linux. We've found the Windows versions aren't as performant as the Linux versions.
 
-* <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.6.1</a>
+* <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.7</a>
 * IIS 7.5+
-* <a href="https://www.elastic.co/guide/en/elasticsearch/reference/5.1/setup.html" target="_blank">ElasticSearch 5.1</a>.  We also have a guide located [here](https://github.com/exceptionless/Exceptionless/wiki/Elasticsearch-setup-guide).
+* <a href="https://www.elastic.co/guide/en/elasticsearch/reference/5.6/setup.html" target="_blank">**ElasticSearch 5.6**</a>.  We also have a guide located [here](https://github.com/exceptionless/Exceptionless/wiki/Elasticsearch-setup-guide).
 
 ### Instructions
   0. Ensure **all** the above requirements are met.
   0. Download the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
   0. Unblock the ZIP file by right clicking, going to properties, clicking `Unblock` and then the `Apply` buttons, then extract the files.
   0. In the extracted directory, create the `Logs` sub-directory if it does not exist. Make sure that `App_Data` and the `Logs` directory is writable by the IIS user. To do this: Right click `>` Properties `>` Tab: Security `>` Edit `>` Select `IIS_IUSRS` and check the box for `Full Control`.
-  0. Setup [Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/5.3/setup.html). We also have a guide located [here](https://github.com/exceptionless/Exceptionless/wiki/Elasticsearch-setup-guide). 
+  0. Setup [Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/5.6/setup.html). We also have a guide located [here](https://github.com/exceptionless/Exceptionless/wiki/Elasticsearch-setup-guide). 
   0. Setup IIS (Enable `ASP.NET 4.6` and `Static Content` features) and add a new website pointing to the `wwwroot` folder that can be found inside of the extracted folder from step 3.
   0. Update the `Web.config` file
     1. `ElasticSearchConnectionString` should to point to your Elasticsearch servers.

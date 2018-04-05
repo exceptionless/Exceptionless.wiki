@@ -100,15 +100,15 @@ By default, all jobs run in process. If you find that your event processing is f
 1. Go to the `OAuth & Permissions` feature. Add a new redirect URL. The redirect URL should be your Exceptionless base URL.
 1. On the *basic info* page of your Slack App, you will need to find the Client ID and Client Secret
 1. In your web.config, add the following keys to the configuration:
-``` xml
-<add key="SlackAppId" value="Client ID here" />
-<add key="SlackAppSecret" value="Client Secret here" />
-```
+    ``` xml
+    <add key="SlackAppId" value="Client ID here" />
+    <add key="SlackAppSecret" value="Client Secret here" />
+    ```
 1. In your app.config.*.js file, fill out the constant for `SLACK_APPID`:
-``` javascript
-.constant('SLACK_APPID', 'Client ID here')
-```
-    * If you've already loaded a page in Exceptionless, you will need to do a hard refresh for the config changes to apply.
+    ``` js
+    .constant('SLACK_APPID', 'Client ID here')
+    ```
+1. If you've already loaded a page in Exceptionless, you will need to do a hard refresh for the config changes to apply.
 
 # Upgrading
 Please see the [Upgrading](Upgrading) for details on how to upgrade to the current version.

@@ -96,7 +96,6 @@ By default, all jobs run in process. If you find that your event processing is f
 
 1. Create a Slack app for your workspace
     * __Please do not distribute your app outside of your organization.__
-1. Turn on the `Incoming WebHook` feature
 1. Go to the `OAuth & Permissions` feature. Add a new redirect URL. The redirect URL should be your Exceptionless base URL.
 1. On the *basic info* page of your Slack App, you will need to find the Client ID and Client Secret
 1. In your web.config, add the following keys to the configuration:

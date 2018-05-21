@@ -23,21 +23,21 @@ Our API utilizes Swagger and Swashbuckle to automatically generate, update, and 
 ## Setup
 ### 1. Accessing the API
 
-To access the Exceptionless API, visit <https://api.exceptionless.io> and click on the “API Documentation” link to be taken to the API documentation.
+To access the Exceptionless API, visit <https://api.exceptionless.io> and click on the `API Documentation` link to be taken to the API documentation.
 
 ### 2. Get Your User Scoped Token
 
-Go to [Auth controller action](https://api.exceptionless.io/docs/index#!/Auth/Auth_Login) and enter your login credentials.
+Go to Auth controller action and enter your login credentials.
 
 Enter JSON into the model field, or click the yellow box on the right to pre-populate the field with acceptable JSON fields. Just replace the values you want to specify and remove the fields you don’t need, like invite token.
 
 ![Get User Scope Token](Images/API/01get-user-scope-token1.png)
 
-Click “Try it out!” and generate your token. Take note of the response messages section above the button, as it details the possible codes that would be returned in the event of an error (e.g. 401 if the user name or email address was incorrect).
+Click `Try it out` and generate your token. Take note of the response messages section above the button, as it details the possible codes that would be returned in the event of an error (e.g. 401 if the user name or email address was incorrect).
 
 ![Get User Scope Token 2](Images/API/01get-user-scope-token2.png)
 
-Take your generated token and put it in the “api_key” field at the top of the page and click “Explore.” This authorizes you via bearer authentication, authenticates you to the rest api, and allows you to call controller actions.
+Take your generated token and put it in the `api_key` field at the top of the page and click `Explore.` This authorizes you via bearer authentication, authenticates you to the rest api, and allows you to call controller actions.
 
 ![Add Token](Images/API/02add-token-refresh-page.png)
 
@@ -49,15 +49,15 @@ Now you have to get a new token for the project you want to work on and assign i
 
 ![Get Project](Images/API/03get-project-ID.png)
 
-2 - Navigate to [Tokens > POST /api/v2/projects/{projectId}/tokens](https://api.exceptionless.io/docs/index#!/Token/Token_PostByProject), enter our Project ID, and set up our token to include the user scope and a quick note.
+2 - Navigate to `Tokens` > `POST /api/v2/projects/{projectId}/tokens`, enter our Project ID, and set up our token to include the user scope and a quick note.
 
 ![Get New Token](Images/API/04get-new-token1.png)
 
-3 - Click “Try it out!” and generate our new token id.
+3 - Click `Try it out` and generate our new token id.
 
 ![Get New Token 2](Images/API/04get-new-token2.png)
 
-4 - Copy this new token and place it in the “api_key” field at the top of the page and click “Explore.” Now everything you do will be authenticated to this new user token you’ve just created.
+4 - Copy this new token and place it in the `api_key` field at the top of the page and click `Explore` Now everything you do will be authenticated to this new user token you’ve just created.
 
 ***
 ***
@@ -67,7 +67,7 @@ Now you have to get a new token for the project you want to work on and assign i
 
 As an example, lets post an event with a reference ID that we’ll use for a few other examples.
 
-1 - First, navigate to [Event > POST /api/v{version}/events](https://api.exceptionless.io/docs/index#!/Event/Event_PostAsync)
+1 - First, navigate to `Event` > `POST /api/v{version}/events`
 
 ![Post Event](Images/API/05post-event1.png)
 
@@ -82,7 +82,7 @@ You’ll see a few basic examples of events and some explanation of the resource
 
 ### Get Event by Reference ID
 
-If we want to get the event we just created by it’s reference_id, we can navigate to [Event > GET /api/v2/events/by-ref/{referenceId}](https://api.exceptionless.io/docs/index#!/Event/Event_GetByReferenceId), enter that reference ID, and get back the details of the event.
+If we want to get the event we just created by it’s reference_id, we can navigate to `Event` > `GET /api/v2/events/by-ref/{referenceId}`, enter that reference ID, and get back the details of the event.
 
 ![Get By Reference ID](Images/API/06-get-by-reference-ID2.png)
 
@@ -92,7 +92,7 @@ If we want to get the event we just created by it’s reference_id, we can navig
 
 Another example of getting an event may include using the reference ID or another search filter we just created and getting all by a reference filter. You can use any search filter in the filter parameter.
 
-To do so, navigate to [Event > GET /api/v2/events](https://api.exceptionless.io/docs/index#!/Event/Event_Get) and use the reference term to filter events by the reference ID.
+To do so, navigate to `Event` > `GET /api/v2/events` and use the reference term to filter events by the reference ID.
 
 ![Get By Filter](Images/API/07-get-all-filter-reference.png)
 
@@ -108,14 +108,14 @@ Naturally, we can get all the organizations or projects associated with the curr
 
 #### Organizations
 
-Navigate to [Organization > GET /api/v2/organizations](https://api.exceptionless.io/docs/index#!/Organization/Organization_Get) and click “Try it out!”
+Navigate to `Organization` > `GET /api/v2/organizations` and click `Try it out`
 
 ![Get Organizations](Images/API/08get-organizations1.png)
 ![Get Organizations 2](Images/API/08get-organizations2.png)
 
 #### Projects
 
-Navigate to [Project > GET /api/v2/projects](https://api.exceptionless.io/docs/index#!/Project/Project_Get) and click “Try it out!”
+Navigate to `Project` > `GET /api/v2/projects` and click `Try it out`
 
 ![Get Projects](Images/API/09get-projects1.png)
 ![Get Projects 2](Images/API/09get-projects2.png)

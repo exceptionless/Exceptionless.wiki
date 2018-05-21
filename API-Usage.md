@@ -27,17 +27,17 @@ To access the Exceptionless API, visit <https://api.exceptionless.io> and click 
 
 ### 2. Get Your User Scoped Token
 
-Go to Auth controller action and enter your login credentials.
+Go to Auth controller login action and enter your login credentials.
 
-Enter JSON into the model field, or click the yellow box on the right to pre-populate the field with acceptable JSON fields. Just replace the values you want to specify and remove the fields you don’t need, like invite token.
+Click `Try it out` and enter JSON into the model field, or click the yellow box on the right to pre-populate the field with acceptable JSON fields. Just replace the values you want to specify and remove the fields you don’t need, like invite token.
 
 ![Get User Scope Token](Images/API/01get-user-scope-token1.png)
 
-Click `Try it out` and generate your token. Take note of the response messages section above the button, as it details the possible codes that would be returned in the event of an error (e.g. 401 if the user name or email address was incorrect).
+Click `Execute` to generate your token. Take note of the response messages section above the button, as it details the possible codes that would be returned in the event of an error (e.g. 401 if the user name or email address was incorrect).
 
 ![Get User Scope Token 2](Images/API/01get-user-scope-token2.png)
 
-Take your generated token and put it in the `api_key` field at the top of the page and click `Explore.` This authorizes you via bearer authentication, authenticates you to the rest api, and allows you to call controller actions.
+Click the `Authorize` button at the top of the site. Then enter your newly generated token and put it in the `access_token` field at the top of the page and click `Authorize` and close the modal. This authorizes you via bearer authentication, authenticates you to the rest api, and allows you to call controller actions.
 
 ![Add Token](Images/API/02add-token-refresh-page.png)
 
@@ -49,15 +49,15 @@ Now you have to get a new token for the project you want to work on and assign i
 
 ![Get Project](Images/API/03get-project-ID.png)
 
-2 - Navigate to `Tokens` > `POST /api/v2/projects/{projectId}/tokens`, enter our Project ID, and set up our token to include the user scope and a quick note.
+2 - Navigate to `Tokens` > `POST /api/v2/projects/{projectId}/tokens`. Click `Try it out` and enter the Project ID, and set up token to include the user scope and a quick note.
 
 ![Get New Token](Images/API/04get-new-token1.png)
 
-3 - Click `Try it out` and generate our new token id.
+3 - Click `Execute` and generate our new token id.
 
 ![Get New Token 2](Images/API/04get-new-token2.png)
 
-4 - Copy this new token and place it in the `api_key` field at the top of the page and click `Explore` Now everything you do will be authenticated to this new user token you’ve just created.
+4 - Copy this new token and click the `Authorize` button at the top of the site. Then enter your newly generated token and put it in the `access_token` field at the top of the page and click `Authorize` and close the modal. This authorizes you via bearer authentication, authenticates you to the rest api, and allows you to call controller actions.
 
 ***
 ***

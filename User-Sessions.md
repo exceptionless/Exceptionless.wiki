@@ -27,7 +27,7 @@ exceptionless.ExceptionlessClient.default.config.setUserIdentity('UNIQUE_ID_OR_E
 
 **Please Note: In WinForms and WPF applications**, a plugin will automatically set the default user to the `Environment.UserName` if the default user hasn’t been already set. Likewise, if you are in a web environment, we will set the default user to the request principal’s identity if the default user hasn’t already been set.
 
-**If you are using WinForms, WPF, or a Browser App**, you can enable sessions by calling the `EnableSessions` extension method.
+**If you are using WinForms, WPF, or a Browser App**, you can enable sessions by calling the `UseSessions` extension method.
 
 ### C# Example
 ```csharp
@@ -40,7 +40,7 @@ ExceptionlessClient.Default.Configuration.UseSessions();
 exceptionless.ExceptionlessClient.default.config.useSessions();
 ```
 
-##Manually Send SessionStart, SessionEnd, and heartbeat Events
+## Manually Send SessionStart, SessionEnd, and heartbeat Events
 
 You can use our client API to start, update, or end a session. Just remember, a user identity must be set.
 

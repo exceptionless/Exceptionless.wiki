@@ -31,26 +31,33 @@ Please note that we recommend you use Kubernetes for running in production. Howe
 Now, you can create a local account, organization, and project and send errors to it.
 
 # Configuration
-The following section will cover how to configure exceptionless.
+The following section will cover how to configure exceptionless inside of a Kubernetes instance using the `exceptionless-config` config map. All exceptionless configuration keys are prefixed with `EX_`. Please note that these instructions also apply to docker using environment variables.
 
-TODO.
+All configuration options and settings can be found in the various option classes located [here](https://github.com/exceptionless/Exceptionless/tree/master/src/Exceptionless.Core/Configuration)
 
+### ConnectionStrings
+```yaml
+# connection string used for any provider specifying Redis. 
+EX_ConnectionStrings__Redis: server=localhost:6379,abortConnect=false
 
-0. Update the `Web.config` file
-    1. `ElasticSearchConnectionString` should to point to your Elasticsearch servers.
-    1. Add the following `<appSettings>` keys to your `web.config` file. This controls how many shards and replicas each index should be created with. For a single node setup, these values should be set `1` and `0`, respectively. For the recommended Elasticsearch cluster (3 nodes, two masters) the values `3` and `1` are suggested.
-    ```xml
-      <add key="ElasticSearchNumberOfShards" value="..." />
-      <add key="ElasticSearchNumberOfReplicas" value="..." />
-    ```
-    1. `BaseURL` should be set to the external url of the website. If you are not following the clean urls optional section below, please make sure you also add the hashbang (`/#!`) to the base url.
-    1. `EnableSSL` should be set to true if you have SSL certificate installed (recommended). If you do not have one for your domain, you can create a self-signed one in IIS Manager by clicking on the current server in the left pane, double clicking `Server Certificates` and then clicking `Create self-signed certificate` on the right pane that appears.
-    1. `WebsiteMode` should be set to `Production` if you want to send unrestricted emails.
-    1. Please take a quick look at the config and set any other settings to your liking (e.g., mail settings). Any property present inside [Settings.cs](https://github.com/exceptionless/Exceptionless/blob/05467f1f35c84c43b0042fc3badeaf92802f9bc6/src/Exceptionless.Core/Settings.cs) can also be configured here.
-0. Update the `app.config.*.js` file
-    1. `BASE_URL` should be set to the external url of the website. This value should __NOT__ have the hashbang (`/#!`) appended even if it is appended in the server config.
-    1. `USE_SSL` should be set to the same value as `EnableSSL` in the `app.config`. 
-    1. __Note__: if you make changes to the config file _after_ loading a page in Exceptionless you need to do a hard refresh.
+EX_ConnectionStrings__Cache: provider=redis;
+EX_ConnectionStrings__Elasticsearch: server=http://10.0.0.4:9200;
+EX_ConnectionStrings__Email: smtps://user%40domain.com:password@smtp.domain.com:465
+EX_ConnectionStrings__MessageBus: provider=redis;
+EX_ConnectionStrings__Metrics: provider=statsd;server=localhost
+EX_ConnectionStrings__Queue: provider=redis;
+EX_ConnectionStrings__Storage: provider=azurestorage;
+```
+
+You can append values to any connection string using a `;`. For example, you can control many shards and replicas each Elasticsearch index should be created with by appending to the `EX_ConnectionStrings__Elasticsearch` connection string. For a Elasticsearch cluster (3 nodes, two masters), you would append `shards=3;replicas=1`. 
+
+The `provider` value determines what implementations to use for the various abstractions. We've made it easier to reuse a single connection string by automatically looking up a connection string by the provider name and adding any key value pairs to the current connection string (as shown above with redis).
+
+### General Configuration
+1. You'll want to set the `EX_ApiUrl` key to your external url of the api.
+2. You'll want to set the `EX_BaseUrl` key to your external url of the website. If you are not following the clean urls optional section below, please make sure you also add the hashbang (`/#!`) to the base url.
+3. `EX_AppMode` should be set to `Production` if you want to send unrestricted emails.
+4. Please take a quick look at all the configuration options and settings that can be found in the various option classes located [here](https://github.com/exceptionless/Exceptionless/tree/master/src/Exceptionless.Core/Configuration).
 
 #### Active Directory Authentication
 To enable Active Directory authentication, update the Update the `exceptionless-config` config map to include the `EX_ConnectionStrings__LDAP` connection string. The value should be your domain's LDAP URI (e.g. `LDAP://ad.domain.com/` or `LDAP://ad.domain.com/DC=domain,DC=com`).

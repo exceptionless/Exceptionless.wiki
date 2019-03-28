@@ -4,21 +4,13 @@ WIP - This will replace the existing self hosting guide when complete
 If you would like to test Exceptionless locally, please follow this section. Note that this setup should **NOT** be used in production environments and is only for testing.
  
 ### Requirements
-* <a href="https://msdn.microsoft.com/en-us/library/8z6watww(v=vs.110).aspx" target="_blank">.NET 4.6.1</a>
-* <a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html" target="_blank">Java JDK 1.8+</a>
- * The <a href="https://confluence.atlassian.com/display/DOC/Setting+the+JAVA_HOME+Variable+in+Windows" target="_blank">JAVA_HOME environment variable</a> must also be configured when using Windows.
-* [IIS Express 8+](https://www.microsoft.com/en-us/download/details.aspx?id=34679)
-* [PowerShell 3+](https://www.microsoft.com/en-us/download/details.aspx?id=34595)
- * Ensure a PowerShell execution policy has been set by opening a command prompt as administrator, entering [`powershell Set-ExecutionPolicy Unrestricted`](https://technet.microsoft.com/en-us/library/Ee176961.aspx), and pressing enter.
+* <a href="https://www.docker.com" target="_blank">Docker 18.09.0+</a>
  
 ### Instructions
-Perform the below steps or [watch this short YouTube video](http://www.youtube.com/watch?v=P01v289dR10).
- 
-0. Ensure **all** the above requirements are met.
-0. Download the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
-0. Unblock the ZIP file by right clicking, going to properties, clicking `Unblock` and then the `Apply` buttons, then extract the files.
-0. Double click on `Start.bat` in the extracted folder. This will automatically launch Elasticsearch , IIS Express, and your default browser to the Exceptionless login page.
- 
+0. Clone this repository to your machine.
+1. Open your terminal in the cloned directory and run `docker-compose up`. 
+2. Launch your default browser [http://localhost:5000](http://localhost:5000) to view the Exceptionless login page.
+
 Now, you can create a local account, organization, and project (highlighted in the above video) and send errors to it to test things locally.
 
 # Production 

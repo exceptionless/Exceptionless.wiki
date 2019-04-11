@@ -1,20 +1,20 @@
 WIP - This will replace the existing self hosting guide when complete
 
-# Testing
-If you would like to test Exceptionless locally, please follow this section. Note that this setup should **NOT** be used in production environments and is only for testing.
+# Docker
+If you would like to test Exceptionless locally, please follow this section.
  
 ### Requirements
 * <a href="https://www.docker.com" target="_blank">Docker 18.09.0+</a>
  
 ### Instructions
 1. Clone this repository or download the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
-2. Open your terminal in the cloned or extracted directory and run `docker-compose up`. 
+2. Open your terminal in the cloned or extracted directory and run `docker-compose up`. Please note you can run `docker-compose up -d` to run docker in the background. This is the recommended approach for self hosting.
 3. Launch your default browser [http://localhost:5000](http://localhost:5000) to view the Exceptionless login page.
 
-Now, you can create a local account, organization, and project (highlighted in the above video) and send errors to it to test things locally.
+Now, you can create an account, organization, and project to send in new events.
 
-# Production 
-Please follow this section to set up Exceptionless in a production environment.
+# Kubernetes 
+Please follow this section to set up Exceptionless in a Kubernetes environment. Please note this section is a work in progress, any contributions is greatly appreciated.
 
 ### Requirements
 * <a href="https://kubernetes.io" target="_blank">Kubernetes 1.14+</a>
@@ -24,11 +24,11 @@ Please follow this section to set up Exceptionless in a production environment.
 Please note that we recommend you use Kubernetes for running in production. However, if you do not want to use Kubernetes then please follow the configuration steps below with the test instructions above. You'll need to run `docker-compose up -d` in step #2 of the test instructions to run the services in the background.
 
 1. Clone this repository or download the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
-2. TODO...
+2. TODO, but for now follow the steps [here](https://github.com/exceptionless/Exceptionless/blob/master/k8s/azure-k8s.sh) for how to create it in AKS
 3. View the configuration settings below for more information on configuring exceptionless.
 4. [Configure your clients](https://github.com/exceptionless/Exceptionless.Net/wiki/Configuration#self-hosted-options) to send errors to your website.
 
-Now, you can create a local account, organization, and project and send errors to it.
+Now, you can create a local account, organization, and project and send events to it.
 
 # Configuration
 The following section will cover how to configure exceptionless inside of a Kubernetes instance using the `exceptionless-config` config map. All exceptionless configuration keys are prefixed with `EX_`. Please note that these instructions also apply to docker using environment variables.

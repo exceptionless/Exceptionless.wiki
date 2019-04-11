@@ -13,6 +13,10 @@ If you would like to test Exceptionless locally, please follow this section.
 
 Now, you can create an account, organization, and project to send in new events.
 
+#### Considerations.
+* We recommend that you look into running elasticsearch inside of a cluster.
+* Please remember to tweak the memory requirements for elasticsearch inside of the `docker-compose` file.
+
 # Kubernetes 
 Please follow this section to set up Exceptionless in a Kubernetes environment. Please note this section is a work in progress, any contributions is greatly appreciated.
 

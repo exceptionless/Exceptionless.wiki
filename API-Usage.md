@@ -78,6 +78,7 @@ You’ll see a few basic examples of events and some explanation of the resource
 ![Post Event](Images/API/06-post-event1half.png)
 ![Post Event 2](Images/API/05post-event2-e1430946143322.png)
 
+Please note that you'll need to ensure you post all events to [https://collector.exceptionless.io](https://collector.exceptionless.io) as posting events to [https://api.exceptionless.io](https://api.exceptionless.io) may be disabled at a future date.
 ***
 
 ### Get Event by Reference ID

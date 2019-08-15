@@ -14,8 +14,14 @@ If you would like to test Exceptionless locally, please follow this section.
 Now, you can create an account, organization, and project to send in new events.
 
 #### Considerations.
-* We recommend that you look into running elasticsearch inside of a cluster.
+* We recommend that you look into running a elasticsearch cluster.
 * Please remember to tweak the memory requirements for elasticsearch inside of the `docker-compose` file.
+
+#### SSL Support
+We support automatic ssl certificate via lets encrypt when using `docker-compose`. Please follow the instructions below:
+1. Configure DNS `A` records for your domain and apply port forwards for ports `80` and `443` if needed.
+2. You'll just need to uncomment and configure the `reverseproxy` section in the `docker-compose.yaml` file. Please note you can also comment out the ports section of the `api` and `ui` sections. For more information on configuring please see the help documentation for the [docker-image](https://github.com/Valian/docker-nginx-auto-ssl).
+3. Update the `EX_ApiUrl` and `EX_BaseURL` urls to match the dns records configured in step 1.
 
 # Kubernetes 
 Please follow this section to set up Exceptionless in a Kubernetes environment. Please note this section is a work in progress, any contributions is greatly appreciated.

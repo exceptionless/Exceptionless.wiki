@@ -1,3 +1,5 @@
+# This document is an archive and covers self hosting the older versions of Exceptionless.
+
 # Testing
 If you would like to test Exceptionless locally, please follow this section. Note that this setup should **NOT** be used in production environments and is only for testing.
  

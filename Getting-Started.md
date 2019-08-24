@@ -8,7 +8,3 @@ In order to get started with Exceptionless, follow these steps:
 4. Select your project type and follow the instructions.
 5. Your application will now automatically send all unhandled errors to the Exceptionless service.
 6. You can also send handled errors, feature usage or log messages along with additional information ([see documentation for your specific client](home#individual-client-documentation#individual-client-documentation)).
-
-***
-
-**TIP**: You can access keyboard shortcuts anywhere in the user interface by pressing the `?` key!

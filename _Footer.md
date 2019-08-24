@@ -1,1 +1,1 @@
-# 
+TIP: You can access keyboard shortcuts anywhere in the user interface by pressing the `?` key!

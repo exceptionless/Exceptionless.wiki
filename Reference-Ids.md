@@ -41,7 +41,7 @@ exceptionless.ExceptionlessClient.default.getLastReferenceId();
 ## Displaying Reference Ids to End Users
 We do this for our end users because it allows them to better support their app users.
 
-To do so, we add a custom `IExceptionHandler` and return a new [error response to include the Reference Id](https://github.com/exceptionless/Exceptionless/blob/master/src/Exceptionless.Api/Utility/Handlers/ExceptionlessReferenceIdExceptionHandler.cs#L34-L51) as shown below:
+To do so, we add a custom `IExceptionHandler` and return a new error response to include the Reference Id as shown below:
 
 ```csharp
 public class ExceptionlessReferenceIdExceptionHandler : IExceptionHandler {
@@ -79,7 +79,7 @@ public class ExceptionlessReferenceIdExceptionHandler : IExceptionHandler {
 }
 ```
 
-Then we [replace the existing `IExceptionFilter`](https://github.com/exceptionless/Exceptionless/blob/master/src/Exceptionless.Api/AppBuilder.cs#L66)
+Then we replace the existing `IExceptionFilter`
 
 ```csharp
 Config.Services.Replace(typeof(IExceptionHandler), new ExceptionlessReferenceIdExceptionHandler());

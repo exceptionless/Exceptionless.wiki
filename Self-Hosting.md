@@ -7,7 +7,7 @@ If you would like to test Exceptionless locally, please follow this section.
 ### Instructions
 1. Clone this repository or download the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
 2. Open your terminal in the cloned or extracted directory and run `docker-compose up`. Please note you can run `docker-compose up -d` to run docker in the background. This is the recommended approach for self hosting.
-3. Launch your default browser [http://localhost:5000](http://localhost:5000) to view the Exceptionless login page.
+3. Launch your default browser [http://localhost:5100](http://localhost:5100) to view the Exceptionless login page.
 
 Now, you can create an account, organization, and project to send in new events.
 

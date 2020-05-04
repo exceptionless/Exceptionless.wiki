@@ -6,14 +6,14 @@ If you would like to test Exceptionless locally, please follow this section.
  
 ### Instructions
 1. Clone this repository or download the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
-2. Open your terminal in the cloned or extracted directory and run `docker-compose up`. Please note you can run `docker-compose up -d` to run docker in the background. This is the recommended approach for self hosting.
+2. Open your terminal in the cloned or extracted directory and run `docker-compose up -d`. This will start a complete instance of Exceptionless including the UI, API, background jobs, Elasticsearch, and Redis.
 3. Launch your default browser [http://localhost:5100](http://localhost:5100) to view the Exceptionless login page.
+4. Click the Signup button to create the first account in the system. The first account in the system will automatically become the global administrator.
+5. You will be prompted to create your organization and your first project.
 
-Now, you can create an account, organization, and project to send in new events.
-
-#### Considerations.
-* We recommend that you look into running a elasticsearch cluster.
-* Please remember to tweak the memory requirements for elasticsearch inside of the `docker-compose` file.
+#### Considerations
+* This is a very simple setup for Exceptionless. It is recommended that you create your own Elasticsearch cluster for more critical deployments.
+* You may want to tweak how much memory Elasticsearch is using inside of the `docker-compose` file.
 
 #### SSL Support
 We support automatic ssl certificate via lets encrypt when using `docker-compose`. Please follow the instructions below:

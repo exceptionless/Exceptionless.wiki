@@ -5,8 +5,8 @@ If you would like to test Exceptionless locally, please follow this section.
 * <a href="https://www.docker.com" target="_blank">Docker 18.09.0+</a>
  
 ### Instructions
-1. Clone this repository or download the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
-2. Open your terminal in the cloned or extracted directory and run `docker-compose up -d`. This will start a complete instance of Exceptionless including the UI, API, background jobs, Elasticsearch, and Redis.
+1. Download the [docker-compose.yml](https://github.com/exceptionless/Exceptionless/blob/master/docker-compose.yml) file from this repository to your machine.
+2. Open your terminal and run `docker-compose up -d`. This will start a complete instance of Exceptionless including the UI, API, background jobs, Elasticsearch, and Redis.
 3. Launch your default browser [http://localhost:5100](http://localhost:5100) to view the Exceptionless login page.
 4. Click the Signup button to create the first account in the system. The first account in the system will automatically become the global administrator.
 5. You will be prompted to create your organization and your first project.

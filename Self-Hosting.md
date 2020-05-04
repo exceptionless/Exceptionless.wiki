@@ -11,9 +11,7 @@ If you would like to test Exceptionless locally, please follow this section.
 4. Click the Signup button to create the first account in the system. The first account in the system will automatically become the global administrator.
 5. You will be prompted to create your organization and your first project.
 
-#### Considerations
-* This is a very simple setup for Exceptionless. It is recommended that you create your own Elasticsearch cluster for more critical deployments.
-* You may want to tweak how much memory Elasticsearch is using inside of the `docker-compose` file.
+#### NOTE: This is a very simple non-production setup for Exceptionless. It uses a single node Elasticsearch cluster and does not have any automated data backups. It is recommended that you create your own Elasticsearch cluster for production deployments of Exceptionless.
 
 #### SSL Support
 We support automatic ssl certificate via lets encrypt when using `docker-compose`. Please follow the instructions below:

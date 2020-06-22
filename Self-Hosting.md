@@ -63,16 +63,15 @@ docker run --rm -it -p 5000:80 -p 5001:443 `
 Please follow this section to set up Exceptionless in a Kubernetes environment. Please note this section is a work in progress, any contributions is greatly appreciated.
 
 ### Requirements
-* <a href="https://kubernetes.io" target="_blank">Kubernetes 1.14+</a>
-* <a href="https://helm.sh" target="_blank">Helm 2.13.1+</a>
+* <a href="https://kubernetes.io" target="_blank">Kubernetes</a>
+* <a href="https://helm.sh" target="_blank">Helm</a>
 
 ### Instructions
-Please note that we recommend you use Kubernetes for running in production. However, if you do not want to use Kubernetes then please follow the configuration steps below with the test instructions above. You'll need to run `docker-compose up -d` in step #2 of the test instructions to run the services in the background.
+Please note that we recommend you use Kubernetes for running in production.
 
-1. Clone this repository or download the [latest Exceptionless release artifact ZIP](https://github.com/exceptionless/Exceptionless/releases) to your machine.
-2. TODO, but for now follow the steps [here](https://github.com/exceptionless/Exceptionless/blob/master/k8s/azure-k8s.sh) for how to create it in AKS
-3. View the configuration settings below for more information on configuring exceptionless.
-4. [Configure your clients](https://github.com/exceptionless/Exceptionless.Net/wiki/Configuration#self-hosted-options) to send errors to your website.
+1. Follow the steps [here](https://github.com/exceptionless/Exceptionless/blob/master/k8s/azure-k8s.sh) for how to create it in AKS
+2. View the configuration settings below for more information on configuring Exceptionless.
+3. [Configure your clients](https://github.com/exceptionless/Exceptionless.Net/wiki/Configuration#self-hosted-options) to send errors to your website.
 
 Now, you can create a local account, organization, and project and send events to it.
 

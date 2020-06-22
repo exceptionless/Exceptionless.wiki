@@ -2,22 +2,58 @@
 If you would like to test Exceptionless locally, please follow this section.
  
 ### Requirements
-* <a href="https://www.docker.com" target="_blank">Docker 18.09.0+</a>
+* <a href="https://www.docker.com" target="_blank">Docker</a>
  
-### Instructions
-1. Download the [docker-compose.yml](https://github.com/exceptionless/Exceptionless/blob/master/docker-compose.yml) file from this repository to your machine.
-2. Open your terminal and run `docker-compose up -d`. This will start a complete instance of Exceptionless including the UI, API, background jobs, Elasticsearch, and Redis.
-3. Launch your default browser [http://localhost:5100](http://localhost:5100) to view the Exceptionless login page.
-4. Click the Signup button to create the first account in the system. The first account in the system will automatically become the global administrator.
-5. You will be prompted to create your organization and your first project.
+### Testing Setup
 
-__NOTE: This is a very simple non-production setup for Exceptionless. It uses a single node Elasticsearch cluster and does not have any automated data backups. It is recommended that you create your own Elasticsearch cluster for production deployments of Exceptionless.__
+Runs Exceptionless without persisting data between runs. Good for checking out Exceptionless for the first time and testing.
 
-#### SSL Support
-We support automatic ssl certificate via lets encrypt when using `docker-compose`. Please follow the instructions below:
-1. Configure DNS `A` records for your domain and apply port forwards for ports `80` and `443` if needed.
-2. You'll just need to uncomment and configure the `reverseproxy` section in the `docker-compose.yaml` file. Please note you can also comment out the ports section of the `api` and `ui` sections. For more information on configuring please see the help documentation for the [docker-image](https://github.com/Valian/docker-nginx-auto-ssl).
-3. Update the `EX_ApiUrl` and `EX_BaseURL` urls to match the dns records configured in step 1.
+```
+docker run --rm -it -p 5000:80 exceptionless/exceptionless
+```
+
+### Simple Setup
+
+Runs a very simple non-production setup for Exceptionless with data persisted between runs in a sub-directory of the current directory called `esdata`. It uses an embedded single node Elasticsearch cluster and does not have backups. It is recommended that you create your own Elasticsearch cluster for production deployments of Exceptionless.
+
+On Linux:
+```
+docker run --rm -it -p 5000:80 -v $(PWD)/esdata:/usr/share/elasticsearch/data exceptionless/exceptionless:6.1.0
+```
+On PowerShell:
+```
+docker run --rm -it -p 5000:80 -v ${PWD}/esdata:/usr/share/elasticsearch/data exceptionless/exceptionless:6.1.0
+```
+
+#### Simple Setup w/SSL Support and SMTP
+
+Runs a very simple non-production setup for Exceptionless with data persisted between runs in a sub-directory of the current directory called `esdata`. It uses an embedded single node Elasticsearch cluster and does not have backups. It is recommended that you create your own Elasticsearch cluster for production deployments of Exceptionless.
+
+On Linux:
+```
+docker run --rm -it -p 5000:80 -p 5001:443 \
+    -e EX_ConnectionStrings__Email=smtps://user:password@smtp.host.com:587 \
+    -e ASPNETCORE_URLS="https://+;http://+" \
+    -e ASPNETCORE_HTTPS_PORT=5001 \
+    -e ASPNETCORE_Kestrel__Certificates__Default__Password="password" \
+    -e ASPNETCORE_Kestrel__Certificates__Default__Path=/https/aspnetapp.pfx \
+    -v ~/.aspnet/https:/https/ \
+    -v $(PWD)/esdata:/usr/share/elasticsearch/data \
+    exceptionless/exceptionless:6.1.0
+```
+
+On PowerShell:
+```
+docker run --rm -it -p 5000:80 -p 5001:443 `
+    -e EX_ConnectionStrings__Email=smtps://user:password@smtp.host.com:587 `
+    -e ASPNETCORE_URLS="https://+;http://+" `
+    -e ASPNETCORE_HTTPS_PORT=5001 `
+    -e ASPNETCORE_Kestrel__Certificates__Default__Password="password" `
+    -e ASPNETCORE_Kestrel__Certificates__Default__Path=/https/aspnetapp.pfx `
+    -v ~/.aspnet/https:/https/ `
+    -v ${PWD}/esdata:/usr/share/elasticsearch/data `
+    exceptionless/exceptionless:6.1.0
+```
 
 # Kubernetes 
 Please follow this section to set up Exceptionless in a Kubernetes environment. Please note this section is a work in progress, any contributions is greatly appreciated.

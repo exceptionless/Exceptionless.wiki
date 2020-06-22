@@ -18,11 +18,15 @@ Runs a very simple non-production setup for Exceptionless with data persisted be
 
 On Linux:
 ```
-docker run --rm -it -p 5000:80 -v $(PWD)/esdata:/usr/share/elasticsearch/data exceptionless/exceptionless:6.1.0
+docker run --rm -it -p 5000:80 \
+    -v $(PWD)/esdata:/usr/share/elasticsearch/data \
+    exceptionless/exceptionless:6.1.0
 ```
 On PowerShell:
 ```
-docker run --rm -it -p 5000:80 -v ${PWD}/esdata:/usr/share/elasticsearch/data exceptionless/exceptionless:6.1.0
+docker run --rm -it -p 5000:80 `
+    -v ${PWD}/esdata:/usr/share/elasticsearch/data `
+    exceptionless/exceptionless:6.1.0
 ```
 
 #### Simple Setup w/SSL Support and SMTP

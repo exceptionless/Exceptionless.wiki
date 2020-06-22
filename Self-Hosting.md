@@ -9,7 +9,7 @@ If you would like to test Exceptionless locally, please follow this section.
 Runs Exceptionless without persisting data between runs. Good for checking out Exceptionless for the first time and testing.
 
 ```
-docker run --rm -it -p 5000:80 exceptionless/exceptionless
+docker run --rm -it -p 5000:80 exceptionless/exceptionless:6.1.0
 ```
 
 ### Simple Setup

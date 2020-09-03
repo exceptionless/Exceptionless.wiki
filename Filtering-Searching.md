@@ -61,8 +61,7 @@ first  | `first:true` | true  | True if first occurrence of event
 message  | `message:"My error message"` or `"My error message"` | false  | Event message
 tag  | `tag:"Blake Niemyjski"` or `tag:Blake` or `blake` | false  | Tags
 value  | `value:1` | true  | Value of event (used in charts)
-fixed  | `fixed:true` | true  | True if marked as fixed
-hidden  | `hidden:true` | true  | True if marked as hidden
+status  | `status:open` or `status:discarded` or `status:fixed` or `status:regressed ` or `status:snoozed` or `status:ignored` | true  | Stack status
 version  | `version:1` or `version:1.0` or `version:1.0.0` | true  | Application version
 machine  | `machine:Server` or `Server` | false  | Machine name
 ip  | `ip:127.0.0.1` or `127.0.0.1` | false  | IP address

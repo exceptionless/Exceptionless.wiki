@@ -69,7 +69,7 @@ Please follow this section to set up Exceptionless in a Kubernetes environment. 
 ### Instructions
 Please note that we recommend you use Kubernetes for running in production.
 
-1. Follow the steps [here](https://github.com/exceptionless/Exceptionless/blob/master/k8s/azure-k8s.sh) for how to create it in AKS
+1. Follow the steps [here](https://github.com/exceptionless/Exceptionless/blob/master/k8s/ex-setup.ps1) for how to create it in AKS
 2. View the configuration settings below for more information on configuring Exceptionless.
 3. [Configure your clients](https://github.com/exceptionless/Exceptionless.Net/wiki/Configuration#self-hosted-options) to send errors to your website.
 

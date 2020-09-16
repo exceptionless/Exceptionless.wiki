@@ -5,10 +5,10 @@
 ## Upgrading from v6 to v7
 A migration job will need to be run as there are several in place data migrations that need to be applied. The migrations will add new index mappings for soft delete support as well as stack status and populate various stack fields with data.
 
-1. You'll need to run an out of process `Migration` job. In order to do this you'll need to update configuration to ensure it's pointing to your Elasticsearch (e.g., `EX_Elasticsearch` environment variable/connection string) and/or Redis instances.
+1. You'll need to run an out of process `Migration` job. In order to do this you'll need to update configuration to ensure it's pointing to your Elasticsearch (e.g., `EX_ConnectionStrings__Elasticsearch` environment variable/connection string) and Redis instances.
 2. Scale down existing Exceptionless apps and jobs.
 3. Start the Migration by running the `Migration` job. You can run it by opening the CLI and executing `dotnet Exceptionless.Job.dll Migration` or `kubectl apply -f migration-job.yaml` (if you are using Kubernetes).
-4. Scale up the rest of the app!
+4. Scale back up and you should be good to go.
 
 ## Upgrading from v5 to v6
 Version 6 added support for Elasticsearch 7, which requires a complete data migration from Elasticsearch 5.x. This tutorial assumes you have docker/Kubernetes installed and have followed the [setup guide](https://github.com/exceptionless/Exceptionless/wiki/Self-Hosting).

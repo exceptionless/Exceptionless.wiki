@@ -117,7 +117,7 @@ Please note the following:
     * `givenName`: user's first name
     * `sn`: user's last name
     * `sAMAccountName`: user's username
-3. To ensure the correct account information is retrieved for a user, use a more specific connection string to narrow down the LDAP account type. For example: `LDAP://ad.domain.com/OU=Standard Users,OU=User Accounts,DC=domain,DC=com`
+3. To ensure the correct account information is retrieved for a user, consider using a more specific connection string to narrow down the LDAP account type. For example: `LDAP://ad.domain.com/OU=Standard Users,OU=User Accounts,DC=domain,DC=com`
 
 #### Enabling Slack Integrations
 1. Create a Slack app for your workspace

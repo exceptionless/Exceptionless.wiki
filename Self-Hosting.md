@@ -9,7 +9,7 @@ If you would like to test Exceptionless locally, please follow this section.
 Runs Exceptionless without persisting data between runs. Good for checking out Exceptionless for the first time and testing.
 
 ```
-docker run --rm -it -p 5000:80 exceptionless/exceptionless:6.1.0
+docker run --rm -it -p 5000:80 exceptionless/exceptionless:latest
 ```
 
 ### Simple Setup
@@ -20,13 +20,13 @@ On Linux:
 ```
 docker run --rm -it -p 5000:80 \
     -v $(pwd)/esdata:/usr/share/elasticsearch/data \
-    exceptionless/exceptionless:6.1.0
+    exceptionless/exceptionless:latest
 ```
 On PowerShell:
 ```
 docker run --rm -it -p 5000:80 `
     -v ${PWD}/esdata:/usr/share/elasticsearch/data `
-    exceptionless/exceptionless:6.1.0
+    exceptionless/exceptionless:latest
 ```
 
 #### Simple Setup w/SSL Support and SMTP
@@ -43,7 +43,7 @@ docker run --rm -it -p 5000:80 -p 5001:443 \
     -e ASPNETCORE_Kestrel__Certificates__Default__Path=/https/aspnetapp.pfx \
     -v ~/.aspnet/https:/https/ \
     -v $(PWD)/esdata:/usr/share/elasticsearch/data \
-    exceptionless/exceptionless:6.1.0
+    exceptionless/exceptionless:latest
 ```
 
 On PowerShell:
@@ -56,7 +56,7 @@ docker run --rm -it -p 5000:80 -p 5001:443 `
     -e ASPNETCORE_Kestrel__Certificates__Default__Path=/https/aspnetapp.pfx `
     -v ~/.aspnet/https:/https/ `
     -v ${PWD}/esdata:/usr/share/elasticsearch/data `
-    exceptionless/exceptionless:6.1.0
+    exceptionless/exceptionless:latest
 ```
 
 # Kubernetes 
